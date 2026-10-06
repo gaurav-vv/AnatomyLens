@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "lupus_anticoagulant",
+  "title": "Lupus Anticoagulant",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-lupus-anticoagulant",
+      "title": "MedlinePlus: Antiphospholipid Antibodies",
+      "url": "https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This is a group of blood clotting tests that detect an antiphospholipid antibody called lupus anticoagulant. Despite the name, it is linked with a tendency toward clotting rather than bleeding.",
+  "context": "Testing uses several clotting assays together. A positive result is usually confirmed on a repeat sample after about 12 weeks.",
+  "aboveRange": [
+    "An association with antiphospholipid syndrome, which can affect blood clotting",
+    "A result usually confirmed on a repeat test weeks later",
+    "A temporary positive that can follow some infections or medicines"
+  ],
+  "belowRange": [
+    "Lupus anticoagulant not detected",
+    "A negative result may be repeated if the clinical suspicion remains"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

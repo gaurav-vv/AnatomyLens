@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "vitamin_a",
+  "title": "Vitamin A (Retinol)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-vitamin-a", "title": "MedlinePlus: Vitamin A", "url": "https://medlineplus.gov/ency/article/003570.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures vitamin A (retinol) in the blood. Vitamin A is important for vision, immune function, reproduction, and healthy skin.",
+  "context": "Vitamin A is found in foods such as liver, dairy, eggs, and orange and green vegetables (as beta-carotene). Both deficiency and excess can cause problems. Most people who eat a varied diet get enough.",
+  "aboveRange": [
+    "Excessive supplementation or very high dietary intake",
+    "Vitamin A toxicity, which can affect the liver, bones, and skin",
+    "A kidney condition that reduces vitamin A clearance"
+  ],
+  "belowRange": [
+    "Poor nutrition or an unbalanced diet",
+    "Conditions that impair fat absorption (such as celiac or Crohn's conditions, cystic fibrosis)",
+    "Liver conditions",
+    "Zinc deficiency, which can affect vitamin A metabolism"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

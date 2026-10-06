@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "vdrl",
+  "title": "VDRL Test (Syphilis Screening)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-syphilis", "title": "MedlinePlus: Syphilis Tests", "url": "https://medlineplus.gov/lab-tests/syphilis-tests/", "accessed": "2026-10-06" },
+    { "id": "cdc-syphilis", "title": "CDC: Syphilis", "url": "https://www.cdc.gov/syphilis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "The VDRL (Venereal Disease Research Laboratory) test is a non-treponemal screening test that detects antibodies the body produces in response to syphilis. It does not detect the bacterium directly.",
+  "context": "VDRL is a screening test. Because it is non-specific, other conditions can sometimes produce a reactive result (a false positive), so a reactive result is confirmed with a treponemal-specific test. Titres can also be used to monitor response over time.",
+  "aboveRange": [
+    "A possible exposure to syphilis (requires confirmatory treponemal testing)",
+    "A false-positive reaction from pregnancy, some autoimmune conditions, or other infections"
+  ],
+  "belowRange": [
+    "No current evidence of syphilis antibodies by this test",
+    "A very early or very late stage exposure may give a non-reactive result"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

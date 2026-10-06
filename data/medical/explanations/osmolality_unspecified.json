@@ -1,0 +1,24 @@
+{
+  "normalizedTerm": "osmolality_unspecified",
+  "title": "Osmolality",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-osmolality", "title": "MedlinePlus: Osmolality Test", "url": "https://medlineplus.gov/lab-tests/osmolality-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "Osmolality measures the concentration of dissolved particles in a body fluid, usually blood (serum) or urine. It helps show the body's fluid and electrolyte balance.",
+  "context": "The type of sample (serum or urine) determines how the result is interpreted. Serum osmolality reflects fluid balance in the body, while urine osmolality shows how the kidneys concentrate or dilute urine. Results are read together with sodium, glucose, and kidney function tests.",
+  "aboveRange": [
+    "Dehydration or not enough fluid intake",
+    "High blood sugar (diabetes)",
+    "Excess sodium (hypernatremia)",
+    "Kidney conditions that affect concentrating ability",
+    "Alcohol or toxin ingestion (can increase the osmolal gap)"
+  ],
+  "belowRange": [
+    "Excess fluid intake or fluid overload",
+    "Low sodium (hyponatremia)",
+    "Syndrome of inappropriate antidiuretic hormone (SIADH)",
+    "A hormone condition that affects fluid regulation"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

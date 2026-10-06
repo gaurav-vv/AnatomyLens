@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "anti_ssa_ro_antibody",
+  "title": "Anti-SSA (Ro) Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-anti-ssa",
+      "title": "MedlinePlus: Antinuclear Antibody (ANA) Test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for anti-SSA (Ro) antibodies, which the immune system can make against the body's own cells.",
+  "context": "The result is read with symptoms and other tests. It is often checked when Sjögren syndrome or lupus is being evaluated, and during some pregnancies.",
+  "aboveRange": [
+    "An association with Sjögren syndrome or lupus",
+    "Relevance in pregnancy that a doctor may wish to follow",
+    "A low positive result that can occur in some healthy people"
+  ],
+  "belowRange": [
+    "No anti-SSA (Ro) antibody detected",
+    "A negative result does not rule out an autoimmune condition on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

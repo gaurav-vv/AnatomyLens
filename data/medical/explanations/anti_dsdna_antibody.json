@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "anti_dsdna_antibody",
+  "title": "Anti-dsDNA Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-dsdna",
+      "title": "MedlinePlus: Antinuclear Antibody (ANA) Test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for antibodies against double-stranded DNA. These antibodies can be found when the immune system reacts against the body's own cells.",
+  "context": "A result is read together with symptoms and other tests. It is used mainly to help evaluate and follow systemic lupus erythematosus.",
+  "aboveRange": [
+    "An association with systemic lupus erythematosus (lupus)",
+    "Changes in immune activity that a doctor may follow over time",
+    "A low-level result that may be seen in some other autoimmune conditions"
+  ],
+  "belowRange": [
+    "No raised anti-dsDNA antibody level detected",
+    "A low or negative result does not rule out an autoimmune condition on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anti_gad65",
+  "title": "GAD Antibodies (Anti-GAD65)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-gad65",
+      "title": "MedlinePlus: Diabetes Autoantibodies",
+      "url": "https://medlineplus.gov/lab-tests/diabetes-related-autoantibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for antibodies against GAD65, a protein in the insulin-making cells of the pancreas.",
+  "context": "A positive result supports an autoimmune type of diabetes. It is read with blood-sugar tests and the clinical picture.",
+  "aboveRange": [
+    "An association with type 1 or latent autoimmune diabetes in adults",
+    "A result that helps classify the type of diabetes"
+  ],
+  "belowRange": [
+    "No GAD65 antibody detected",
+    "A negative result makes an autoimmune cause less likely but does not rule it out"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

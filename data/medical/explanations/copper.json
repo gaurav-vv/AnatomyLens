@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "copper",
+  "title": "Copper",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-copper", "title": "MedlinePlus: Copper in Diet", "url": "https://medlineplus.gov/ency/article/002419.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures copper in the blood. Copper is an essential trace element that helps the body form red blood cells, maintain nerve cells and the immune system, and build connective tissue.",
+  "context": "Copper is found in foods such as organ meats, shellfish, nuts, seeds, and chocolate. Most copper in the blood is bound to a protein called ceruloplasmin. Copper levels are read together with ceruloplasmin and clinical context.",
+  "aboveRange": [
+    "Inflammation or infection (copper is an acute-phase reactant)",
+    "Pregnancy or use of oral contraceptives (estrogen raises copper)",
+    "Liver conditions such as biliary obstruction",
+    "Excessive copper intake or environmental exposure"
+  ],
+  "belowRange": [
+    "Wilson disease (a genetic condition that causes copper to accumulate in organs but may show low blood copper)",
+    "Menkes syndrome (a rare genetic condition of copper transport)",
+    "Poor nutrition or copper-deficient diet",
+    "Excess zinc supplementation (zinc competes with copper absorption)"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

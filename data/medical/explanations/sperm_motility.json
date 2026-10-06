@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "sperm_motility",
+  "title": "Sperm Motility (Semen Analysis)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-sperm-motility",
+      "title": "MedlinePlus: Semen Analysis",
+      "url": "https://medlineplus.gov/lab-tests/semen-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This test measures the share of sperm that are moving, and how well they move. It is part of a semen analysis.",
+  "context": "Results vary between samples and depend on how the sample was collected and handled. It is read with count and morphology.",
+  "aboveRange": [
+    "Motility within or above the usual reference range",
+    "A result read together with count and morphology"
+  ],
+  "belowRange": [
+    "Lower motility, which can be affected by sample handling, timing, illness, or lifestyle factors",
+    "A result usually repeated because it varies between samples"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

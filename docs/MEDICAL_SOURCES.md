@@ -174,3 +174,229 @@ Drafted from the listed MedlinePlus page only, not yet reviewed by a medical pro
 | vitamin_d_25_hydroxy | Explanation: what it measures, context, above/below-range associations | MedlinePlus: Vitamin D Test: https://medlineplus.gov/lab-tests/vitamin-d-test/ | pending | 2026-09-30 |
 | vldl_cholesterol | Explanation: what it measures, context, above/below-range associations | MedlinePlus: Cholesterol Levels: https://medlineplus.gov/lab-tests/cholesterol-levels/ | pending | 2026-09-30 |
 | white_blood_cell_count | Explanation: what it measures, context, above/below-range associations | MedlinePlus: White Blood Count (WBC): https://medlineplus.gov/lab-tests/white-blood-count-wbc/ | pending | 2026-09-30 |
+
+
+## Added mappings, terminology only (pending review, 2026-10-06)
+
+Serology terms sourced from WHO fact sheets, CDC info pages, and MedlinePlus lab-test pages. Tumor markers from MedlinePlus and NCI. Urine dipstick and microscopy from MedlinePlus Urinalysis. Hormones and vitamins from MedlinePlus. Each normalizedTerm was confirmed against its source on 2026-10-06.
+
+### Serology (infectious disease markers)
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| hbsag, hbsab, hbeag, hbeab, hbcab_igm, hbcab_igg | Liver (hepatitis B targets the liver) | WHO Hepatitis B Fact Sheet: https://www.who.int/news-room/fact-sheets/detail/hepatitis-b; MedlinePlus Hepatitis B Test: https://medlineplus.gov/lab-tests/hepatitis-b-test/ |
+| anti_hcv | Liver (hepatitis C targets the liver) | WHO Hepatitis C Fact Sheet: https://www.who.int/news-room/fact-sheets/detail/hepatitis-c; MedlinePlus Hepatitis C Test: https://medlineplus.gov/lab-tests/hepatitis-c-test/ |
+| hiv_antibody, hiv_combo | Blood vessels (systemic) | WHO HIV Fact Sheet: https://www.who.int/news-room/fact-sheets/detail/hiv-aids; MedlinePlus HIV Test: https://medlineplus.gov/lab-tests/hiv-test/ |
+| dengue_ns1, dengue_igm, dengue_igg | Blood vessels (dengue is a blood-borne viral infection) | WHO Dengue Fact Sheet: https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue; CDC Dengue: https://www.cdc.gov/dengue/ |
+| malaria_antigen | Blood vessels and spleen (malaria infects red blood cells; the spleen filters them) | WHO Malaria Fact Sheet: https://www.who.int/news-room/fact-sheets/detail/malaria; CDC Malaria: https://www.cdc.gov/malaria/ |
+| widal_typhi_o, widal_typhi_h | Small intestine (typhoid fever primarily affects the intestine) | MedlinePlus Typhoid Fever: https://medlineplus.gov/typhoidfever.html; CDC Typhoid: https://www.cdc.gov/typhoid-fever/ |
+| vdrl, rpr | Blood vessels (syphilis screening, systemic) | MedlinePlus Syphilis Tests: https://medlineplus.gov/lab-tests/syphilis-tests/; CDC Syphilis: https://www.cdc.gov/syphilis/ |
+| h_pylori_igg | Stomach (H. pylori colonizes the stomach) | MedlinePlus H. Pylori Testing: https://medlineplus.gov/lab-tests/helicobacter-pylori-h-pylori-tests/ |
+| covid_19_antigen, sars_cov_2_antibody | Lungs (SARS-CoV-2 primarily affects the respiratory system) | WHO COVID-19: https://www.who.int/health-topics/coronavirus; MedlinePlus COVID-19 Test: https://medlineplus.gov/lab-tests/coronavirus-testing/ |
+| chikungunya_igm | Blood vessels (systemic viral infection) | WHO Chikungunya Fact Sheet: https://www.who.int/news-room/fact-sheets/detail/chikungunya; CDC Chikungunya: https://www.cdc.gov/chikungunya/ |
+| leptospira_igm | Kidneys and liver (leptospirosis can affect kidneys and liver) | MedlinePlus Leptospirosis: https://medlineplus.gov/ency/article/001376.htm; CDC Leptospirosis: https://www.cdc.gov/leptospirosis/ |
+| toxoplasma_igg, toxoplasma_igm | Blood vessels (systemic) | MedlinePlus Toxoplasmosis Test: https://medlineplus.gov/lab-tests/toxoplasmosis-test/; CDC Toxoplasmosis: https://www.cdc.gov/toxoplasmosis/ |
+| cmv_igg, cmv_igm | Blood vessels (CMV is a systemic herpes virus) | MedlinePlus CMV Test: https://medlineplus.gov/lab-tests/cmv-test/; CDC CMV: https://www.cdc.gov/cmv/ |
+| ebv_vca_igm | Blood vessels (EBV is systemic) | MedlinePlus Epstein-Barr Virus (EBV) Test: https://medlineplus.gov/lab-tests/epstein-barr-virus-ebv-test/ |
+
+### Tumor markers
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| prostate_specific_antigen_total, prostate_specific_antigen_free | Prostate | MedlinePlus Prostate-Specific Antigen (PSA) Test: https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/; NCI PSA Fact Sheet: https://www.cancer.gov/types/prostate/psa-fact-sheet |
+| carcinoembryonic_antigen | Large intestine (most commonly associated with colorectal tissue) | MedlinePlus CEA Test: https://medlineplus.gov/lab-tests/cea-test/; NCI Tumor Markers: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| alpha_fetoprotein | Liver | MedlinePlus Alpha-Fetoprotein (AFP) Tumor Marker Test: https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/; NCI Tumor Markers: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| ca_19_9 | Pancreas (most commonly associated with pancreatic tissue) | MedlinePlus CA 19-9 Blood Test (Pancreatic Cancer): https://medlineplus.gov/lab-tests/ca-19-9-blood-test-pancreatic-cancer/; NCI Tumor Markers: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| ca_15_3 | Blood vessels (non-specific; used as a general marker) | MedlinePlus Tumor Marker Tests: https://medlineplus.gov/lab-tests/tumor-marker-tests/; NCI Tumor Markers: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| lactate_dehydrogenase | Blood vessels (found in many tissues) | MedlinePlus Lactate Dehydrogenase (LDH) Test: https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/ |
+| haptoglobin | Blood vessels (binds free hemoglobin in blood) | MedlinePlus Haptoglobin (HP) Test: https://medlineplus.gov/lab-tests/haptoglobin-hp-test/ |
+
+### Urine dipstick and microscopy
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| urine_protein, urine_glucose, urine_ketones | Kidneys (urine composition reflects kidney filtration) | MedlinePlus Urinalysis: https://medlineplus.gov/lab-tests/urinalysis/ |
+| urine_blood, urine_rbc | Kidneys and urinary bladder | MedlinePlus Urinalysis: https://medlineplus.gov/lab-tests/urinalysis/; MedlinePlus Red Blood Cells in Urine: https://medlineplus.gov/lab-tests/red-blood-cells-in-urine/ |
+| urine_bilirubin, urine_urobilinogen | Liver (bilirubin is processed by the liver) | MedlinePlus Urinalysis: https://medlineplus.gov/lab-tests/urinalysis/; MedlinePlus Bilirubin in Urine: https://medlineplus.gov/lab-tests/bilirubin-in-urine/ |
+| urine_nitrite, urine_leukocyte_esterase, urine_wbc | Urinary bladder and kidneys (markers of urinary tract involvement) | MedlinePlus Urinalysis: https://medlineplus.gov/lab-tests/urinalysis/; MedlinePlus Bacteria in Urine: https://medlineplus.gov/lab-tests/bacteria-in-urine/ |
+| urine_microalbumin, urine_creatinine | Kidneys | MedlinePlus Microalbumin Creatinine Ratio: https://medlineplus.gov/lab-tests/microalbumin-creatinine-ratio/ |
+
+### Hormones
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| acth | Pituitary gland | MedlinePlus ACTH Test: https://medlineplus.gov/lab-tests/acth-adrenocorticotropic-hormone-test/ |
+| growth_hormone | Pituitary gland | MedlinePlus Growth Hormone Tests: https://medlineplus.gov/lab-tests/growth-hormone-tests/ |
+| aldosterone | Adrenal glands | MedlinePlus Aldosterone Test: https://medlineplus.gov/lab-tests/aldosterone-test/ |
+| renin | Kidneys (produced by the kidneys) | MedlinePlus Renin Test: https://medlineplus.gov/lab-tests/renin-test/ |
+| calcitonin | Nothing (no thyroid C-cell mesh in the model) | MedlinePlus Calcitonin Test: https://medlineplus.gov/lab-tests/calcitonin-test/ |
+
+### Vitamins and related
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| vitamin_b6 | Blood vessels (measured in blood) | MedlinePlus Vitamin B Test: https://medlineplus.gov/lab-tests/vitamin-b-test/ |
+| vitamin_a | Blood vessels | MedlinePlus Vitamin A Test: https://medlineplus.gov/lab-tests/vitamin-a-test/ |
+| vitamin_e | Blood vessels | MedlinePlus Vitamin E: https://medlineplus.gov/ency/article/002406.htm |
+| vitamin_k | Blood vessels | MedlinePlus Prothrombin Time Test and INR (PT/INR): https://medlineplus.gov/lab-tests/prothrombin-time-test-and-inr-ptinr/ |
+| homocysteine | Blood vessels | MedlinePlus Homocysteine Test: https://medlineplus.gov/lab-tests/homocysteine-test/ |
+
+### Inflammation and immunity
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| procalcitonin | Blood vessels (systemic inflammation marker) | MedlinePlus Procalcitonin Test: https://medlineplus.gov/lab-tests/procalcitonin-test/ |
+| anti_nuclear_antibody | Blood vessels (autoimmune marker, systemic) | MedlinePlus ANA (Antinuclear Antibody) Test: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/ |
+| anti_ccp | Blood vessels (autoimmune marker for rheumatoid arthritis) | MedlinePlus Anti-CCP Antibody Test: https://medlineplus.gov/lab-tests/anti-ccp-antibody-test/ |
+| complement_c3, complement_c4 | Blood vessels (complement system in blood) | MedlinePlus Complement Test: https://medlineplus.gov/lab-tests/complement-test/ |
+| immunoglobulin_e | Blood vessels (allergy-associated immunoglobulin) | MedlinePlus Immunoglobulins Blood Test: https://medlineplus.gov/lab-tests/immunoglobulins-blood-test/; MedlinePlus Allergy Blood Test: https://medlineplus.gov/lab-tests/allergy-blood-test/ |
+
+### Liver and metabolic
+
+| Normalized term | Shown on | Source |
+|---|---|---|
+| ammonia | Liver (the liver converts ammonia to urea) | MedlinePlus Ammonia Test: https://medlineplus.gov/lab-tests/ammonia-test/ |
+| lactate | Blood vessels (produced by many tissues during metabolism) | MedlinePlus Lactic Acid Test: https://medlineplus.gov/lab-tests/lactic-acid-test/ |
+
+## Explanation source URLs added 2026-10-06 (registration follow-up)
+
+The following source URLs are cited in the `sources[]` field of the explanation JSON files registered in `lib/medical/explanations.ts`. They are recorded here per AGENTS.md Section 116 so every explanation's source is logged. Each entry is pending review by a medical professional.
+
+| Normalized term | Source title | URL |
+|---|---|---|
+| acth | MedlinePlus: ACTH Test | https://medlineplus.gov/lab-tests/acth-test/ |
+| alpha_fetoprotein | MedlinePlus: AFP Tumor Marker Test | https://medlineplus.gov/lab-tests/afp-tumor-marker-test/ |
+| ammonia | MedlinePlus: Ammonia Levels | https://medlineplus.gov/lab-tests/ammonia-levels/ |
+| anti_hcv | CDC: Hepatitis C | https://www.cdc.gov/hepatitis/hcv/ |
+| apolipoprotein_b | MedlinePlus: Apolipoprotein B100 | https://medlineplus.gov/lab-tests/apolipoprotein-b100-apob/ |
+| ast_alt_ratio | MedlinePlus: Liver Function Tests | https://medlineplus.gov/lab-tests/liver-function-tests/ |
+| ca_15_3 | MedlinePlus: CA 15-3 Blood Test | https://medlineplus.gov/lab-tests/ca-15-3-blood-test/ |
+| cmv_igg | MedlinePlus: CMV Tests | https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/ |
+| cmv_igg | CDC: Cytomegalovirus (CMV) | https://www.cdc.gov/cytomegalovirus/ |
+| cmv_igm | MedlinePlus: CMV Tests | https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/ |
+| cmv_igm | CDC: Cytomegalovirus (CMV) | https://www.cdc.gov/cytomegalovirus/ |
+| covid_19_antigen | CDC: COVID-19 Testing | https://www.cdc.gov/covid/testing/ |
+| cystatin_c | MedlinePlus: Cystatin C Test | https://medlineplus.gov/lab-tests/cystatin-c/ |
+| dengue_igg | CDC: Dengue Testing | https://www.cdc.gov/dengue/testing/ |
+| dengue_igg | WHO: Dengue (fact sheet) | https://www.who.int/health-topics/dengue-and-dengue-haemorrhagic-fever |
+| dengue_igm | CDC: Dengue Testing | https://www.cdc.gov/dengue/testing/ |
+| dengue_igm | WHO: Dengue (fact sheet) | https://www.who.int/health-topics/dengue-and-dengue-haemorrhagic-fever |
+| dengue_ns1 | CDC: Dengue Testing | https://www.cdc.gov/dengue/testing/ |
+| dengue_ns1 | WHO: Dengue (fact sheet) | https://www.who.int/health-topics/dengue-and-dengue-haemorrhagic-fever |
+| ebv_vca_igm | MedlinePlus: EBV Antibody Tests | https://medlineplus.gov/lab-tests/ebv-antibody-tests/ |
+| ebv_vca_igm | CDC: Epstein-Barr Virus | https://www.cdc.gov/epstein-barr/ |
+| estimated_average_glucose | MedlinePlus: Hemoglobin A1C Test | https://medlineplus.gov/lab-tests/hemoglobin-a1c/ |
+| fibrinogen | MedlinePlus: Fibrinogen Test | https://medlineplus.gov/lab-tests/fibrinogen-test/ |
+| h_pylori_igg | MedlinePlus: H. pylori Tests | https://medlineplus.gov/lab-tests/h-pylori-tests/ |
+| hbcab_igg | CDC: Hepatitis B | https://www.cdc.gov/hepatitis/hbv/ |
+| hbcab_igm | CDC: Hepatitis B | https://www.cdc.gov/hepatitis/hbv/ |
+| hbeab | CDC: Hepatitis B | https://www.cdc.gov/hepatitis/hbv/ |
+| hbeag | CDC: Hepatitis B | https://www.cdc.gov/hepatitis/hbv/ |
+| hbsab | CDC: Hepatitis B | https://www.cdc.gov/hepatitis/hbv/ |
+| hbsag | CDC: Hepatitis B | https://www.cdc.gov/hepatitis/hbv/ |
+| hiv_antibody | MedlinePlus: HIV Screening Test | https://medlineplus.gov/lab-tests/hiv-screening-test/ |
+| hiv_antibody | CDC: HIV Testing | https://www.cdc.gov/hiv/testing/ |
+| hiv_combo | MedlinePlus: HIV Screening Test | https://medlineplus.gov/lab-tests/hiv-screening-test/ |
+| hiv_combo | CDC: HIV Testing | https://www.cdc.gov/hiv/testing/ |
+| malaria_antigen | CDC: Malaria Diagnosis | https://www.cdc.gov/malaria/diagnosis/ |
+| osmolality_unspecified | MedlinePlus: Osmolality Test | https://medlineplus.gov/lab-tests/osmolality-test/ |
+| sars_cov_2_antibody | CDC: COVID-19 Antibody (Serology) Testing | https://www.cdc.gov/covid/testing/ |
+| urine_blood | MedlinePlus: Blood in Urine | https://medlineplus.gov/lab-tests/blood-in-urine/ |
+| urine_glucose | MedlinePlus: Glucose in Urine Test | https://medlineplus.gov/lab-tests/glucose-in-urine-test/ |
+| urine_ketones | MedlinePlus: Ketones in Urine | https://medlineplus.gov/lab-tests/ketones-in-urine/ |
+| urine_protein | MedlinePlus: Protein in Urine | https://medlineplus.gov/lab-tests/protein-in-urine/ |
+| vitamin_a | MedlinePlus: Vitamin A | https://medlineplus.gov/ency/article/003570.htm |
+| vitamin_b1 | MedlinePlus: Thiamine (Vitamin B1) | https://medlineplus.gov/ency/article/003705.htm |
+| vitamin_b6 | MedlinePlus: Vitamin B6 | https://medlineplus.gov/ency/article/003572.htm |
+| vitamin_e | MedlinePlus: Vitamin E | https://medlineplus.gov/ency/article/003571.htm |
+| vitamin_k | MedlinePlus: Vitamin K | https://medlineplus.gov/ency/article/003574.htm |
+| widal_typhi_h | WHO: Typhoid | https://www.who.int/news-room/fact-sheets/detail/typhoid |
+| widal_typhi_o | WHO: Typhoid | https://www.who.int/news-room/fact-sheets/detail/typhoid |
+
+
+## Batch 3: autoimmune, thyroid antibodies, serology, stool, enzymes, cardiac, semen, allergy (added 2026-10-06)
+
+| normalizedTerm | displayName | group | sources |
+|---|---|---|---|
+| anti_dsdna_antibody | Anti-dsDNA antibody | autoimmune | MedlinePlus: Antinuclear Antibody (ANA) Test: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/ |
+| anti_smith_antibody | Anti-Smith (anti-Sm) antibody | autoimmune | MedlinePlus: Antinuclear Antibody (ANA) Test: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/ |
+| anca_antibody | ANCA (anti-neutrophil cytoplasmic antibody) | autoimmune | MedlinePlus: ANCA / Vasculitis Autoantibodies: https://medlineplus.gov/lab-tests/anca-vasculitis/ |
+| anti_ssa_ro_antibody | Anti-SSA (Ro) antibody | autoimmune | MedlinePlus: Antinuclear Antibody (ANA) Test: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/ |
+| anti_ssb_la_antibody | Anti-SSB (La) antibody | autoimmune | MedlinePlus: Antinuclear Antibody (ANA) Test: https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/ |
+| hla_b27 | HLA-B27 | autoimmune | MedlinePlus: HLA-B27: https://medlineplus.gov/lab-tests/hla-b27/ |
+| antistreptolysin_o | ASO (antistreptolysin O) | autoimmune | MedlinePlus: ASO (Antistreptolysin O) Test: https://medlineplus.gov/lab-tests/aso-antistreptolysin-o-test/ |
+| anticardiolipin_igg | Anticardiolipin antibody IgG (aCL IgG) | autoimmune | MedlinePlus: Antiphospholipid Antibodies: https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/ |
+| anticardiolipin_igm | Anticardiolipin antibody IgM (aCL IgM) | autoimmune | MedlinePlus: Antiphospholipid Antibodies: https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/ |
+| lupus_anticoagulant | Lupus anticoagulant | autoimmune | MedlinePlus: Antiphospholipid Antibodies: https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/ |
+| complement_ch50 | Complement CH50 (total hemolytic complement) | autoimmune | MedlinePlus: Complement Test: https://medlineplus.gov/lab-tests/complement-blood-test/ |
+| anti_tpo_antibody | Anti-TPO antibody (thyroid peroxidase antibody) | thyroid | MedlinePlus: Thyroid Antibodies: https://medlineplus.gov/lab-tests/thyroid-antibodies/ |
+| anti_thyroglobulin_antibody | Anti-thyroglobulin antibody | thyroid | MedlinePlus: Thyroid Antibodies: https://medlineplus.gov/lab-tests/thyroid-antibodies/ |
+| thyroglobulin | Thyroglobulin | thyroid | MedlinePlus: Thyroglobulin: https://medlineplus.gov/lab-tests/thyroglobulin/ |
+| reverse_t3 | Reverse T3 (rT3) | thyroid | MedlinePlus: T3 Test: https://medlineplus.gov/lab-tests/t3-test/ |
+| rubella_igg | Rubella IgG antibody | serology | MedlinePlus: Rubella Test: https://medlineplus.gov/lab-tests/rubella-test/ |
+| rubella_igm | Rubella IgM antibody | serology | MedlinePlus: Rubella Test: https://medlineplus.gov/lab-tests/rubella-test/ |
+| hsv_1_igg | HSV-1 IgG antibody | serology | MedlinePlus: Herpes (HSV) Test: https://medlineplus.gov/lab-tests/herpes-hsv-test/ |
+| hsv_2_igg | HSV-2 IgG antibody | serology | MedlinePlus: Herpes (HSV) Test: https://medlineplus.gov/lab-tests/herpes-hsv-test/ |
+| measles_igg | Measles IgG antibody | serology | MedlinePlus: Measles (Rubeola) Antibody Test: https://medlineplus.gov/lab-tests/measles-and-mumps-tests/ |
+| varicella_igg | Varicella (VZV) IgG antibody | serology | MedlinePlus: Varicella (Chickenpox) Tests: https://medlineplus.gov/lab-tests/varicella-chickenpox-tests/ |
+| mantoux_tuberculin | Mantoux / tuberculin skin test | serology | MedlinePlus: Tuberculosis (TB) Screening: https://medlineplus.gov/lab-tests/tuberculosis-screening/; CDC: TB Testing: https://www.cdc.gov/tb/testing/ |
+| widal_paratyphi_o | Widal test — Paratyphi O | serology | CDC: Typhoid and Paratyphoid Fever: https://www.cdc.gov/typhoid-fever/; WHO: Typhoid: https://www.who.int/news-room/fact-sheets/detail/typhoid |
+| fecal_occult_blood | Fecal occult blood (FOBT) | stool | MedlinePlus: Fecal Occult Blood Test (FOBT): https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/ |
+| fecal_calprotectin | Fecal calprotectin | stool | MedlinePlus: Fecal Calprotectin: https://medlineplus.gov/lab-tests/calprotectin-stool-test/ |
+| h_pylori_stool_antigen | H. pylori stool antigen | stool | MedlinePlus: Helicobacter pylori (H. pylori) Tests: https://medlineplus.gov/lab-tests/h-pylori-tests/ |
+| stool_ova_and_parasites | Stool ova and parasites (O&P) | stool | MedlinePlus: Stool Ova and Parasites Test: https://medlineplus.gov/lab-tests/stool-ova-and-parasites-test/ |
+| stool_reducing_substances | Stool reducing substances | stool | MedlinePlus: Carbohydrates in Stool: https://medlineplus.gov/lab-tests/stool-ph-test/ |
+| glucose_6_phosphate_dehydrogenase | G6PD (glucose-6-phosphate dehydrogenase) | enzymes | MedlinePlus: G6PD Test: https://medlineplus.gov/lab-tests/g6pd-test/ |
+| angiotensin_converting_enzyme | ACE (angiotensin-converting enzyme) | enzymes | MedlinePlus: ACE (Angiotensin-Converting Enzyme) Test: https://medlineplus.gov/lab-tests/ace-test/ |
+| aldolase | Aldolase | enzymes | MedlinePlus: Aldolase Blood Test: https://medlineplus.gov/ency/article/003566.htm |
+| cholinesterase | Cholinesterase (pseudocholinesterase) | enzymes | MedlinePlus: Cholinesterase Test: https://medlineplus.gov/ency/article/003510.htm |
+| five_prime_nucleotidase | 5' nucleotidase | enzymes | MedlinePlus: 5'-Nucleotidase Test: https://medlineplus.gov/ency/article/003562.htm |
+| ceruloplasmin | Ceruloplasmin | enzymes | MedlinePlus: Ceruloplasmin Test: https://medlineplus.gov/lab-tests/ceruloplasmin/ |
+| galectin_3 | Galectin-3 | heart | MedlinePlus: Heart Failure Markers: https://medlineplus.gov/lab-tests/bnp-test/ |
+| myeloperoxidase | Myeloperoxidase (MPO) | heart | MedlinePlus: Cardiac Risk Assessment: https://medlineplus.gov/lab-tests/cardiac-risk-assessment/ |
+| lp_pla2 | Lp-PLA2 (lipoprotein-associated phospholipase A2) | heart | MedlinePlus: Cardiac Risk Assessment: https://medlineplus.gov/lab-tests/cardiac-risk-assessment/ |
+| glycated_albumin | Glycated albumin | blood_sugar | MedlinePlus: A1C Test: https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/ |
+| fructosamine | Fructosamine | blood_sugar | MedlinePlus: A1C Test: https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/ |
+| anti_gad65 | GAD antibodies (anti-GAD65) | pancreas | MedlinePlus: Diabetes Autoantibodies: https://medlineplus.gov/lab-tests/diabetes-related-autoantibodies/ |
+| ia2_antibody | IA-2 antibody (islet antigen 2) | pancreas | MedlinePlus: Diabetes Autoantibodies: https://medlineplus.gov/lab-tests/diabetes-related-autoantibodies/ |
+| trypsinogen | Trypsinogen / trypsin | pancreas | MedlinePlus: Trypsinogen / Immunoreactive Trypsin: https://medlineplus.gov/ency/article/003560.htm |
+| sperm_count | Sperm count | semen | MedlinePlus: Semen Analysis: https://medlineplus.gov/lab-tests/semen-analysis/ |
+| sperm_motility | Sperm motility | semen | MedlinePlus: Semen Analysis: https://medlineplus.gov/lab-tests/semen-analysis/ |
+| sperm_morphology | Sperm morphology | semen | MedlinePlus: Semen Analysis: https://medlineplus.gov/lab-tests/semen-analysis/ |
+| specific_ige | Specific IgE (allergen-specific) | inflammation_immunity | MedlinePlus: Allergy Blood Test: https://medlineplus.gov/lab-tests/allergy-blood-test/ |
+| tryptase | Tryptase | inflammation_immunity | MedlinePlus: Tryptase Test: https://medlineplus.gov/ency/article/007274.htm |
+| beta_2_microglobulin | Beta-2 microglobulin | kidneys | MedlinePlus: Beta-2 Microglobulin (B2M) Tumor Marker Test: https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/ |
+
+### Source URLs referenced by explanation files
+
+- https://medlineplus.gov/ency/article/003510.htm  (MedlinePlus: Cholinesterase Test)
+- https://medlineplus.gov/ency/article/003560.htm  (MedlinePlus: Trypsinogen / Immunoreactive Trypsin)
+- https://medlineplus.gov/ency/article/003562.htm  (MedlinePlus: 5'-Nucleotidase Test)
+- https://medlineplus.gov/ency/article/003566.htm  (MedlinePlus: Aldolase Blood Test)
+- https://medlineplus.gov/ency/article/007274.htm  (MedlinePlus: Tryptase Test)
+- https://medlineplus.gov/lab-tests/ace-test/  (MedlinePlus: ACE (Angiotensin-Converting Enzyme) Test)
+- https://medlineplus.gov/lab-tests/anca-vasculitis/  (MedlinePlus: ANCA / Vasculitis Autoantibodies)
+- https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/  (MedlinePlus: Antiphospholipid Antibodies)
+- https://medlineplus.gov/lab-tests/aso-antistreptolysin-o-test/  (MedlinePlus: ASO (Antistreptolysin O) Test)
+- https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/  (MedlinePlus: Beta-2 Microglobulin (B2M) Tumor Marker Test)
+- https://medlineplus.gov/lab-tests/bnp-test/  (MedlinePlus: Heart Failure Markers)
+- https://medlineplus.gov/lab-tests/calprotectin-stool-test/  (MedlinePlus: Fecal Calprotectin)
+- https://medlineplus.gov/lab-tests/cardiac-risk-assessment/  (MedlinePlus: Cardiac Risk Assessment)
+- https://medlineplus.gov/lab-tests/ceruloplasmin/  (MedlinePlus: Ceruloplasmin Test)
+- https://medlineplus.gov/lab-tests/complement-blood-test/  (MedlinePlus: Complement Test)
+- https://medlineplus.gov/lab-tests/diabetes-related-autoantibodies/  (MedlinePlus: Diabetes Autoantibodies)
+- https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/  (MedlinePlus: Fecal Occult Blood Test (FOBT))
+- https://medlineplus.gov/lab-tests/g6pd-test/  (MedlinePlus: G6PD Test)
+- https://medlineplus.gov/lab-tests/herpes-hsv-test/  (MedlinePlus: Herpes (HSV) Test)
+- https://medlineplus.gov/lab-tests/hla-b27/  (MedlinePlus: HLA-B27)
+- https://medlineplus.gov/lab-tests/measles-and-mumps-tests/  (MedlinePlus: Measles (Rubeola) Antibody Test)
+- https://medlineplus.gov/lab-tests/rubella-test/  (MedlinePlus: Rubella Test)
+- https://medlineplus.gov/lab-tests/semen-analysis/  (MedlinePlus: Semen Analysis)
+- https://medlineplus.gov/lab-tests/stool-ova-and-parasites-test/  (MedlinePlus: Stool Ova and Parasites Test)
+- https://medlineplus.gov/lab-tests/stool-ph-test/  (MedlinePlus: Carbohydrates in Stool)
+- https://medlineplus.gov/lab-tests/t3-test/  (MedlinePlus: T3 Test)
+- https://medlineplus.gov/lab-tests/thyroglobulin/  (MedlinePlus: Thyroglobulin)
+- https://medlineplus.gov/lab-tests/thyroid-antibodies/  (MedlinePlus: Thyroid Antibodies)
+- https://medlineplus.gov/lab-tests/tuberculosis-screening/  (MedlinePlus: Tuberculosis (TB) Screening)
+- https://medlineplus.gov/lab-tests/varicella-chickenpox-tests/  (MedlinePlus: Varicella (Chickenpox) Tests)
+- https://www.cdc.gov/tb/testing/  (CDC: TB Testing)

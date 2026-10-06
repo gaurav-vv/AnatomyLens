@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "thyroglobulin",
+  "title": "Thyroglobulin",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-thyroglobulin",
+      "title": "MedlinePlus: Thyroglobulin",
+      "url": "https://medlineplus.gov/lab-tests/thyroglobulin/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures thyroglobulin, a protein made only by the thyroid gland. It is used mainly to follow people after treatment for certain thyroid cancers.",
+  "context": "The result is most useful when tracked over time, and is read together with thyroglobulin antibodies, which can affect the measurement.",
+  "aboveRange": [
+    "Thyroid tissue still present or active, which is followed after thyroid treatment",
+    "Some non-cancer thyroid conditions can also raise the level"
+  ],
+  "belowRange": [
+    "A low level, which after thyroid cancer treatment is usually the goal",
+    "A very low level is expected when little or no thyroid tissue remains"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

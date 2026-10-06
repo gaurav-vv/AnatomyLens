@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "acth",
+  "title": "ACTH (Adrenocorticotropic Hormone)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-acth", "title": "MedlinePlus: ACTH Test", "url": "https://medlineplus.gov/lab-tests/acth-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures adrenocorticotropic hormone (ACTH) in the blood. ACTH is made by the pituitary gland and tells the adrenal glands to make cortisol, a hormone that helps the body respond to stress.",
+  "context": "ACTH and cortisol levels change throughout the day and rise with stress, so timing of the sample matters. ACTH is usually measured together with cortisol to understand how the pituitary and adrenal glands are working.",
+  "aboveRange": [
+    "A pituitary gland making extra ACTH",
+    "Low cortisol prompting the pituitary to make more ACTH",
+    "Physical or emotional stress",
+    "Certain medicines"
+  ],
+  "belowRange": [
+    "An adrenal gland making extra cortisol, which lowers ACTH",
+    "Reduced pituitary gland activity",
+    "Use of steroid medicines"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

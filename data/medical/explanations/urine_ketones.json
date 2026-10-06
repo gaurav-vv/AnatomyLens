@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "urine_ketones",
+  "title": "Urine Ketones",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-ketones-urine", "title": "MedlinePlus: Ketones in Urine", "url": "https://medlineplus.gov/lab-tests/ketones-in-urine/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for ketones in the urine. Ketones are produced when the body uses fat instead of glucose for energy.",
+  "context": "Ketones can appear in the urine during fasting, low-carbohydrate diets, prolonged exercise, or when the body cannot use glucose properly. Finding ketones is especially important for people with diabetes.",
+  "aboveRange": [
+    "Diabetic ketoacidosis (a complication of diabetes when blood sugar is poorly controlled)",
+    "Fasting or skipping meals",
+    "A low-carbohydrate or ketogenic diet",
+    "Prolonged, intense exercise",
+    "Nausea with vomiting that limits food intake",
+    "An eating condition such as anorexia",
+    "Alcohol use"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

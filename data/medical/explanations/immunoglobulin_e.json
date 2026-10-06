@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "immunoglobulin_e",
+  "title": "Immunoglobulin E (IgE)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-ige", "title": "MedlinePlus: Allergy Blood Test (IgE)", "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures immunoglobulin E (IgE) in the blood. IgE is an antibody involved in allergic responses and in defending against some parasites.",
+  "context": "Total IgE can be high with allergies, asthma, or parasitic infections. Allergen-specific IgE tests check reactions to particular substances. Levels are read together with symptoms and history.",
+  "aboveRange": [
+    "Allergic conditions such as hay fever, asthma, eczema, or food allergies",
+    "A parasitic infection",
+    "Certain immune conditions",
+    "Smoking (can be associated with higher IgE)"
+  ],
+  "belowRange": [
+    "Certain rare immune deficiency conditions",
+    "Low levels are often not a cause for concern"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

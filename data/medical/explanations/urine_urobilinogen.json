@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "urine_urobilinogen",
+  "title": "Urine Urobilinogen",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-urinalysis", "title": "MedlinePlus: Urinalysis", "url": "https://medlineplus.gov/lab-tests/urinalysis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks the amount of urobilinogen in the urine. Urobilinogen is formed when bacteria in the gut break down bilirubin, and a small amount is normally reabsorbed and passed in urine.",
+  "context": "Small amounts of urobilinogen in urine are normal. Higher or lower amounts can relate to how the liver and bile system process bilirubin, and are read together with other liver and blood tests.",
+  "aboveRange": [
+    "Increased breakdown of red blood cells (hemolysis)",
+    "A liver condition such as hepatitis or cirrhosis"
+  ],
+  "belowRange": [
+    "A blockage in the bile ducts limiting bilirubin reaching the gut",
+    "Reduced gut bacteria, for example after taking antibiotics"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

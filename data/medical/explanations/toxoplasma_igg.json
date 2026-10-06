@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "toxoplasma_igg",
+  "title": "Toxoplasma gondii IgG Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-toxo", "title": "MedlinePlus: Toxoplasmosis Tests", "url": "https://medlineplus.gov/lab-tests/toxoplasmosis-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-toxo", "title": "CDC: Toxoplasmosis", "url": "https://www.cdc.gov/toxoplasmosis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgG-class antibodies against Toxoplasma gondii, a parasite. IgG antibodies usually appear after the early phase and can persist for life, reflecting a past exposure.",
+  "context": "Toxoplasma IgG indicates a past exposure and, in most healthy people, long-standing immunity. It is often tested together with IgM to help judge the timing of an exposure, which is especially relevant in pregnancy.",
+  "aboveRange": [
+    "Past exposure to Toxoplasma gondii, often reflecting long-standing immunity"
+  ],
+  "belowRange": [
+    "No current evidence of Toxoplasma IgG antibodies",
+    "No prior exposure, meaning no established immunity"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

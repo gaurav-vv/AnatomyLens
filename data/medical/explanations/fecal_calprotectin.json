@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "fecal_calprotectin",
+  "title": "Fecal Calprotectin",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-calprotectin",
+      "title": "MedlinePlus: Fecal Calprotectin",
+      "url": "https://medlineplus.gov/lab-tests/calprotectin-stool-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This stool test measures calprotectin, a protein released by white blood cells. A higher level suggests inflammation in the intestine.",
+  "context": "It helps tell inflammatory bowel conditions from non-inflammatory ones, and can be tracked over time.",
+  "aboveRange": [
+    "Inflammation in the intestine, such as in inflammatory bowel disease",
+    "A result that may lead to a look at the bowel",
+    "Some medicines (for example certain pain relievers) can raise the level"
+  ],
+  "belowRange": [
+    "Little or no intestinal inflammation detected",
+    "A low level makes an inflammatory bowel condition less likely"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

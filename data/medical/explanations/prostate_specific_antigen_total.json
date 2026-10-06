@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "prostate_specific_antigen_total",
+  "title": "Total PSA (Prostate-Specific Antigen)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-psa", "title": "MedlinePlus: PSA Test", "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/", "accessed": "2026-10-06" },
+    { "id": "nci-psa", "title": "NCI: PSA Testing", "url": "https://www.cancer.gov/types/prostate/psa-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "PSA (prostate-specific antigen) is a protein produced by the prostate gland. This test measures the total amount of PSA in the blood, which can be associated with various prostate conditions.",
+  "context": "PSA is not specific to any single condition. Levels are influenced by age, prostate size, and recent activity. A raised PSA can have many causes, so it is usually interpreted alongside other findings and clinical context.",
+  "aboveRange": [
+    "Benign prostatic enlargement (BPH)",
+    "Prostatitis (prostatic inflammation)",
+    "Recent vigorous exercise, cycling, or prostatic manipulation",
+    "An age-related increase in prostate size",
+    "Prostate cancer is one possibility, but a raised PSA alone does not confirm it"
+  ],
+  "belowRange": [
+    "A low level is generally expected",
+    "Certain medications (such as 5-alpha reductase inhibitors) can lower PSA"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

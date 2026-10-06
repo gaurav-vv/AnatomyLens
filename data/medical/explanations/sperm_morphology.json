@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "sperm_morphology",
+  "title": "Sperm Morphology (Semen Analysis)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-sperm-morphology",
+      "title": "MedlinePlus: Semen Analysis",
+      "url": "https://medlineplus.gov/lab-tests/semen-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This test looks at the shape and structure of sperm under a microscope and reports the share with a typical shape. It is part of a semen analysis.",
+  "context": "Scoring methods vary between labs, so results are read using that lab's method, together with count and motility.",
+  "aboveRange": [
+    "A share of normally shaped sperm within or above the lab's reference",
+    "A result read together with count and motility"
+  ],
+  "belowRange": [
+    "A lower share of normally shaped sperm, which varies between samples and labs",
+    "A result read together with the rest of the semen analysis"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

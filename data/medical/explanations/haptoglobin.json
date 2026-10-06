@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "haptoglobin",
+  "title": "Haptoglobin",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-haptoglobin", "title": "MedlinePlus: Haptoglobin Test", "url": "https://medlineplus.gov/lab-tests/haptoglobin-hp-test/", "accessed": "2026-10-06" },
+    { "id": "nci-tumor-markers", "title": "NCI: Tumor Markers", "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "Haptoglobin is a protein made by the liver that binds free hemoglobin released from red blood cells. When red blood cells break down faster than normal, haptoglobin is used up and its blood level falls.",
+  "context": "Haptoglobin is most commonly used to evaluate hemolysis (red blood cell breakdown). Because it is also an acute-phase protein, it can rise during inflammation. Results are interpreted alongside other tests such as LDH, reticulocytes, and a blood smear.",
+  "aboveRange": [
+    "An acute inflammatory response or tissue stress",
+    "Certain infections or autoimmune conditions",
+    "Some medications, including corticosteroids"
+  ],
+  "belowRange": [
+    "Hemolytic anemia (increased red blood cell breakdown)",
+    "A blood transfusion reaction",
+    "Certain inherited conditions affecting red blood cells (such as sickle cell or G6PD deficiency)",
+    "Liver conditions that reduce haptoglobin production"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

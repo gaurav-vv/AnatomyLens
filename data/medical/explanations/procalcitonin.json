@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "procalcitonin",
+  "title": "Procalcitonin",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-procalcitonin", "title": "MedlinePlus: Procalcitonin Test", "url": "https://medlineplus.gov/lab-tests/procalcitonin-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures procalcitonin in the blood. Procalcitonin is a substance that rises in the body in response to a bacterial infection, especially a widespread one. It stays low in viral infections and most non-infectious inflammation.",
+  "context": "Procalcitonin is used in hospital settings to help decide whether an infection is bacterial and to guide antibiotic decisions. It is read together with other infection markers and clinical findings.",
+  "aboveRange": [
+    "A bacterial infection, including widespread infection (sepsis)",
+    "A kidney condition (which can slow procalcitonin clearance)",
+    "Major surgery, burns, or trauma (can temporarily raise levels)",
+    "Certain other conditions, such as medullary thyroid carcinoma"
+  ],
+  "belowRange": [
+    "Low levels are generally normal and suggest a bacterial infection is less likely"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

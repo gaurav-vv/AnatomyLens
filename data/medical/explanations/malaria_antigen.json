@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "malaria_antigen",
+  "title": "Malaria Antigen (Rapid Diagnostic Test)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-malaria", "title": "CDC: Malaria Diagnosis", "url": "https://www.cdc.gov/malaria/diagnosis/", "accessed": "2026-10-06" },
+    { "id": "who-malaria", "title": "WHO: Malaria", "url": "https://www.who.int/news-room/fact-sheets/detail/malaria", "accessed": "2026-10-06" }
+  ],
+  "measures": "This rapid test detects proteins (antigens) produced by malaria parasites in the blood. It helps indicate whether malaria parasites are present.",
+  "context": "Malaria antigen rapid tests are used to detect a current malaria parasite presence, often where microscopy is not immediately available. Results are usually confirmed or complemented by a blood smear.",
+  "aboveRange": [
+    "A current malaria parasite presence in the blood"
+  ],
+  "belowRange": [
+    "No current evidence of malaria antigens",
+    "A very low parasite level may sometimes fall below the test's detection limit"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

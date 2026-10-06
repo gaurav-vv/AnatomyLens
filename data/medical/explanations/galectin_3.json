@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "galectin_3",
+  "title": "Galectin-3",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-galectin-3",
+      "title": "MedlinePlus: Heart Failure Markers",
+      "url": "https://medlineplus.gov/lab-tests/bnp-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures galectin-3, a protein linked with scarring and remodeling of the heart muscle. It is used as a heart-associated marker.",
+  "context": "It is read together with symptoms and other heart tests, and may be tracked over time.",
+  "aboveRange": [
+    "A heart-associated marker that may be followed in heart failure",
+    "A result read with other heart tests and symptoms",
+    "Levels can also rise with some kidney conditions"
+  ],
+  "belowRange": [
+    "A lower galectin-3 level",
+    "A result interpreted together with other heart tests"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

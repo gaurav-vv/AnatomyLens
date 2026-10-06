@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "specific_ige",
+  "title": "Specific IgE (Allergen-Specific)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-specific-ige",
+      "title": "MedlinePlus: Allergy Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/allergy-blood-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures IgE antibodies against a specific allergen, such as a food or pollen. It helps show whether the immune system reacts to that allergen.",
+  "context": "A positive result shows sensitization but not always a real-life allergy. It is read with the person's history of reactions.",
+  "aboveRange": [
+    "Sensitization to the tested allergen, which may or may not cause symptoms",
+    "A result that is most meaningful when it matches a history of reactions",
+    "Higher levels can make a true allergy more likely"
+  ],
+  "belowRange": [
+    "No specific IgE to this allergen detected",
+    "A low result makes an allergy to that allergen less likely"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "hla_b27",
+  "title": "HLA-B27",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-hla-b27",
+      "title": "MedlinePlus: HLA-B27",
+      "url": "https://medlineplus.gov/lab-tests/hla-b27/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for a genetic marker called HLA-B27 on the surface of cells. It is an inherited trait, not an infection.",
+  "context": "Many healthy people carry HLA-B27 and never have related symptoms. The result is used only together with symptoms and other tests.",
+  "aboveRange": [
+    "Presence of the HLA-B27 marker, which is more common in certain inflammatory joint and spine conditions",
+    "A marker that many healthy people also carry without any related condition"
+  ],
+  "belowRange": [
+    "The HLA-B27 marker was not detected",
+    "Not carrying the marker makes some related conditions less likely but does not rule them out"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

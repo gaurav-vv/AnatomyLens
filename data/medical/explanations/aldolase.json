@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "aldolase",
+  "title": "Aldolase",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-aldolase",
+      "title": "MedlinePlus: Aldolase Blood Test",
+      "url": "https://medlineplus.gov/ency/article/003566.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures aldolase, an enzyme found mostly in skeletal muscle. When muscle cells are stressed, more aldolase can enter the blood.",
+  "context": "It is read with other muscle tests such as creatine kinase and with symptoms.",
+  "aboveRange": [
+    "Muscle stress or injury, read together with other muscle tests",
+    "Intense exercise before the test can raise it",
+    "Some muscle inflammation conditions"
+  ],
+  "belowRange": [
+    "A lower aldolase level",
+    "A low level usually has little clinical meaning on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

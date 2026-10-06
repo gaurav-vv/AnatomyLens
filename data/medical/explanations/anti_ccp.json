@@ -1,0 +1,16 @@
+{
+  "normalizedTerm": "anti_ccp",
+  "title": "Anti-CCP (Anti-Cyclic Citrullinated Peptide)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-anti-ccp", "title": "MedlinePlus: Anti-CCP Test", "url": "https://medlineplus.gov/lab-tests/anti-ccp-antibody-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for anti-CCP antibodies in the blood. These antibodies target citrullinated proteins and are strongly associated with rheumatoid arthritis.",
+  "context": "Anti-CCP is considered a specific marker for rheumatoid arthritis and is often measured together with rheumatoid factor. A positive result can appear years before symptoms develop. A negative result does not completely rule out rheumatoid arthritis.",
+  "aboveRange": [
+    "Rheumatoid arthritis (including early stages before symptoms appear)",
+    "Occasionally, other autoimmune conditions"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "myeloperoxidase",
+  "title": "Myeloperoxidase (MPO)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-mpo",
+      "title": "MedlinePlus: Cardiac Risk Assessment",
+      "url": "https://medlineplus.gov/lab-tests/cardiac-risk-assessment/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures myeloperoxidase, an enzyme released by certain white blood cells. It is studied as a marker linked with inflammation in blood vessels.",
+  "context": "It is read together with other cardiovascular markers and the overall clinical picture.",
+  "aboveRange": [
+    "A marker that may be associated with blood-vessel inflammation",
+    "A result read with other cardiovascular markers"
+  ],
+  "belowRange": [
+    "A lower myeloperoxidase level",
+    "A result interpreted alongside other markers"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

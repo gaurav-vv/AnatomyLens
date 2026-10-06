@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "anticardiolipin_igg",
+  "title": "Anticardiolipin Antibody IgG (aCL IgG)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-acl-igg",
+      "title": "MedlinePlus: Antiphospholipid Antibodies",
+      "url": "https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures IgG antibodies against cardiolipin, a type of fat in cell membranes. They belong to a group called antiphospholipid antibodies.",
+  "context": "The result is read with symptoms and other tests, and is usually repeated after about 12 weeks because levels can change.",
+  "aboveRange": [
+    "An association with antiphospholipid syndrome, which can affect blood clotting",
+    "A result often confirmed on a repeat test weeks later",
+    "A temporary rise that can follow some infections or medicines"
+  ],
+  "belowRange": [
+    "No raised anticardiolipin IgG detected",
+    "A single negative result may be repeated if the clinical suspicion is high"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "h_pylori_stool_antigen",
+  "title": "H. pylori Stool Antigen",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-h-pylori-stool",
+      "title": "MedlinePlus: Helicobacter pylori (H. pylori) Tests",
+      "url": "https://medlineplus.gov/lab-tests/h-pylori-tests/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This stool test looks for proteins (antigens) from Helicobacter pylori, a bacterium that can live in the lining of the stomach.",
+  "context": "It is used to find a current H. pylori presence and to check whether treatment has cleared it. Some medicines can affect the result.",
+  "aboveRange": [
+    "A current Helicobacter pylori presence in the stomach",
+    "A result read in light of recent antibiotics or acid-reducing medicines, which can affect it"
+  ],
+  "belowRange": [
+    "No H. pylori antigen detected in this stool sample",
+    "Recent antibiotics or acid-reducing medicines can lower the result and may need to be paused before testing"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

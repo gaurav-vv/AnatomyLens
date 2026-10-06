@@ -1,0 +1,18 @@
+{
+  "normalizedTerm": "urine_leukocyte_esterase",
+  "title": "Urine Leukocyte Esterase",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-urinalysis", "title": "MedlinePlus: Urinalysis", "url": "https://medlineplus.gov/lab-tests/urinalysis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects leukocyte esterase in the urine, an enzyme released by white blood cells. A positive result suggests white blood cells are present in the urine, which can indicate inflammation or an immune response in the urinary tract.",
+  "context": "The test is read together with a urine microscopy for white blood cells and a nitrite test. A positive result does not on its own confirm an infection, because other conditions can also cause white blood cells to appear in urine.",
+  "aboveRange": [
+    "A urinary tract infection",
+    "Inflammation in the kidneys or bladder",
+    "A kidney stone",
+    "Contamination of the sample"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

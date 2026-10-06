@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "beta_2_microglobulin",
+  "title": "Beta-2 Microglobulin",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-b2m",
+      "title": "MedlinePlus: Beta-2 Microglobulin (B2M) Tumor Marker Test",
+      "url": "https://medlineplus.gov/lab-tests/beta-2-microglobulin-b2m-tumor-marker-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This test measures beta-2 microglobulin, a small protein on most cells. Blood levels depend partly on how the kidneys clear it.",
+  "context": "It is used to help follow certain blood conditions and to reflect kidney clearance. It is read with other tests and over time.",
+  "aboveRange": [
+    "Reduced clearance by the kidneys",
+    "An association with some blood conditions, such as certain lymphomas or myeloma, that a doctor may follow",
+    "A result read together with kidney tests and over time"
+  ],
+  "belowRange": [
+    "A lower beta-2 microglobulin level",
+    "A low level is generally of little concern on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

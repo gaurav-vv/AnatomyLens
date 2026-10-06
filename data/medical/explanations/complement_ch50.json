@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "complement_ch50",
+  "title": "Complement CH50 (Total Hemolytic Complement)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-ch50",
+      "title": "MedlinePlus: Complement Test",
+      "url": "https://medlineplus.gov/lab-tests/complement-blood-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures how well the complement system, a group of proteins that help the immune response, works as a whole.",
+  "context": "The result is read with other complement tests (such as C3 and C4) and symptoms.",
+  "aboveRange": [
+    "Higher activity that can be seen with ongoing inflammation",
+    "A result read alongside C3 and C4"
+  ],
+  "belowRange": [
+    "Lower complement activity, which can be seen when complement proteins are being used up in some autoimmune conditions",
+    "An inherited shortage of a complement protein",
+    "A result that may prompt measuring individual complement proteins"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

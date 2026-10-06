@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "glucose_6_phosphate_dehydrogenase",
+  "title": "G6PD (Glucose-6-Phosphate Dehydrogenase)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-g6pd",
+      "title": "MedlinePlus: G6PD Test",
+      "url": "https://medlineplus.gov/lab-tests/g6pd-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures the activity of G6PD, an enzyme that helps protect red blood cells. Low activity is an inherited trait.",
+  "context": "People with low G6PD activity may have red blood cells break down after certain foods, infections or medicines. The result guides which triggers to avoid.",
+  "aboveRange": [
+    "A normal or higher reading, which can also appear falsely high just after a recent breakdown of older red cells",
+    "A result sometimes rechecked later for accuracy"
+  ],
+  "belowRange": [
+    "Lower G6PD activity, an inherited trait that can lead to red blood cells breaking down after certain triggers",
+    "A result that helps identify foods, infections or medicines to avoid"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

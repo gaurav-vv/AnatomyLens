@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "rpr",
+  "title": "RPR Test (Rapid Plasma Reagin, Syphilis Screening)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-syphilis", "title": "MedlinePlus: Syphilis Tests", "url": "https://medlineplus.gov/lab-tests/syphilis-tests/", "accessed": "2026-10-06" },
+    { "id": "cdc-syphilis", "title": "CDC: Syphilis", "url": "https://www.cdc.gov/syphilis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "The RPR (Rapid Plasma Reagin) test is a non-treponemal screening test that detects antibodies the body produces in response to syphilis. Like VDRL, it does not detect the bacterium directly.",
+  "context": "RPR is a screening test and is also used to follow response over time through titres. Because it is non-specific, a reactive result is confirmed with a treponemal-specific test, as other conditions can cause a false positive.",
+  "aboveRange": [
+    "A possible exposure to syphilis (requires confirmatory treponemal testing)",
+    "A false-positive reaction from pregnancy, some autoimmune conditions, or other infections"
+  ],
+  "belowRange": [
+    "No current evidence of syphilis antibodies by this test",
+    "A very early or very late stage exposure may give a non-reactive result"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "selenium",
+  "title": "Selenium",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-selenium", "title": "MedlinePlus: Selenium in Diet", "url": "https://medlineplus.gov/ency/article/002414.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures selenium in the blood. Selenium is an essential trace element that supports thyroid function, reproduction, DNA synthesis, and protection of cells from oxidative changes.",
+  "context": "Selenium comes from foods such as Brazil nuts, seafood, meat, and grains. Soil selenium levels vary by region, which affects food content. Levels are read together with thyroid function and clinical context.",
+  "aboveRange": [
+    "Excessive selenium supplementation (selenosis, which can cause gastrointestinal symptoms, hair and nail changes, and nervous system effects)",
+    "High dietary intake from selenium-rich foods or water"
+  ],
+  "belowRange": [
+    "Poor nutrition or a diet low in selenium-containing foods",
+    "Living in a region with selenium-poor soil",
+    "Conditions that impair nutrient absorption",
+    "Dialysis",
+    "Certain thyroid conditions"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

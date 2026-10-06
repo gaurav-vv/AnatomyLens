@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "anti_nuclear_antibody",
+  "title": "Anti-Nuclear Antibody (ANA)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-ana", "title": "MedlinePlus: ANA (Antinuclear Antibody) Test", "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for antinuclear antibodies in the blood. ANAs are antibodies that mistakenly target the body's own cell nuclei, and their presence can be associated with autoimmune conditions.",
+  "context": "A positive ANA result does not confirm a specific condition. Many healthy people, especially older adults, can have a low positive result. It is used alongside symptoms and other tests to help evaluate autoimmune conditions.",
+  "aboveRange": [
+    "Systemic lupus erythematosus (lupus)",
+    "Other autoimmune conditions such as Sjögren syndrome, scleroderma, or rheumatoid arthritis",
+    "Certain thyroid conditions (Hashimoto or Graves)",
+    "Certain medicines that can trigger a positive result",
+    "A low positive ANA in a healthy person, which is common especially with ageing"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

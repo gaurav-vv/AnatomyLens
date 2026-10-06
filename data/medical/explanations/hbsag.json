@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "hbsag",
+  "title": "Hepatitis B Surface Antigen (HBsAg)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hepb", "title": "MedlinePlus: Hepatitis B Test", "url": "https://medlineplus.gov/lab-tests/hepatitis-b-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hepb", "title": "CDC: Hepatitis B", "url": "https://www.cdc.gov/hepatitis/hbv/", "accessed": "2026-10-06" }
+  ],
+  "measures": "HBsAg is a protein on the surface of the hepatitis B virus. This test detects whether this protein is present in the blood, which indicates that the hepatitis B virus is currently in the body.",
+  "context": "This test is commonly ordered as part of a hepatitis B panel, during routine screening, before vaccination, or when symptoms such as jaundice or elevated liver markers are present. A single positive result is usually confirmed with additional testing.",
+  "aboveRange": [
+    "An active hepatitis B viral presence in the body (acute or chronic)",
+    "Early stage of a new hepatitis B exposure before the immune response clears the virus"
+  ],
+  "belowRange": [
+    "No current evidence of hepatitis B surface antigen in the blood"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

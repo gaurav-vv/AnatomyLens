@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "vitamin_b6",
+  "title": "Vitamin B6 (Pyridoxine)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-vitamin-b6", "title": "MedlinePlus: Vitamin B6", "url": "https://medlineplus.gov/ency/article/003572.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures vitamin B6 (pyridoxine) in the blood. Vitamin B6 is involved in protein metabolism, immune function, brain development, and the formation of hemoglobin.",
+  "context": "Vitamin B6 comes from many foods including poultry, fish, potatoes, and bananas. Deficiency may occur with poor nutrition, heavy alcohol use, or conditions that impair absorption. Very high supplementation can cause nerve-related symptoms.",
+  "aboveRange": [
+    "Excessive supplementation (large doses over a long period may be associated with peripheral nerve changes)"
+  ],
+  "belowRange": [
+    "Poor nutrition or an unbalanced diet",
+    "Heavy alcohol use",
+    "Conditions that impair nutrient absorption",
+    "Certain medicines, including some used for tuberculosis",
+    "Kidney conditions requiring dialysis"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

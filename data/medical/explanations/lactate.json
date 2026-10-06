@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "lactate",
+  "title": "Lactate (Lactic Acid)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-lactic-acid", "title": "MedlinePlus: Lactic Acid Test", "url": "https://medlineplus.gov/lab-tests/lactic-acid-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures lactate (lactic acid) in the blood. Lactate is produced when the body makes energy with less oxygen than usual. It is normally cleared by the liver and kidneys.",
+  "context": "Lactate rises when tissues are not getting enough oxygen or when the body produces more than it can clear. Sample handling (such as a tight tourniquet or clenching the fist) can raise the result. It is read together with other tests and clinical context.",
+  "aboveRange": [
+    "Reduced oxygen delivery to tissues",
+    "Intense exercise",
+    "Widespread infection (sepsis)",
+    "Liver conditions that reduce lactate clearance",
+    "Certain medicines",
+    "Sample collection factors such as a tight tourniquet or clenching the fist"
+  ],
+  "belowRange": [
+    "Low levels are generally not a cause for concern"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

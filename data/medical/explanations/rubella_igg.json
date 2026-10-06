@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "rubella_igg",
+  "title": "Rubella IgG Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-rubella-igg",
+      "title": "MedlinePlus: Rubella Test",
+      "url": "https://medlineplus.gov/lab-tests/rubella-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for IgG antibodies to the rubella (German measles) virus. IgG usually reflects past exposure or vaccination and long-term protection.",
+  "context": "It is often checked before or during pregnancy to see whether a person is protected against rubella.",
+  "aboveRange": [
+    "Likely immunity from a past rubella vaccination or earlier exposure",
+    "A result that generally suggests protection"
+  ],
+  "belowRange": [
+    "Little or no rubella immunity detected",
+    "A result that may lead to a discussion about vaccination when appropriate"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

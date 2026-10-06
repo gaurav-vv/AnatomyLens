@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "cholinesterase",
+  "title": "Cholinesterase (Pseudocholinesterase)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-cholinesterase",
+      "title": "MedlinePlus: Cholinesterase Test",
+      "url": "https://medlineplus.gov/ency/article/003510.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures pseudocholinesterase, an enzyme made by the liver. It is also checked before certain anesthesia and after some pesticide exposures.",
+  "context": "The result is read with the clinical situation. An inherited low level can affect how long certain anesthesia medicines last.",
+  "aboveRange": [
+    "A higher level, which is usually of little concern on its own",
+    "A result read in the clinical context"
+  ],
+  "belowRange": [
+    "A lower level, which can follow some pesticide exposures",
+    "An inherited low level that can affect certain anesthesia medicines",
+    "Reduced liver protein production in some conditions"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

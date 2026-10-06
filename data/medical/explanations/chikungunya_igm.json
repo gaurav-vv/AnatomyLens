@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "chikungunya_igm",
+  "title": "Chikungunya IgM Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-chikungunya", "title": "CDC: Chikungunya Virus", "url": "https://www.cdc.gov/chikungunya/", "accessed": "2026-10-06" },
+    { "id": "who-chikungunya", "title": "WHO: Chikungunya", "url": "https://www.who.int/news-room/fact-sheets/detail/chikungunya", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgM-class antibodies against the chikungunya virus, which is spread by mosquitoes. IgM antibodies are usually the first to appear and suggest a recent exposure.",
+  "context": "Chikungunya IgM typically becomes detectable several days after symptoms begin and can remain for weeks to months. Timing of the test affects interpretation, and it may be combined with other tests.",
+  "aboveRange": [
+    "A recent exposure to the chikungunya virus"
+  ],
+  "belowRange": [
+    "No current evidence of recent chikungunya IgM antibodies",
+    "Testing too early in the course may give a result before antibodies develop"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

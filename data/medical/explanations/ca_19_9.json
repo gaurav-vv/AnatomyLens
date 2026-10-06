@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "ca_19_9",
+  "title": "CA 19-9 (Cancer Antigen 19-9)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-ca199", "title": "MedlinePlus: CA 19-9 Blood Test", "url": "https://medlineplus.gov/lab-tests/ca-19-9-blood-test-pancreatic-cancer/", "accessed": "2026-10-06" },
+    { "id": "nci-tumor-markers", "title": "NCI: Tumor Markers", "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "CA 19-9 is a protein that can be produced by certain cells. This test measures its level in the blood. It is most commonly associated with monitoring pancreatic and biliary conditions.",
+  "context": "CA 19-9 is not specific to any single condition. It is primarily used to help monitor people who already have a known condition, not to screen healthy individuals. Many non-cancer causes can raise CA 19-9.",
+  "aboveRange": [
+    "Bile duct obstruction (a common non-cancer cause)",
+    "Pancreatitis (inflammation of the pancreas)",
+    "Liver conditions or cirrhosis",
+    "Gallbladder conditions",
+    "Certain cancers (pancreatic, bile duct, gallbladder, and others)"
+  ],
+  "belowRange": [
+    "A low level is generally expected",
+    "Some people naturally do not produce CA 19-9 due to their blood-group type"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

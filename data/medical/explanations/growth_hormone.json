@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "growth_hormone",
+  "title": "Growth Hormone (GH)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-growth-hormone", "title": "MedlinePlus: Growth Hormone Tests", "url": "https://medlineplus.gov/lab-tests/growth-hormone-tests/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures growth hormone (GH) in the blood. GH is made by the pituitary gland and is important for growth, body composition, and metabolism.",
+  "context": "GH is released in pulses, mostly at night, so a single measurement may not reflect overall levels. Stimulation or suppression tests are often used. Levels are naturally higher in children and adolescents.",
+  "aboveRange": [
+    "A pituitary gland producing too much growth hormone (acromegaly in adults, gigantism in children)",
+    "A pituitary tumour",
+    "Poor nutrition or fasting (GH can rise when blood sugar is low)"
+  ],
+  "belowRange": [
+    "A pituitary gland that is not making enough growth hormone",
+    "Slow growth in children",
+    "Reduced bone density, increased body fat, or reduced muscle mass in adults with growth hormone deficiency"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

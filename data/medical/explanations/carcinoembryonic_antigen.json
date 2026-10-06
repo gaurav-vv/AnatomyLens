@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "carcinoembryonic_antigen",
+  "title": "CEA (Carcinoembryonic Antigen)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cea", "title": "MedlinePlus: CEA Test", "url": "https://medlineplus.gov/lab-tests/cea-test/", "accessed": "2026-10-06" },
+    { "id": "nci-tumor-markers", "title": "NCI: Tumor Markers", "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "CEA (carcinoembryonic antigen) is a protein that can be present in small amounts normally. This test measures its level in the blood, and is most often used in monitoring rather than screening.",
+  "context": "CEA is not specific to any single condition. It is primarily used to monitor response in people who already have a known condition, not to screen healthy individuals. Many non-cancer causes can raise CEA.",
+  "aboveRange": [
+    "Smoking (one of the most common non-disease causes)",
+    "Inflammatory bowel conditions",
+    "Liver conditions or cirrhosis",
+    "Certain cancers (colorectal, pancreatic, lung, breast, and others)",
+    "Chronic lung conditions"
+  ],
+  "belowRange": [
+    "A low level is generally expected"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

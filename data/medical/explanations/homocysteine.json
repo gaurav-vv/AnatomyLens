@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "homocysteine",
+  "title": "Homocysteine",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-homocysteine", "title": "MedlinePlus: Homocysteine Test", "url": "https://medlineplus.gov/lab-tests/homocysteine-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures homocysteine, an amino acid in the blood. The body normally converts homocysteine into other substances with the help of vitamins B6, B12, and folate.",
+  "context": "A high homocysteine level is associated with a higher chance of heart and blood vessel conditions. It can also indicate a vitamin B12, B6, or folate deficiency. A result is usually read together with vitamin levels and heart health markers.",
+  "aboveRange": [
+    "Vitamin B12, vitamin B6, or folate deficiency",
+    "An inherited condition that affects how the body processes homocysteine (homocystinuria)",
+    "A higher chance of heart and blood vessel conditions",
+    "Kidney conditions",
+    "An underactive thyroid",
+    "Certain medicines"
+  ],
+  "belowRange": [
+    "Low levels are generally not a cause for concern"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

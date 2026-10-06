@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "fecal_occult_blood",
+  "title": "Fecal Occult Blood Test (FOBT / FIT)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-fobt",
+      "title": "MedlinePlus: Fecal Occult Blood Test (FOBT)",
+      "url": "https://medlineplus.gov/lab-tests/fecal-occult-blood-test-fobt/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This stool test looks for small amounts of blood that are not visible to the eye. It is widely used to screen for conditions of the lower digestive tract.",
+  "context": "A positive result shows blood is present but does not identify the source. It is usually followed by a look at the bowel, such as colonoscopy.",
+  "aboveRange": [
+    "Blood somewhere in the digestive tract that a doctor will want to explore",
+    "Possible sources include polyps, hemorrhoids, or inflammation",
+    "Some foods or medicines can affect older guaiac-based tests"
+  ],
+  "belowRange": [
+    "No hidden blood detected in this stool sample",
+    "A negative result does not fully rule out a problem, so screening is repeated on a schedule"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

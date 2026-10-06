@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "ast_alt_ratio",
+  "title": "AST/ALT Ratio (De Ritis Ratio)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-liver-panel", "title": "MedlinePlus: Liver Function Tests", "url": "https://medlineplus.gov/lab-tests/liver-function-tests/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This ratio divides AST (aspartate aminotransferase) by ALT (alanine aminotransferase). Both are liver-associated enzymes, and the ratio helps provide context about the pattern of liver enzyme elevation.",
+  "context": "The ratio is read together with the individual AST and ALT values and other liver markers. The pattern of the ratio can vary with the underlying cause of liver enzyme changes.",
+  "aboveRange": [
+    "Alcohol-related liver conditions (ratio often > 2)",
+    "Cirrhosis, regardless of cause",
+    "Conditions that also affect the heart or muscle (AST is found in those tissues as well)"
+  ],
+  "belowRange": [
+    "Non-alcoholic fatty liver conditions (ALT is often higher than AST)",
+    "Viral hepatitis in its earlier stages"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

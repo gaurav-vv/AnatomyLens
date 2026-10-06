@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "five_prime_nucleotidase",
+  "title": "5' Nucleotidase",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-5-nucleotidase",
+      "title": "MedlinePlus: 5'-Nucleotidase Test",
+      "url": "https://medlineplus.gov/ency/article/003562.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures 5' nucleotidase, an enzyme linked mainly with the liver and bile ducts. It helps show whether a raised alkaline phosphatase is coming from the liver.",
+  "context": "It is usually read together with alkaline phosphatase and other liver tests.",
+  "aboveRange": [
+    "An association with the liver and bile ducts, helping explain a raised alkaline phosphatase",
+    "A result read with other liver tests"
+  ],
+  "belowRange": [
+    "A lower 5' nucleotidase level",
+    "A low result is generally of little concern on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

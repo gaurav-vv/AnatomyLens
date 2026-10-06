@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "ldl_hdl_ratio",
+  "title": "LDL / HDL Ratio",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cholesterol", "title": "MedlinePlus: Cholesterol Levels", "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This ratio divides LDL cholesterol by HDL cholesterol. It compares the 'bad' LDL cholesterol with the 'good' HDL cholesterol as a simple summary of the cholesterol balance.",
+  "context": "A lower ratio generally reflects a more favorable cholesterol balance. The ratio is read together with the individual cholesterol values, triglycerides, and overall clinical risk factors, not on its own.",
+  "aboveRange": [
+    "A higher proportion of LDL relative to HDL",
+    "A diet high in saturated or trans fats",
+    "A sedentary lifestyle",
+    "Genetic factors affecting cholesterol metabolism",
+    "A higher statistical association with heart and blood vessel conditions"
+  ],
+  "belowRange": [
+    "A lower ratio is generally considered favorable"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

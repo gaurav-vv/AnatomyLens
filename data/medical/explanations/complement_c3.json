@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "complement_c3",
+  "title": "Complement C3",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-complement", "title": "MedlinePlus: Complement Tests", "url": "https://medlineplus.gov/lab-tests/complement-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures complement component C3 in the blood. C3 is one of the main proteins in the complement system, a group of proteins that helps the immune system fight infections and clear worn-out cells.",
+  "context": "C3 is usually measured together with C4 and sometimes a total complement (CH50). Changes in complement levels can indicate immune system activation. Levels are read alongside other markers and clinical context.",
+  "aboveRange": [
+    "Acute inflammation or infection (complement proteins can rise as part of the body's response)",
+    "Certain conditions such as ulcerative colitis or thyroiditis"
+  ],
+  "belowRange": [
+    "Autoimmune conditions, especially lupus, in which complement is used up faster",
+    "Kidney conditions associated with complement activation",
+    "Liver conditions (the liver makes most complement proteins)",
+    "Inherited complement deficiency",
+    "Widespread infection (sepsis) that consumes complement"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

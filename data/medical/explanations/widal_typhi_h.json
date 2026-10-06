@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "widal_typhi_h",
+  "title": "Widal Test — Salmonella Typhi H Antigen",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-typhoid", "title": "CDC: Typhoid Fever", "url": "https://www.cdc.gov/typhoid-fever/", "accessed": "2026-10-06" },
+    { "id": "who-typhoid", "title": "WHO: Typhoid", "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid", "accessed": "2026-10-06" }
+  ],
+  "measures": "The Widal test measures antibodies against the H (flagellar) antigen of Salmonella Typhi, the bacterium associated with typhoid fever. The H titre often reflects past exposure or vaccination and tends to persist longer.",
+  "context": "The Widal test reports antibody titres (such as 1:80, 1:160). The H antibody can stay raised for a long time after a past exposure or vaccination, so interpretation depends on local background levels and timing. A rising titre between two samples is more meaningful.",
+  "aboveRange": [
+    "A possible exposure to Salmonella Typhi (current or past)",
+    "Prior vaccination or a previous exposure may keep the titre raised"
+  ],
+  "belowRange": [
+    "No raised Salmonella Typhi H antibody titre detected"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

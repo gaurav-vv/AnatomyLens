@@ -1,0 +1,18 @@
+{
+  "normalizedTerm": "urine_microalbumin",
+  "title": "Urine Microalbumin",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-microalbumin", "title": "MedlinePlus: Microalbumin Creatinine Ratio", "url": "https://medlineplus.gov/lab-tests/microalbumin-creatinine-ratio/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures a very small amount of albumin (a protein) in the urine. Healthy kidneys let very little albumin pass into urine, so higher amounts can indicate an early change in how the kidneys filter.",
+  "context": "Microalbumin testing is often used for people with diabetes or high blood pressure to check kidney health early. A single high result can be from exercise, fever, or dehydration, so it is usually repeated before drawing conclusions.",
+  "aboveRange": [
+    "An early change in how the kidneys filter, which may be associated with diabetes or high blood pressure",
+    "Temporary rise from intense exercise, fever, or dehydration",
+    "A kidney condition",
+    "Certain medicines"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

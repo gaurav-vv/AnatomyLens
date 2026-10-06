@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "urine_rbc",
+  "title": "Urine Red Blood Cells",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-urinalysis", "title": "MedlinePlus: Urinalysis", "url": "https://medlineplus.gov/lab-tests/urinalysis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test counts red blood cells seen under the microscope in a urine sample. Normally very few red blood cells are found in urine.",
+  "context": "A small number of red blood cells can be normal. Higher numbers are sometimes called hematuria and are read together with other urine and blood tests. Vigorous exercise or menstrual contamination can temporarily increase the count.",
+  "aboveRange": [
+    "A urinary tract infection",
+    "Kidney stones",
+    "A kidney condition or inflammation",
+    "A bladder or prostate condition",
+    "Vigorous exercise",
+    "Menstrual contamination",
+    "Certain medicines such as blood thinners"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

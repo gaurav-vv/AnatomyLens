@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "vitamin_b1",
+  "title": "Vitamin B1 (Thiamine)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-thiamine", "title": "MedlinePlus: Thiamine (Vitamin B1)", "url": "https://medlineplus.gov/ency/article/003705.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures vitamin B1 (thiamine) in the blood. Thiamine helps the body convert food into energy and is important for the nervous system and heart.",
+  "context": "Thiamine deficiency can occur with poor nutrition, heavy alcohol use, prolonged IV feeding without supplementation, or conditions that impair absorption. Marked deficiency is associated with beriberi and Wernicke-Korsakoff syndrome.",
+  "aboveRange": [
+    "Thiamine supplementation",
+    "Very high dietary intake (excess is usually excreted in urine)"
+  ],
+  "belowRange": [
+    "Poor nutrition or an unbalanced diet",
+    "Heavy alcohol use",
+    "Conditions that impair nutrient absorption (such as Crohn's or celiac conditions)",
+    "Prolonged IV feeding without thiamine supplementation",
+    "Persistent vomiting or diarrhea"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

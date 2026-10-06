@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "cmv_igm",
+  "title": "Cytomegalovirus (CMV) IgM Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cmv", "title": "MedlinePlus: CMV Tests", "url": "https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/", "accessed": "2026-10-06" },
+    { "id": "cdc-cmv", "title": "CDC: Cytomegalovirus (CMV)", "url": "https://www.cdc.gov/cytomegalovirus/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgM-class antibodies against cytomegalovirus (CMV). IgM antibodies are usually the first to appear and can suggest a more recent exposure or a reactivation.",
+  "context": "CMV IgM is used, often with IgG, to help judge the timing of an exposure. IgM can sometimes persist or be produced again during a reactivation, so results are interpreted alongside IgG and the clinical picture.",
+  "aboveRange": [
+    "A possible recent exposure to cytomegalovirus",
+    "A reactivation of a previous CMV exposure"
+  ],
+  "belowRange": [
+    "No current evidence of recent CMV IgM antibodies"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "estimated_average_glucose",
+  "title": "Estimated Average Glucose (eAG)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-a1c", "title": "MedlinePlus: Hemoglobin A1C Test", "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c/", "accessed": "2026-10-06" }
+  ],
+  "measures": "Estimated average glucose (eAG) converts the hemoglobin A1C result into the same units used for everyday blood sugar readings. It estimates the average blood glucose level over the past two to three months.",
+  "context": "eAG is calculated directly from the A1C value, so anything that affects A1C also affects eAG. It gives a familiar way to understand long-term blood sugar control and is read alongside the A1C and individual glucose readings.",
+  "aboveRange": [
+    "Higher average blood sugar over recent months, as seen with diabetes or prediabetes",
+    "Blood sugar that has been less well controlled",
+    "Conditions that falsely raise A1C, such as iron deficiency anemia"
+  ],
+  "belowRange": [
+    "Lower average blood sugar over recent months",
+    "Conditions that affect red blood cell lifespan, which can falsely lower A1C (such as recent blood loss, hemolysis, or recent transfusion)",
+    "Frequent low blood sugar episodes"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

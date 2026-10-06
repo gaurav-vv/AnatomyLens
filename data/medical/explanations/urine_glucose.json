@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "urine_glucose",
+  "title": "Urine Glucose",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-glucose-urine", "title": "MedlinePlus: Glucose in Urine Test", "url": "https://medlineplus.gov/lab-tests/glucose-in-urine-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for glucose (sugar) in the urine. Normally urine has little or no glucose, because the kidneys reabsorb it back into the blood.",
+  "context": "Glucose can appear in urine when blood sugar is high or when the kidneys handle glucose differently. It can also rise temporarily during pregnancy or after eating a large amount of sugar. A result is usually checked alongside a blood glucose test.",
+  "aboveRange": [
+    "Higher blood sugar, as seen with diabetes",
+    "Pregnancy (gestational changes in how the kidneys handle glucose)",
+    "A kidney-related change in how glucose is reabsorbed",
+    "A large sugar intake before the test",
+    "Certain medicines"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

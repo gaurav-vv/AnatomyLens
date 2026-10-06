@@ -52,7 +52,7 @@ describe("grounding: parseChatRequest", () => {
   });
 
   it("rejects an unknown term (no explanation)", () => {
-    const r = parseChatRequest({ ...valid, term: "vitamin_b6" });
+    const r = parseChatRequest({ ...valid, term: "imaginary_test_xyz123" });
     expect("error" in r).toBe(true);
   });
 

@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "covid_19_antigen",
+  "title": "COVID-19 Antigen Test",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-covid-testing", "title": "CDC: COVID-19 Testing", "url": "https://www.cdc.gov/covid/testing/", "accessed": "2026-10-06" },
+    { "id": "who-covid", "title": "WHO: Coronavirus disease (COVID-19)", "url": "https://www.who.int/health-topics/coronavirus", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects proteins (antigens) from the SARS-CoV-2 virus, which is associated with COVID-19. A positive result suggests the virus is currently present.",
+  "context": "Antigen tests give rapid results and are most reliable when viral levels are high, such as around the time of symptoms. A negative result does not fully rule out the virus, and repeat or molecular (PCR) testing may be advised.",
+  "aboveRange": [
+    "A current SARS-CoV-2 viral presence (an active COVID-19 exposure)"
+  ],
+  "belowRange": [
+    "No current evidence of SARS-CoV-2 antigen",
+    "A low viral level, or testing very early, may give a negative result despite a current exposure"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

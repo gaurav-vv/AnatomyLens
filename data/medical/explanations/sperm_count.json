@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "sperm_count",
+  "title": "Sperm Count (Semen Analysis)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-sperm-count",
+      "title": "MedlinePlus: Semen Analysis",
+      "url": "https://medlineplus.gov/lab-tests/semen-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This test counts how many sperm are present in a semen sample. It is one part of a semen analysis used to help evaluate fertility.",
+  "context": "Results vary between samples, so testing may be repeated. The result is read with motility and morphology.",
+  "aboveRange": [
+    "A sperm count within or above the usual reference range",
+    "A result read together with motility and morphology"
+  ],
+  "belowRange": [
+    "A lower sperm count, which can be affected by recent illness, fever, timing, or lifestyle factors",
+    "A result usually repeated because counts vary between samples"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

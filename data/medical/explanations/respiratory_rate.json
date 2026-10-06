@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "respiratory_rate",
+  "title": "Respiratory Rate",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-vital-signs", "title": "MedlinePlus: Vital Signs", "url": "https://medlineplus.gov/ency/article/002341.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "Respiratory rate is the number of breaths a person takes per minute. It is one of the basic vital signs and reflects how the lungs and body are managing oxygen and carbon dioxide.",
+  "context": "Normal respiratory rate at rest for adults is typically 12 to 20 breaths per minute. It can change with physical activity, anxiety, pain, fever, or altitude. It is measured along with other vital signs.",
+  "aboveRange": [
+    "Anxiety or emotional stress",
+    "Pain",
+    "Fever",
+    "A lung or airway condition",
+    "A heart condition",
+    "An acid-base imbalance in the blood",
+    "Physical exertion"
+  ],
+  "belowRange": [
+    "Certain medicines, especially sedatives or opioids",
+    "A brain or nervous system condition",
+    "Deep sleep"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

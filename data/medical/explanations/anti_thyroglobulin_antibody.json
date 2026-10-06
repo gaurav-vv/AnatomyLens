@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anti_thyroglobulin_antibody",
+  "title": "Anti-Thyroglobulin Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-anti-tg",
+      "title": "MedlinePlus: Thyroid Antibodies",
+      "url": "https://medlineplus.gov/lab-tests/thyroid-antibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures antibodies against thyroglobulin, a protein made by the thyroid gland.",
+  "context": "It is often checked with anti-TPO and, in some situations, alongside a thyroglobulin level after thyroid treatment.",
+  "aboveRange": [
+    "An association with autoimmune thyroid conditions",
+    "A result that can affect how a thyroglobulin level is interpreted"
+  ],
+  "belowRange": [
+    "No raised anti-thyroglobulin antibody detected",
+    "A negative result makes an autoimmune thyroid cause less likely"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

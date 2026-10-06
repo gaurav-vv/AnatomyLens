@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "toxoplasma_igm",
+  "title": "Toxoplasma gondii IgM Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-toxo", "title": "MedlinePlus: Toxoplasmosis Tests", "url": "https://medlineplus.gov/lab-tests/toxoplasmosis-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-toxo", "title": "CDC: Toxoplasmosis", "url": "https://www.cdc.gov/toxoplasmosis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgM-class antibodies against Toxoplasma gondii, a parasite. IgM antibodies are usually the first to appear and can suggest a more recent exposure.",
+  "context": "Toxoplasma IgM is used, often with IgG, to help judge the timing of an exposure. IgM can sometimes persist for a long time or give a false-positive result, so confirmatory testing may be needed, especially in pregnancy.",
+  "aboveRange": [
+    "A possible recent exposure to Toxoplasma gondii",
+    "IgM can occasionally remain raised long after an exposure, or be a false positive"
+  ],
+  "belowRange": [
+    "No current evidence of recent Toxoplasma IgM antibodies"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "cystatin_c",
+  "title": "Cystatin C",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cystatin-c", "title": "MedlinePlus: Cystatin C Test", "url": "https://medlineplus.gov/lab-tests/cystatin-c/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures cystatin C in the blood. Cystatin C is a small protein produced at a steady rate by all cells with a nucleus. The kidneys filter it from the blood, so its level reflects how well the kidneys are filtering.",
+  "context": "Unlike creatinine, cystatin C is less affected by muscle mass, diet, or sex, so it can provide a more consistent estimate of kidney function in some people. It is often used alongside creatinine and eGFR.",
+  "aboveRange": [
+    "A change in how well the kidneys filter",
+    "An overactive thyroid (can slightly raise cystatin C)",
+    "High-dose corticosteroid use"
+  ],
+  "belowRange": [
+    "An underactive thyroid (can slightly lower cystatin C)",
+    "Low levels are generally not a cause for concern"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

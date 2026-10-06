@@ -90,15 +90,59 @@
       "id": "inflammation_immunity",
       "displayName": "Inflammation and immunity",
       "note": "Proteins linked to inflammation and the immune system, measured in blood: shown on the blood vessels."
+    },
+    {
+      "id": "serology",
+      "displayName": "Serology and infectious disease",
+      "note": "Tests for antibodies or antigens related to infections. The organ most associated with that infection is shown when applicable."
+    },
+    {
+      "id": "tumor_markers",
+      "displayName": "Tumor markers",
+      "note": "Proteins measured in blood that can be associated with certain organs. Shown on the associated organ or on the blood vessels."
+    },
+    {
+      "id": "autoimmune",
+      "displayName": "Autoimmune and rheumatology",
+      "note": "Antibodies and related tests linked to autoimmune and rheumatic conditions, measured in blood: shown on the blood vessels, or nothing when the affected tissue is not in the model."
+    },
+    {
+      "id": "stool",
+      "displayName": "Stool tests",
+      "note": "Tests on a stool sample. The part of the digestive tract most associated with the test is shown."
+    },
+    {
+      "id": "semen",
+      "displayName": "Semen analysis",
+      "note": "Tests on a semen sample. The testes make sperm, so they are shown."
+    },
+    {
+      "id": "enzymes",
+      "displayName": "Enzymes and specialized tests",
+      "note": "Enzymes and specialized blood tests. The organ most associated with the enzyme is shown, or the blood vessels when it is measured in blood without one organ."
     }
   ],
   "terms": [
     {
       "normalizedTerm": "creatinine",
       "displayName": "Creatinine",
-      "synonyms": ["creatinine", "serum creatinine", "blood creatinine", "s. creatinine", "creat"],
+      "synonyms": [
+        "creatinine",
+        "serum creatinine",
+        "blood creatinine",
+        "s. creatinine",
+        "creat",
+        "cr",
+        "cre",
+        "crtn",
+        "sr creatinine",
+        "serum creat"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Creatinine is filtered from the blood by the kidneys, so it is commonly used as a kidney-associated marker.",
@@ -107,9 +151,21 @@
     {
       "normalizedTerm": "estimated_glomerular_filtration_rate",
       "displayName": "eGFR (estimated glomerular filtration rate)",
-      "synonyms": ["egfr", "estimated gfr", "estimated glomerular filtration rate", "gfr estimated"],
+      "synonyms": [
+        "egfr",
+        "estimated gfr",
+        "estimated glomerular filtration rate",
+        "gfr estimated",
+        "gfr",
+        "egfr ckd epi",
+        "egfr mdrd",
+        "glomerular filtration rate"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "eGFR estimates how much blood the kidneys filter each minute.",
@@ -118,9 +174,23 @@
     {
       "normalizedTerm": "alanine_aminotransferase",
       "displayName": "ALT (alanine aminotransferase)",
-      "synonyms": ["alt", "alanine aminotransferase", "alanine transaminase", "sgpt", "alt sgpt", "sgpt alt"],
+      "synonyms": [
+        "alt",
+        "alanine aminotransferase",
+        "alanine transaminase",
+        "sgpt",
+        "alt sgpt",
+        "sgpt alt",
+        "serum alt",
+        "glutamic pyruvic transaminase",
+        "gpt",
+        "serum gpt",
+        "alt glutamic pyruvic transaminase"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "ALT is an enzyme found mainly in the liver, so it is commonly used as a liver-associated marker.",
@@ -129,9 +199,22 @@
     {
       "normalizedTerm": "blood_urea_nitrogen",
       "displayName": "BUN (blood urea nitrogen)",
-      "synonyms": ["bun", "blood urea nitrogen", "urea nitrogen", "serum bun", "s. bun", "bun serum"],
+      "synonyms": [
+        "bun",
+        "blood urea nitrogen",
+        "urea nitrogen",
+        "serum bun",
+        "s. bun",
+        "bun serum",
+        "urea nitrogen blood",
+        "blood urea n",
+        "nitrogen urea"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Urea nitrogen is a waste product that the kidneys remove from the blood, so BUN is commonly used as a kidney-associated marker.",
@@ -140,9 +223,21 @@
     {
       "normalizedTerm": "urea",
       "displayName": "Urea",
-      "synonyms": ["urea", "blood urea", "serum urea", "s. urea", "urea serum", "urea blood"],
+      "synonyms": [
+        "urea",
+        "blood urea",
+        "serum urea",
+        "s. urea",
+        "urea serum",
+        "urea blood",
+        "ur",
+        "carbamide"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Urea is a waste product that the kidneys remove from the blood, so it is commonly used as a kidney-associated marker.",
@@ -151,9 +246,24 @@
     {
       "normalizedTerm": "aspartate_aminotransferase",
       "displayName": "AST (aspartate aminotransferase)",
-      "synonyms": ["ast", "aspartate aminotransferase", "aspartate transaminase", "sgot", "ast sgot", "sgot ast", "serum glutamic oxaloacetic transaminase"],
+      "synonyms": [
+        "ast",
+        "aspartate aminotransferase",
+        "aspartate transaminase",
+        "sgot",
+        "ast sgot",
+        "sgot ast",
+        "serum glutamic oxaloacetic transaminase",
+        "serum ast",
+        "glutamic oxaloacetic transaminase",
+        "got",
+        "serum got",
+        "serum sgot"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "AST is an enzyme found mainly in the liver (and also in the heart and muscles), so it is commonly used as a liver-associated marker.",
@@ -162,9 +272,20 @@
     {
       "normalizedTerm": "gamma_glutamyl_transferase",
       "displayName": "GGT (gamma-glutamyl transferase)",
-      "synonyms": ["ggt", "gamma gt", "ggtp", "gamma glutamyl transferase", "gamma glutamyl transpeptidase"],
+      "synonyms": [
+        "ggt",
+        "gamma gt",
+        "ggtp",
+        "gamma glutamyl transferase",
+        "gamma glutamyl transpeptidase",
+        "serum ggt",
+        "gamma gt serum",
+        "ggt serum"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "GGT is an enzyme found mainly in the liver, so it is commonly used as a liver-associated marker.",
@@ -173,9 +294,25 @@
     {
       "normalizedTerm": "bilirubin_total",
       "displayName": "Bilirubin, total",
-      "synonyms": ["bilirubin total", "total bilirubin", "serum bilirubin total", "s. bilirubin total", "t. bilirubin", "tbil", "total serum bilirubin"],
+      "synonyms": [
+        "bilirubin total",
+        "total bilirubin",
+        "serum bilirubin total",
+        "s. bilirubin total",
+        "t. bilirubin",
+        "tbil",
+        "total serum bilirubin",
+        "bilirubin",
+        "bili total",
+        "sr bilirubin",
+        "total bili",
+        "bil total",
+        "serum bilirubin"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Bilirubin is removed from the blood by the liver, so it is commonly used as a liver-associated marker.",
@@ -184,9 +321,22 @@
     {
       "normalizedTerm": "bilirubin_direct",
       "displayName": "Bilirubin, direct (conjugated)",
-      "synonyms": ["bilirubin direct", "direct bilirubin", "conjugated bilirubin", "d. bilirubin", "bilirubin conjugated", "bilirubin conjugated direct", "conjugated direct bilirubin"],
+      "synonyms": [
+        "bilirubin direct",
+        "direct bilirubin",
+        "conjugated bilirubin",
+        "d. bilirubin",
+        "bilirubin conjugated",
+        "bilirubin conjugated direct",
+        "conjugated direct bilirubin",
+        "dbil",
+        "direct bili",
+        "bili direct"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Direct bilirubin is bilirubin already processed by the liver, so it is commonly used as a liver-associated marker.",
@@ -195,9 +345,21 @@
     {
       "normalizedTerm": "bilirubin_indirect",
       "displayName": "Bilirubin, indirect (unconjugated)",
-      "synonyms": ["bilirubin indirect", "indirect bilirubin", "unconjugated bilirubin", "i. bilirubin", "bilirubin unconjugated"],
+      "synonyms": [
+        "bilirubin indirect",
+        "indirect bilirubin",
+        "unconjugated bilirubin",
+        "i. bilirubin",
+        "bilirubin unconjugated",
+        "indirect bili",
+        "bili indirect",
+        "unconj bilirubin",
+        "unconj bili"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Indirect bilirubin is bilirubin not yet processed by the liver; it is reported as part of liver-associated bilirubin testing.",
@@ -206,9 +368,17 @@
     {
       "normalizedTerm": "lipase",
       "displayName": "Lipase",
-      "synonyms": ["lipase", "serum lipase", "s. lipase", "lipase serum"],
+      "synonyms": [
+        "lipase",
+        "serum lipase",
+        "s. lipase",
+        "lipase serum",
+        "pancreatic lipase"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["pancreas"],
+      "associatedStructures": [
+        "pancreas"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Most lipase in the blood is made by the pancreas, so it is commonly used as a pancreas-associated marker.",
@@ -217,9 +387,22 @@
     {
       "normalizedTerm": "cardiac_troponin_i",
       "displayName": "Troponin I (cardiac)",
-      "synonyms": ["troponin i", "cardiac troponin i", "ctni", "tni", "hs troponin i", "high sensitivity troponin i", "hs-ctni"],
+      "synonyms": [
+        "troponin i",
+        "cardiac troponin i",
+        "ctni",
+        "tni",
+        "hs troponin i",
+        "high sensitivity troponin i",
+        "hs-ctni",
+        "trop i",
+        "troponin 1",
+        "cardiac trop i"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["heart"],
+      "associatedStructures": [
+        "heart"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Troponin is a protein found in heart muscle cells, so it is used as a heart-associated marker.",
@@ -228,9 +411,21 @@
     {
       "normalizedTerm": "cardiac_troponin_t",
       "displayName": "Troponin T (cardiac)",
-      "synonyms": ["troponin t", "cardiac troponin t", "ctnt", "tnt", "hs troponin t", "high sensitivity troponin t", "hs-ctnt"],
+      "synonyms": [
+        "troponin t",
+        "cardiac troponin t",
+        "ctnt",
+        "tnt",
+        "hs troponin t",
+        "high sensitivity troponin t",
+        "hs-ctnt",
+        "trop t",
+        "cardiac trop t"
+      ],
       "category": "laboratory_marker",
-      "associatedStructures": ["heart"],
+      "associatedStructures": [
+        "heart"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Troponin is a protein found in heart muscle cells, so it is used as a heart-associated marker.",
@@ -239,10 +434,19 @@
     {
       "normalizedTerm": "albumin",
       "displayName": "Albumin",
-      "synonyms": ["albumin", "serum albumin", "s. albumin", "albumin serum"],
+      "synonyms": [
+        "albumin",
+        "serum albumin",
+        "s. albumin",
+        "albumin serum",
+        "alb",
+        "sr albumin"
+      ],
       "category": "laboratory_marker",
       "group": "liver",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Albumin is a protein made by the liver, so it is commonly used as a liver-associated marker."
@@ -250,10 +454,23 @@
     {
       "normalizedTerm": "alkaline_phosphatase",
       "displayName": "ALP (alkaline phosphatase)",
-      "synonyms": ["alkaline phosphatase", "alp", "serum alkaline phosphatase", "s. alkaline phosphatase", "alk phos", "alkaline phosphatase alp"],
+      "synonyms": [
+        "alkaline phosphatase",
+        "alp",
+        "serum alkaline phosphatase",
+        "s. alkaline phosphatase",
+        "alk phos",
+        "alkaline phosphatase alp",
+        "serum alp",
+        "alk phosphatase",
+        "alkp"
+      ],
       "category": "laboratory_marker",
       "group": "liver",
-      "associatedStructures": ["liver", "layer:skeleton"],
+      "associatedStructures": [
+        "liver",
+        "layer:skeleton"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "ALP is an enzyme found mainly in the liver and the bones, so both are shown."
@@ -261,10 +478,22 @@
     {
       "normalizedTerm": "ast_alt_ratio",
       "displayName": "AST/ALT ratio",
-      "synonyms": ["ast alt ratio", "sgot sgpt ratio", "ast sgot alt sgpt ratio", "ast sgot alt sgpt ratio de", "ast sgot alt sgpt ratio de ritis", "de ritis ratio"],
+      "synonyms": [
+        "ast alt ratio",
+        "sgot sgpt ratio",
+        "ast sgot alt sgpt ratio",
+        "ast sgot alt sgpt ratio de",
+        "ast sgot alt sgpt ratio de ritis",
+        "de ritis ratio",
+        "deritis",
+        "sgot sgpt",
+        "ast alt"
+      ],
       "category": "laboratory_marker",
       "group": "liver",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "This is the ratio of two liver-associated enzymes (AST and ALT)."
@@ -272,10 +501,21 @@
     {
       "normalizedTerm": "uric_acid",
       "displayName": "Uric acid",
-      "synonyms": ["uric acid", "serum uric acid", "s. uric acid", "uric acid serum"],
+      "synonyms": [
+        "uric acid",
+        "serum uric acid",
+        "s. uric acid",
+        "uric acid serum",
+        "urate",
+        "serum urate",
+        "sr uric acid"
+      ],
       "category": "laboratory_marker",
       "group": "kidneys",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Uric acid is removed from the blood mainly by the kidneys, so it is shown with the kidneys."
@@ -283,10 +523,23 @@
     {
       "normalizedTerm": "total_protein",
       "displayName": "Total protein",
-      "synonyms": ["protein total", "total protein", "serum total protein", "s. total protein", "total proteins"],
+      "synonyms": [
+        "protein total",
+        "total protein",
+        "serum total protein",
+        "s. total protein",
+        "total proteins",
+        "tp",
+        "serum protein",
+        "total serum protein",
+        "serum proteins"
+      ],
       "category": "laboratory_marker",
       "group": "blood_proteins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -294,10 +547,19 @@
     {
       "normalizedTerm": "globulin",
       "displayName": "Globulin",
-      "synonyms": ["globulin", "serum globulin", "s. globulin"],
+      "synonyms": [
+        "globulin",
+        "serum globulin",
+        "s. globulin",
+        "serum globulins",
+        "glob"
+      ],
       "category": "laboratory_marker",
       "group": "blood_proteins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -305,10 +567,17 @@
     {
       "normalizedTerm": "albumin_globulin_ratio",
       "displayName": "A/G ratio",
-      "synonyms": ["a g ratio", "albumin globulin ratio"],
+      "synonyms": [
+        "a g ratio",
+        "albumin globulin ratio",
+        "alb glob ratio"
+      ],
       "category": "laboratory_marker",
       "group": "blood_proteins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -316,7 +585,19 @@
     {
       "normalizedTerm": "thyroid_stimulating_hormone",
       "displayName": "TSH (thyroid-stimulating hormone)",
-      "synonyms": ["tsh", "thyroid stimulating hormone", "tsh ultrasensitive", "ultrasensitive tsh", "tsh ultrasensitive 4thgen", "tsh 3rd generation", "tsh 4th generation", "serum tsh"],
+      "synonyms": [
+        "tsh",
+        "thyroid stimulating hormone",
+        "tsh ultrasensitive",
+        "ultrasensitive tsh",
+        "tsh ultrasensitive 4thgen",
+        "tsh 3rd generation",
+        "tsh 4th generation",
+        "serum tsh",
+        "thyroid stimulating hormone tsh",
+        "thyrotropin",
+        "serum tsh ultrasensitive"
+      ],
       "category": "laboratory_marker",
       "group": "thyroid",
       "associatedStructures": [],
@@ -327,7 +608,17 @@
     {
       "normalizedTerm": "triiodothyronine_total",
       "displayName": "T3, total",
-      "synonyms": ["t3", "total t3", "t3 total", "triiodothyronine", "tri iodothyronine t3 total", "triiodothyronine total"],
+      "synonyms": [
+        "t3",
+        "total t3",
+        "t3 total",
+        "triiodothyronine",
+        "tri iodothyronine t3 total",
+        "triiodothyronine total",
+        "total triiodothyronine",
+        "serum t3",
+        "tt3"
+      ],
       "category": "laboratory_marker",
       "group": "thyroid",
       "associatedStructures": [],
@@ -338,7 +629,17 @@
     {
       "normalizedTerm": "thyroxine_total",
       "displayName": "T4, total",
-      "synonyms": ["t4", "total t4", "t4 total", "thyroxine", "thyroxine t4 total", "thyroxine total"],
+      "synonyms": [
+        "t4",
+        "total t4",
+        "t4 total",
+        "thyroxine",
+        "thyroxine t4 total",
+        "thyroxine total",
+        "total thyroxine",
+        "serum t4",
+        "tt4"
+      ],
       "category": "laboratory_marker",
       "group": "thyroid",
       "associatedStructures": [],
@@ -349,7 +650,13 @@
     {
       "normalizedTerm": "triiodothyronine_free",
       "displayName": "Free T3",
-      "synonyms": ["free t3", "ft3", "free triiodothyronine"],
+      "synonyms": [
+        "free t3",
+        "ft3",
+        "free triiodothyronine",
+        "t3 free",
+        "serum free t3"
+      ],
       "category": "laboratory_marker",
       "group": "thyroid",
       "associatedStructures": [],
@@ -360,7 +667,13 @@
     {
       "normalizedTerm": "thyroxine_free",
       "displayName": "Free T4",
-      "synonyms": ["free t4", "ft4", "free thyroxine"],
+      "synonyms": [
+        "free t4",
+        "ft4",
+        "free thyroxine",
+        "t4 free",
+        "serum free t4"
+      ],
       "category": "laboratory_marker",
       "group": "thyroid",
       "associatedStructures": [],
@@ -371,10 +684,30 @@
     {
       "normalizedTerm": "glucose_fasting",
       "displayName": "Glucose, fasting",
-      "synonyms": ["glucose fasting", "fasting glucose", "fasting blood sugar", "fbs", "blood sugar fasting", "plasma glucose fasting", "glucose fasting naf plasma", "fasting plasma glucose", "glucose fasting plasma"],
+      "synonyms": [
+        "glucose fasting",
+        "fasting glucose",
+        "fasting blood sugar",
+        "fbs",
+        "blood sugar fasting",
+        "plasma glucose fasting",
+        "glucose fasting naf plasma",
+        "fasting plasma glucose",
+        "glucose fasting plasma",
+        "glu fasting",
+        "f glucose",
+        "sugar fasting",
+        "fasting sugar",
+        "fbg",
+        "fasting blood glucose",
+        "gluc fasting"
+      ],
       "category": "laboratory_marker",
       "group": "blood_sugar",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -382,10 +715,31 @@
     {
       "normalizedTerm": "glucose_post_prandial",
       "displayName": "Glucose, post-meal",
-      "synonyms": ["glucose pp", "glucose post prandial", "post prandial blood sugar", "ppbs", "post prandial glucose", "glucose pp naf plasma"],
+      "synonyms": [
+        "glucose pp",
+        "glucose post prandial",
+        "post prandial blood sugar",
+        "ppbs",
+        "post prandial glucose",
+        "glucose pp naf plasma",
+        "pp glucose",
+        "pp blood sugar",
+        "post meal glucose",
+        "post meal blood sugar",
+        "glucose 2 hr pp",
+        "glucose after food",
+        "2 hr pp glucose",
+        "ppmbs",
+        "blood sugar pp",
+        "2hpp",
+        "2 hr ppbs"
+      ],
       "category": "laboratory_marker",
       "group": "blood_sugar",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -393,10 +747,27 @@
     {
       "normalizedTerm": "glucose_random",
       "displayName": "Glucose, random",
-      "synonyms": ["glucose random", "random blood sugar", "rbs", "random glucose", "glucose"],
+      "synonyms": [
+        "glucose random",
+        "random blood sugar",
+        "rbs",
+        "random glucose",
+        "glucose",
+        "blood sugar",
+        "blood glucose",
+        "rbs glucose",
+        "sugar random",
+        "random sugar",
+        "plasma glucose",
+        "serum glucose",
+        "glu"
+      ],
       "category": "laboratory_marker",
       "group": "blood_sugar",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -404,10 +775,26 @@
     {
       "normalizedTerm": "hemoglobin_a1c",
       "displayName": "HbA1c",
-      "synonyms": ["hba1c", "hba1c glycated hemoglobin", "glycated hemoglobin", "glycated haemoglobin", "glycosylated hemoglobin", "glycosylated haemoglobin", "a1c", "hemoglobin a1c", "haemoglobin a1c"],
+      "synonyms": [
+        "hba1c",
+        "hba1c glycated hemoglobin",
+        "glycated hemoglobin",
+        "glycated haemoglobin",
+        "glycosylated hemoglobin",
+        "glycosylated haemoglobin",
+        "a1c",
+        "hemoglobin a1c",
+        "haemoglobin a1c",
+        "ghb",
+        "glycohemoglobin",
+        "glycohaemoglobin"
+      ],
       "category": "laboratory_marker",
       "group": "blood_sugar",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -415,10 +802,20 @@
     {
       "normalizedTerm": "estimated_average_glucose",
       "displayName": "Estimated average glucose",
-      "synonyms": ["estimated average glucose", "eag", "mean blood glucose"],
+      "synonyms": [
+        "estimated average glucose",
+        "eag",
+        "mean blood glucose",
+        "avg glucose",
+        "average glucose",
+        "mean glucose"
+      ],
       "category": "laboratory_marker",
       "group": "blood_sugar",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -426,10 +823,20 @@
     {
       "normalizedTerm": "hemoglobin",
       "displayName": "Haemoglobin",
-      "synonyms": ["hemoglobin", "haemoglobin", "hb", "hgb"],
+      "synonyms": [
+        "hemoglobin",
+        "haemoglobin",
+        "hb",
+        "hgb",
+        "total hemoglobin",
+        "total haemoglobin"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -437,10 +844,25 @@
     {
       "normalizedTerm": "hematocrit",
       "displayName": "PCV / haematocrit",
-      "synonyms": ["pcv", "packed cell volume", "hematocrit", "haematocrit", "hct", "hematocrit pcv", "haematocrit pcv", "pcv hematocrit", "pcv haematocrit"],
+      "synonyms": [
+        "pcv",
+        "packed cell volume",
+        "hematocrit",
+        "haematocrit",
+        "hct",
+        "hematocrit pcv",
+        "haematocrit pcv",
+        "pcv hematocrit",
+        "pcv haematocrit",
+        "hct packed cell volume",
+        "haematocrit hct"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -448,10 +870,23 @@
     {
       "normalizedTerm": "red_blood_cell_count",
       "displayName": "RBC count",
-      "synonyms": ["rbc count", "rbc", "red blood cell count", "red cell count", "total rbc count"],
+      "synonyms": [
+        "rbc count",
+        "rbc",
+        "red blood cell count",
+        "red cell count",
+        "total rbc count",
+        "erythrocyte count",
+        "erythrocytes",
+        "total rbc",
+        "rbc total"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -459,10 +894,17 @@
     {
       "normalizedTerm": "mean_corpuscular_volume",
       "displayName": "MCV",
-      "synonyms": ["mcv", "mean corpuscular volume"],
+      "synonyms": [
+        "mcv",
+        "mean corpuscular volume",
+        "mean cell volume"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -470,10 +912,19 @@
     {
       "normalizedTerm": "mean_corpuscular_hemoglobin",
       "displayName": "MCH",
-      "synonyms": ["mch", "mean corpuscular hemoglobin", "mean corpuscular haemoglobin"],
+      "synonyms": [
+        "mch",
+        "mean corpuscular hemoglobin",
+        "mean corpuscular haemoglobin",
+        "mean cell hemoglobin",
+        "mean cell haemoglobin"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -481,10 +932,19 @@
     {
       "normalizedTerm": "mean_corpuscular_hemoglobin_concentration",
       "displayName": "MCHC",
-      "synonyms": ["mchc", "mean corpuscular hemoglobin concentration", "mean corpuscular haemoglobin concentration"],
+      "synonyms": [
+        "mchc",
+        "mean corpuscular hemoglobin concentration",
+        "mean corpuscular haemoglobin concentration",
+        "mean cell hemoglobin concentration",
+        "mean cell haemoglobin concentration"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -492,10 +952,19 @@
     {
       "normalizedTerm": "red_cell_distribution_width_cv",
       "displayName": "RDW-CV",
-      "synonyms": ["rdw cv", "rdw", "red cell distribution width"],
+      "synonyms": [
+        "rdw cv",
+        "rdw",
+        "red cell distribution width",
+        "rdw cv percent",
+        "red cell distribution width cv"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -503,10 +972,17 @@
     {
       "normalizedTerm": "red_cell_distribution_width_sd",
       "displayName": "RDW-SD",
-      "synonyms": ["rdw sd"],
+      "synonyms": [
+        "rdw sd",
+        "rdw sd fl",
+        "red cell distribution width sd"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -514,10 +990,29 @@
     {
       "normalizedTerm": "white_blood_cell_count",
       "displayName": "TLC / WBC count",
-      "synonyms": ["total leucocyte count tlc", "total leucocyte count", "total leukocyte count", "tlc", "wbc count", "wbc", "white blood cell count", "corrected tlc", "total wbc count"],
+      "synonyms": [
+        "total leucocyte count tlc",
+        "total leucocyte count",
+        "total leukocyte count",
+        "tlc",
+        "wbc count",
+        "wbc",
+        "white blood cell count",
+        "corrected tlc",
+        "total wbc count",
+        "leucocyte count",
+        "leukocyte count",
+        "white cell count",
+        "total wbc",
+        "wbc total",
+        "total white blood cell count"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -525,10 +1020,26 @@
     {
       "normalizedTerm": "neutrophils",
       "displayName": "Neutrophils",
-      "synonyms": ["neutrophils", "neutrophil", "neutrophils absolute", "absolute neutrophil count", "anc"],
+      "synonyms": [
+        "neutrophils",
+        "neutrophil",
+        "neutrophils absolute",
+        "absolute neutrophil count",
+        "anc",
+        "neutrophils percent",
+        "neutrophil count",
+        "neut",
+        "neutro",
+        "segmented neutrophils",
+        "polymorphs",
+        "poly"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -536,10 +1047,23 @@
     {
       "normalizedTerm": "lymphocytes",
       "displayName": "Lymphocytes",
-      "synonyms": ["lymphocytes", "lymphocyte", "lymphocytes absolute", "absolute lymphocyte count", "alc"],
+      "synonyms": [
+        "lymphocytes",
+        "lymphocyte",
+        "lymphocytes absolute",
+        "absolute lymphocyte count",
+        "alc",
+        "lymphocytes percent",
+        "lymphocyte count",
+        "lymph",
+        "lympho"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -547,10 +1071,23 @@
     {
       "normalizedTerm": "eosinophils",
       "displayName": "Eosinophils",
-      "synonyms": ["eosinophils", "eosinophil", "eosinophils absolute", "absolute eosinophil count", "aec"],
+      "synonyms": [
+        "eosinophils",
+        "eosinophil",
+        "eosinophils absolute",
+        "absolute eosinophil count",
+        "aec",
+        "eosinophils percent",
+        "eosinophil count",
+        "eos",
+        "eosino"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -558,10 +1095,22 @@
     {
       "normalizedTerm": "monocytes",
       "displayName": "Monocytes",
-      "synonyms": ["monocytes", "monocyte", "monocytes absolute", "absolute monocyte count"],
+      "synonyms": [
+        "monocytes",
+        "monocyte",
+        "monocytes absolute",
+        "absolute monocyte count",
+        "monocytes percent",
+        "monocyte count",
+        "mono",
+        "amc"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -569,10 +1118,22 @@
     {
       "normalizedTerm": "basophils",
       "displayName": "Basophils",
-      "synonyms": ["basophils", "basophil", "basophils absolute", "absolute basophil count"],
+      "synonyms": [
+        "basophils",
+        "basophil",
+        "basophils absolute",
+        "absolute basophil count",
+        "basophils percent",
+        "basophil count",
+        "baso",
+        "abc"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -580,10 +1141,19 @@
     {
       "normalizedTerm": "neutrophil_lymphocyte_ratio",
       "displayName": "Neutrophil/lymphocyte ratio",
-      "synonyms": ["neutrophil lymphocyte ratio nlr", "neutrophil lymphocyte ratio", "nlr"],
+      "synonyms": [
+        "neutrophil lymphocyte ratio nlr",
+        "neutrophil lymphocyte ratio",
+        "nlr",
+        "nl ratio",
+        "neut lymph ratio"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -591,10 +1161,22 @@
     {
       "normalizedTerm": "platelet_count",
       "displayName": "Platelet count",
-      "synonyms": ["platelet count", "platelets", "plt", "platelet"],
+      "synonyms": [
+        "platelet count",
+        "platelets",
+        "plt",
+        "platelet",
+        "thrombocyte count",
+        "thrombocytes",
+        "total platelet count",
+        "platelet total count"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -602,10 +1184,17 @@
     {
       "normalizedTerm": "mean_platelet_volume",
       "displayName": "MPV",
-      "synonyms": ["mpv", "mean platelet volume"],
+      "synonyms": [
+        "mpv",
+        "mean platelet volume",
+        "mean plt volume"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -613,10 +1202,17 @@
     {
       "normalizedTerm": "platelet_distribution_width",
       "displayName": "PDW",
-      "synonyms": ["pdw", "platelet distribution width"],
+      "synonyms": [
+        "pdw",
+        "platelet distribution width",
+        "plt distribution width"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -624,10 +1220,25 @@
     {
       "normalizedTerm": "cholesterol_total",
       "displayName": "Total cholesterol",
-      "synonyms": ["total cholesterol", "cholesterol total", "cholesterol", "serum cholesterol", "s. cholesterol"],
+      "synonyms": [
+        "total cholesterol",
+        "cholesterol total",
+        "cholesterol",
+        "serum cholesterol",
+        "s. cholesterol",
+        "tc",
+        "total chol",
+        "chol total",
+        "chol",
+        "t cholesterol",
+        "serum cholesterol total"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -635,10 +1246,22 @@
     {
       "normalizedTerm": "triglycerides",
       "displayName": "Triglycerides",
-      "synonyms": ["triglycerides", "triglyceride", "serum triglycerides", "tg"],
+      "synonyms": [
+        "triglycerides",
+        "triglyceride",
+        "serum triglycerides",
+        "tg",
+        "trigs",
+        "serum tg",
+        "trigly",
+        "serum triglyceride"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -646,10 +1269,23 @@
     {
       "normalizedTerm": "hdl_cholesterol",
       "displayName": "HDL cholesterol",
-      "synonyms": ["hdl cholesterol", "hdl", "hdl c", "cholesterol hdl", "hdl cholesterol direct"],
+      "synonyms": [
+        "hdl cholesterol",
+        "hdl",
+        "hdl c",
+        "cholesterol hdl",
+        "hdl cholesterol direct",
+        "high density lipoprotein",
+        "hdl direct",
+        "hdl chol",
+        "serum hdl"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -657,10 +1293,24 @@
     {
       "normalizedTerm": "ldl_cholesterol",
       "displayName": "LDL cholesterol",
-      "synonyms": ["ldl cholesterol", "ldl", "ldl c", "cholesterol ldl", "ldl cholesterol direct", "ldl cholesterol calculated"],
+      "synonyms": [
+        "ldl cholesterol",
+        "ldl",
+        "ldl c",
+        "cholesterol ldl",
+        "ldl cholesterol direct",
+        "ldl cholesterol calculated",
+        "low density lipoprotein",
+        "ldl direct",
+        "ldl chol",
+        "serum ldl"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -668,10 +1318,21 @@
     {
       "normalizedTerm": "vldl_cholesterol",
       "displayName": "VLDL cholesterol",
-      "synonyms": ["vldl cholesterol", "vldl", "vldl c", "cholesterol vldl"],
+      "synonyms": [
+        "vldl cholesterol",
+        "vldl",
+        "vldl c",
+        "cholesterol vldl",
+        "very low density lipoprotein",
+        "vldl chol",
+        "serum vldl"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -679,10 +1340,17 @@
     {
       "normalizedTerm": "non_hdl_cholesterol",
       "displayName": "Non-HDL cholesterol",
-      "synonyms": ["non hdl cholesterol", "non hdl c"],
+      "synonyms": [
+        "non hdl cholesterol",
+        "non hdl c",
+        "cholesterol non hdl"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -690,10 +1358,21 @@
     {
       "normalizedTerm": "cholesterol_hdl_ratio",
       "displayName": "Cholesterol/HDL ratio",
-      "synonyms": ["chol hdl ratio", "cholesterol hdl ratio", "total cholesterol hdl ratio", "tc hdl ratio"],
+      "synonyms": [
+        "chol hdl ratio",
+        "cholesterol hdl ratio",
+        "total cholesterol hdl ratio",
+        "tc hdl ratio",
+        "cholesterol ratio",
+        "total cholesterol to hdl ratio",
+        "chol ratio"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -701,10 +1380,17 @@
     {
       "normalizedTerm": "ldl_hdl_ratio",
       "displayName": "LDL/HDL ratio",
-      "synonyms": ["ldl hdl ratio"],
+      "synonyms": [
+        "ldl hdl ratio",
+        "ldl to hdl ratio",
+        "ldl hdl cholesterol ratio"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -712,10 +1398,19 @@
     {
       "normalizedTerm": "atherogenic_index_of_plasma",
       "displayName": "Atherogenic index (AIP)",
-      "synonyms": ["atherogenic index aip", "atherogenic index", "aip", "atherogenic index of plasma"],
+      "synonyms": [
+        "atherogenic index aip",
+        "atherogenic index",
+        "aip",
+        "atherogenic index of plasma",
+        "atherogenic ratio"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -723,10 +1418,22 @@
     {
       "normalizedTerm": "sodium",
       "displayName": "Sodium",
-      "synonyms": ["sodium", "serum sodium", "s. sodium", "na"],
+      "synonyms": [
+        "sodium",
+        "serum sodium",
+        "s. sodium",
+        "na",
+        "serum na",
+        "na serum",
+        "na sodium",
+        "natrium"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -734,10 +1441,22 @@
     {
       "normalizedTerm": "potassium",
       "displayName": "Potassium",
-      "synonyms": ["potassium", "serum potassium", "s. potassium", "k"],
+      "synonyms": [
+        "potassium",
+        "serum potassium",
+        "s. potassium",
+        "k",
+        "serum k",
+        "k serum",
+        "k potassium",
+        "kalium"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -745,10 +1464,21 @@
     {
       "normalizedTerm": "chloride",
       "displayName": "Chloride",
-      "synonyms": ["chloride", "serum chloride", "s. chloride", "cl"],
+      "synonyms": [
+        "chloride",
+        "serum chloride",
+        "s. chloride",
+        "cl",
+        "serum cl",
+        "cl serum",
+        "cl chloride"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -756,10 +1486,24 @@
     {
       "normalizedTerm": "calcium",
       "displayName": "Calcium",
-      "synonyms": ["calcium", "serum calcium", "s. calcium", "calcium total", "total calcium"],
+      "synonyms": [
+        "calcium",
+        "serum calcium",
+        "s. calcium",
+        "calcium total",
+        "total calcium",
+        "serum ca",
+        "ca",
+        "ca total",
+        "ca serum"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:skeleton", "layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:skeleton",
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Most of the body's calcium is stored in the bones and the rest is carried in the blood, so the bones and blood vessels are shown."
@@ -767,10 +1511,23 @@
     {
       "normalizedTerm": "phosphorus",
       "displayName": "Phosphorus",
-      "synonyms": ["phosphorus", "phosphorus inorganic", "inorganic phosphorus", "serum phosphorus", "phosphate"],
+      "synonyms": [
+        "phosphorus",
+        "phosphorus inorganic",
+        "inorganic phosphorus",
+        "serum phosphorus",
+        "phosphate",
+        "phos",
+        "serum phosphate",
+        "inorganic phos"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:skeleton", "layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:skeleton",
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Most of the body's phosphorus is stored in the bones with calcium; the rest is in the blood, so the bones and blood vessels are shown."
@@ -778,10 +1535,18 @@
     {
       "normalizedTerm": "magnesium",
       "displayName": "Magnesium",
-      "synonyms": ["magnesium", "serum magnesium"],
+      "synonyms": [
+        "magnesium",
+        "serum magnesium",
+        "mg serum",
+        "serum mg"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -789,10 +1554,22 @@
     {
       "normalizedTerm": "bicarbonate",
       "displayName": "Bicarbonate",
-      "synonyms": ["bicarbonate", "hco3", "total co2"],
+      "synonyms": [
+        "bicarbonate",
+        "hco3",
+        "total co2",
+        "serum bicarbonate",
+        "tco2",
+        "co2",
+        "carbon dioxide",
+        "serum co2"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -800,10 +1577,21 @@
     {
       "normalizedTerm": "systolic_blood_pressure",
       "displayName": "Blood pressure, systolic",
-      "synonyms": ["systolic blood pressure", "systolic bp", "sbp", "bp systolic", "blood pressure systolic"],
+      "synonyms": [
+        "systolic blood pressure",
+        "systolic bp",
+        "sbp",
+        "bp systolic",
+        "blood pressure systolic",
+        "systolic",
+        "sys bp"
+      ],
       "category": "vital_sign",
       "group": "blood_pressure",
-      "associatedStructures": ["heart", "layer:arteries"],
+      "associatedStructures": [
+        "heart",
+        "layer:arteries"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Blood pressure is the force of blood pushing against the artery walls as the heart pumps, so the heart and arteries are shown."
@@ -811,10 +1599,21 @@
     {
       "normalizedTerm": "diastolic_blood_pressure",
       "displayName": "Blood pressure, diastolic",
-      "synonyms": ["diastolic blood pressure", "diastolic bp", "dbp", "bp diastolic", "blood pressure diastolic"],
+      "synonyms": [
+        "diastolic blood pressure",
+        "diastolic bp",
+        "dbp",
+        "bp diastolic",
+        "blood pressure diastolic",
+        "diastolic",
+        "dia bp"
+      ],
       "category": "vital_sign",
       "group": "blood_pressure",
-      "associatedStructures": ["heart", "layer:arteries"],
+      "associatedStructures": [
+        "heart",
+        "layer:arteries"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Blood pressure is the force of blood pushing against the artery walls as the heart pumps, so the heart and arteries are shown."
@@ -822,10 +1621,20 @@
     {
       "normalizedTerm": "pulse_rate",
       "displayName": "Pulse / heart rate",
-      "synonyms": ["pulse", "pulse rate", "heart rate", "hr"],
+      "synonyms": [
+        "pulse",
+        "pulse rate",
+        "heart rate",
+        "hr",
+        "bpm",
+        "pr",
+        "pulse rate bpm"
+      ],
       "category": "vital_sign",
       "group": "blood_pressure",
-      "associatedStructures": ["heart"],
+      "associatedStructures": [
+        "heart"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "The pulse is the number of heartbeats per minute, so the heart is shown."
@@ -833,10 +1642,19 @@
     {
       "normalizedTerm": "cystatin_c",
       "displayName": "Cystatin C",
-      "synonyms": ["cystatin c", "serum cystatin c", "s. cystatin c"],
+      "synonyms": [
+        "cystatin c",
+        "serum cystatin c",
+        "s. cystatin c",
+        "cys c",
+        "cystatin"
+      ],
       "category": "laboratory_marker",
       "group": "kidneys",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Blood cystatin C is used to estimate how well the kidneys filter (eGFR), so it is shown with the kidneys."
@@ -844,10 +1662,24 @@
     {
       "normalizedTerm": "urine_albumin_creatinine_ratio",
       "displayName": "Urine albumin/creatinine ratio",
-      "synonyms": ["urine albumin creatinine ratio", "albumin creatinine ratio", "uacr", "acr", "microalbumin creatinine ratio", "urine microalbumin creatinine ratio", "urinary albumin creatinine ratio"],
+      "synonyms": [
+        "urine albumin creatinine ratio",
+        "albumin creatinine ratio",
+        "uacr",
+        "acr",
+        "microalbumin creatinine ratio",
+        "urine microalbumin creatinine ratio",
+        "urinary albumin creatinine ratio",
+        "urine acr",
+        "spot urine albumin creatinine ratio",
+        "microalbumin"
+      ],
       "category": "laboratory_marker",
       "group": "urine",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "The kidneys' filters normally let only a trace of albumin into urine, so this urine test is shown with the kidneys."
@@ -855,10 +1687,20 @@
     {
       "normalizedTerm": "urine_specific_gravity",
       "displayName": "Urine specific gravity",
-      "synonyms": ["specific gravity", "urine specific gravity", "sp gravity", "specific gravity urine"],
+      "synonyms": [
+        "specific gravity",
+        "urine specific gravity",
+        "sp gravity",
+        "specific gravity urine",
+        "sg urine",
+        "urine sg"
+      ],
       "category": "laboratory_marker",
       "group": "urine",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Specific gravity shows how concentrated urine is, which reflects how the kidneys balance water."
@@ -866,10 +1708,17 @@
     {
       "normalizedTerm": "urine_ph",
       "displayName": "Urine pH",
-      "synonyms": ["urine ph", "ph urine", "urinary ph"],
+      "synonyms": [
+        "urine ph",
+        "ph urine",
+        "urinary ph"
+      ],
       "category": "laboratory_marker",
       "group": "urine",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Urine pH is the acidity of urine, which is made by the kidneys."
@@ -877,10 +1726,18 @@
     {
       "normalizedTerm": "osmolality_urine",
       "displayName": "Osmolality, urine",
-      "synonyms": ["urine osmolality", "osmolality urine"],
+      "synonyms": [
+        "urine osmolality",
+        "osmolality urine",
+        "urine osm",
+        "urinary osmolality"
+      ],
       "category": "laboratory_marker",
       "group": "urine",
-      "associatedStructures": ["left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Urine osmolality shows how concentrated urine is, which reflects how the kidneys balance water."
@@ -888,10 +1745,20 @@
     {
       "normalizedTerm": "insulin",
       "displayName": "Insulin",
-      "synonyms": ["insulin", "fasting insulin", "insulin fasting", "serum insulin", "s. insulin"],
+      "synonyms": [
+        "insulin",
+        "fasting insulin",
+        "insulin fasting",
+        "serum insulin",
+        "s. insulin",
+        "serum insulin fasting",
+        "insulin level"
+      ],
       "category": "laboratory_marker",
       "group": "pancreas",
-      "associatedStructures": ["pancreas"],
+      "associatedStructures": [
+        "pancreas"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Insulin is a hormone made by the pancreas, so the pancreas is shown."
@@ -899,10 +1766,19 @@
     {
       "normalizedTerm": "c_peptide",
       "displayName": "C-peptide",
-      "synonyms": ["c peptide", "serum c peptide", "fasting c peptide", "c peptide fasting"],
+      "synonyms": [
+        "c peptide",
+        "serum c peptide",
+        "fasting c peptide",
+        "c peptide fasting",
+        "connecting peptide",
+        "c pep"
+      ],
       "category": "laboratory_marker",
       "group": "pancreas",
-      "associatedStructures": ["pancreas"],
+      "associatedStructures": [
+        "pancreas"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "C-peptide is released by the pancreas in the same amount as insulin, so the pancreas is shown."
@@ -910,10 +1786,19 @@
     {
       "normalizedTerm": "amylase",
       "displayName": "Amylase",
-      "synonyms": ["amylase", "serum amylase", "s. amylase", "amylase serum"],
+      "synonyms": [
+        "amylase",
+        "serum amylase",
+        "s. amylase",
+        "amylase serum",
+        "pancreatic amylase",
+        "p amylase"
+      ],
       "category": "laboratory_marker",
       "group": "pancreas",
-      "associatedStructures": ["pancreas"],
+      "associatedStructures": [
+        "pancreas"
+      ],
       "system": "digestive",
       "visualizationType": "association",
       "mappingReason": "Most amylase is made by the pancreas and the salivary glands. The pancreas is shown."
@@ -921,10 +1806,19 @@
     {
       "normalizedTerm": "nt_probnp",
       "displayName": "NT-proBNP",
-      "synonyms": ["nt probnp", "n terminal pro bnp", "n terminal pro b type natriuretic peptide", "nt pro b type natriuretic peptide"],
+      "synonyms": [
+        "nt probnp",
+        "n terminal pro bnp",
+        "n terminal pro b type natriuretic peptide",
+        "nt pro b type natriuretic peptide",
+        "pro bnp",
+        "ntbnp"
+      ],
       "category": "laboratory_marker",
       "group": "heart",
-      "associatedStructures": ["heart"],
+      "associatedStructures": [
+        "heart"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "NT-proBNP is released mainly by the heart, so it is used as a heart-associated marker."
@@ -932,10 +1826,18 @@
     {
       "normalizedTerm": "bnp",
       "displayName": "BNP (B-type natriuretic peptide)",
-      "synonyms": ["bnp", "b type natriuretic peptide", "brain natriuretic peptide"],
+      "synonyms": [
+        "bnp",
+        "b type natriuretic peptide",
+        "brain natriuretic peptide",
+        "pro bnp b type",
+        "natriuretic peptide"
+      ],
       "category": "laboratory_marker",
       "group": "heart",
-      "associatedStructures": ["heart"],
+      "associatedStructures": [
+        "heart"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "BNP is released mainly by the heart, so it is used as a heart-associated marker."
@@ -943,10 +1845,21 @@
     {
       "normalizedTerm": "creatine_kinase_mb",
       "displayName": "CK-MB",
-      "synonyms": ["ck mb", "creatine kinase mb", "cpk mb", "ck mb mass"],
+      "synonyms": [
+        "ck mb",
+        "creatine kinase mb",
+        "cpk mb",
+        "ck mb mass",
+        "ckmb fraction",
+        "mb fraction",
+        "creatine kinase mb fraction",
+        "cpk mb fraction"
+      ],
       "category": "laboratory_marker",
       "group": "heart",
-      "associatedStructures": ["heart"],
+      "associatedStructures": [
+        "heart"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "CK-MB is the form of creatine kinase found mainly in heart muscle, so it is used as a heart-associated marker."
@@ -954,10 +1867,24 @@
     {
       "normalizedTerm": "creatine_kinase",
       "displayName": "CK (creatine kinase), total",
-      "synonyms": ["ck", "ck total", "total ck", "creatine kinase", "creatine kinase total", "cpk", "creatine phosphokinase", "ck nac"],
+      "synonyms": [
+        "ck",
+        "ck total",
+        "total ck",
+        "creatine kinase",
+        "creatine kinase total",
+        "cpk",
+        "creatine phosphokinase",
+        "ck nac",
+        "cpk total",
+        "total cpk",
+        "ck total nac"
+      ],
       "category": "laboratory_marker",
       "group": "muscles",
-      "associatedStructures": ["layer:muscles"],
+      "associatedStructures": [
+        "layer:muscles"
+      ],
       "system": "muscular",
       "visualizationType": "association",
       "mappingReason": "Most creatine kinase is in the skeletal muscles (some is in the heart and brain), so the muscles are shown. This does not point to any one muscle."
@@ -965,10 +1892,23 @@
     {
       "normalizedTerm": "oxygen_saturation",
       "displayName": "SpO2 (oxygen saturation)",
-      "synonyms": ["spo2", "oxygen saturation", "o2 saturation", "o2 sat", "pulse oximetry", "sao2"],
+      "synonyms": [
+        "spo2",
+        "oxygen saturation",
+        "o2 saturation",
+        "o2 sat",
+        "pulse oximetry",
+        "sao2",
+        "spo2 percent",
+        "o2 level",
+        "blood oxygen"
+      ],
       "category": "vital_sign",
       "group": "lungs",
-      "associatedStructures": ["right_lung", "left_lung"],
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
       "system": "respiratory",
       "visualizationType": "association",
       "mappingReason": "The lungs take oxygen into the blood; this shows how much oxygen the blood is carrying, so the lungs are shown."
@@ -976,10 +1916,20 @@
     {
       "normalizedTerm": "respiratory_rate",
       "displayName": "Respiratory rate",
-      "synonyms": ["respiratory rate", "resp rate", "breathing rate", "respiration rate"],
+      "synonyms": [
+        "respiratory rate",
+        "resp rate",
+        "breathing rate",
+        "respiration rate",
+        "rr",
+        "breaths per minute"
+      ],
       "category": "vital_sign",
       "group": "lungs",
-      "associatedStructures": ["right_lung", "left_lung"],
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
       "system": "respiratory",
       "visualizationType": "association",
       "mappingReason": "Respiratory rate is the number of breaths per minute, so the lungs are shown."
@@ -987,10 +1937,20 @@
     {
       "normalizedTerm": "peak_expiratory_flow",
       "displayName": "Peak expiratory flow",
-      "synonyms": ["peak expiratory flow", "peak expiratory flow rate", "peak flow", "pef", "pefr"],
+      "synonyms": [
+        "peak expiratory flow",
+        "peak expiratory flow rate",
+        "peak flow",
+        "pef",
+        "pefr",
+        "peak flow rate"
+      ],
       "category": "laboratory_marker",
       "group": "lungs",
-      "associatedStructures": ["right_lung", "left_lung"],
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
       "system": "respiratory",
       "visualizationType": "association",
       "mappingReason": "Peak flow measures how fast air can be blown out of the lungs, so the lungs are shown."
@@ -998,10 +1958,22 @@
     {
       "normalizedTerm": "arterial_po2",
       "displayName": "PaO2 (oxygen in arterial blood)",
-      "synonyms": ["pao2", "po2", "arterial po2", "po2 arterial", "partial pressure of oxygen"],
+      "synonyms": [
+        "pao2",
+        "po2",
+        "arterial po2",
+        "po2 arterial",
+        "partial pressure of oxygen",
+        "partial pressure oxygen",
+        "oxygen partial pressure",
+        "arterial oxygen"
+      ],
       "category": "laboratory_marker",
       "group": "lungs",
-      "associatedStructures": ["right_lung", "left_lung"],
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
       "system": "respiratory",
       "visualizationType": "association",
       "mappingReason": "PaO2 reflects how well the lungs move oxygen into the blood, so the lungs are shown."
@@ -1009,10 +1981,22 @@
     {
       "normalizedTerm": "arterial_pco2",
       "displayName": "PaCO2 (carbon dioxide in arterial blood)",
-      "synonyms": ["paco2", "pco2", "arterial pco2", "pco2 arterial", "partial pressure of carbon dioxide"],
+      "synonyms": [
+        "paco2",
+        "pco2",
+        "arterial pco2",
+        "pco2 arterial",
+        "partial pressure of carbon dioxide",
+        "partial pressure co2",
+        "co2 partial pressure",
+        "arterial co2"
+      ],
       "category": "laboratory_marker",
       "group": "lungs",
-      "associatedStructures": ["right_lung", "left_lung"],
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
       "system": "respiratory",
       "visualizationType": "association",
       "mappingReason": "PaCO2 reflects how well the lungs remove carbon dioxide from the blood, so the lungs are shown."
@@ -1020,10 +2004,24 @@
     {
       "normalizedTerm": "arterial_ph",
       "displayName": "pH, arterial blood",
-      "synonyms": ["arterial ph", "ph arterial", "blood ph", "abg ph", "ph abg"],
+      "synonyms": [
+        "arterial ph",
+        "ph arterial",
+        "blood ph",
+        "abg ph",
+        "ph abg",
+        "ph blood",
+        "arterial blood ph",
+        "abg ph arterial"
+      ],
       "category": "laboratory_marker",
       "group": "lungs",
-      "associatedStructures": ["right_lung", "left_lung", "left_kidney", "right_kidney"],
+      "associatedStructures": [
+        "right_lung",
+        "left_lung",
+        "left_kidney",
+        "right_kidney"
+      ],
       "system": "respiratory",
       "visualizationType": "association",
       "mappingReason": "Both the lungs and the kidneys help keep the blood's acid balance (pH), so both are shown."
@@ -1031,10 +2029,25 @@
     {
       "normalizedTerm": "cortisol",
       "displayName": "Cortisol",
-      "synonyms": ["cortisol", "serum cortisol", "morning cortisol", "cortisol morning", "am cortisol", "cortisol am", "cortisol 8 am", "8 am cortisol"],
+      "synonyms": [
+        "cortisol",
+        "serum cortisol",
+        "morning cortisol",
+        "cortisol morning",
+        "am cortisol",
+        "cortisol am",
+        "cortisol 8 am",
+        "8 am cortisol",
+        "morning serum cortisol",
+        "cortisol level",
+        "cortisol serum"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
-      "associatedStructures": ["left_adrenal_gland", "right_adrenal_gland"],
+      "associatedStructures": [
+        "left_adrenal_gland",
+        "right_adrenal_gland"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Cortisol is a hormone made by the adrenal glands, which sit above the kidneys."
@@ -1042,7 +2055,16 @@
     {
       "normalizedTerm": "parathyroid_hormone",
       "displayName": "PTH (parathyroid hormone)",
-      "synonyms": ["pth", "parathyroid hormone", "intact pth", "pth intact", "ipth", "parathormone"],
+      "synonyms": [
+        "pth",
+        "parathyroid hormone",
+        "intact pth",
+        "pth intact",
+        "ipth",
+        "parathormone",
+        "intact parathyroid hormone",
+        "pth level"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
       "associatedStructures": [],
@@ -1053,10 +2075,19 @@
     {
       "normalizedTerm": "luteinizing_hormone",
       "displayName": "LH (luteinizing hormone)",
-      "synonyms": ["lh", "luteinizing hormone", "luteinising hormone", "serum lh"],
+      "synonyms": [
+        "lh",
+        "luteinizing hormone",
+        "luteinising hormone",
+        "serum lh",
+        "luteinizing hormone lh",
+        "serum luteinizing hormone"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
-      "associatedStructures": ["pituitary_gland"],
+      "associatedStructures": [
+        "pituitary_gland"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "LH is a hormone made by the pituitary gland at the base of the brain."
@@ -1064,10 +2095,19 @@
     {
       "normalizedTerm": "follicle_stimulating_hormone",
       "displayName": "FSH (follicle-stimulating hormone)",
-      "synonyms": ["fsh", "follicle stimulating hormone", "serum fsh"],
+      "synonyms": [
+        "fsh",
+        "follicle stimulating hormone",
+        "serum fsh",
+        "fsh level",
+        "serum follicle stimulating hormone",
+        "follicle stimulating hormone fsh"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
-      "associatedStructures": ["pituitary_gland"],
+      "associatedStructures": [
+        "pituitary_gland"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "FSH is a hormone made by the pituitary gland at the base of the brain."
@@ -1075,10 +2115,18 @@
     {
       "normalizedTerm": "prolactin",
       "displayName": "Prolactin",
-      "synonyms": ["prolactin", "prl", "serum prolactin"],
+      "synonyms": [
+        "prolactin",
+        "prl",
+        "serum prolactin",
+        "prolactin level",
+        "serum prl"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
-      "associatedStructures": ["pituitary_gland"],
+      "associatedStructures": [
+        "pituitary_gland"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "Prolactin is a hormone made by the pituitary gland at the base of the brain."
@@ -1086,7 +2134,15 @@
     {
       "normalizedTerm": "testosterone_total",
       "displayName": "Testosterone, total",
-      "synonyms": ["testosterone", "total testosterone", "testosterone total", "serum testosterone"],
+      "synonyms": [
+        "testosterone",
+        "total testosterone",
+        "testosterone total",
+        "serum testosterone",
+        "total testo",
+        "testo",
+        "serum testosterone total"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
       "associatedStructures": [],
@@ -1097,10 +2153,17 @@
     {
       "normalizedTerm": "sex_hormone_binding_globulin",
       "displayName": "SHBG (sex hormone binding globulin)",
-      "synonyms": ["shbg", "sex hormone binding globulin"],
+      "synonyms": [
+        "shbg",
+        "sex hormone binding globulin",
+        "shbg level",
+        "serum shbg"
+      ],
       "category": "laboratory_marker",
       "group": "hormones",
-      "associatedStructures": ["liver"],
+      "associatedStructures": [
+        "liver"
+      ],
       "system": "endocrine",
       "visualizationType": "association",
       "mappingReason": "SHBG is a protein made mostly in the liver that carries sex hormones in the blood, so the liver is shown."
@@ -1108,10 +2171,22 @@
     {
       "normalizedTerm": "apolipoprotein_b",
       "displayName": "Apolipoprotein B",
-      "synonyms": ["apolipoprotein b", "apo b", "apolipoprotein b100", "apo b100"],
+      "synonyms": [
+        "apolipoprotein b",
+        "apo b",
+        "apolipoprotein b100",
+        "apo b100",
+        "apo b level",
+        "serum apo b",
+        "apoprotein b",
+        "apob48"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1119,10 +2194,19 @@
     {
       "normalizedTerm": "lipoprotein_a",
       "displayName": "Lipoprotein(a)",
-      "synonyms": ["lipoprotein a", "lp a", "lipoprotein little a"],
+      "synonyms": [
+        "lipoprotein a",
+        "lp a",
+        "lipoprotein little a",
+        "lp little a",
+        "lpa level"
+      ],
       "category": "laboratory_marker",
       "group": "blood_fats",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1130,10 +2214,20 @@
     {
       "normalizedTerm": "reticulocyte_count",
       "displayName": "Reticulocyte count",
-      "synonyms": ["reticulocyte count", "reticulocytes", "retic count", "reticulocyte"],
+      "synonyms": [
+        "reticulocyte count",
+        "reticulocytes",
+        "retic count",
+        "reticulocyte",
+        "retic",
+        "reticulocyte percentage"
+      ],
       "category": "laboratory_marker",
       "group": "blood_count",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1141,10 +2235,22 @@
     {
       "normalizedTerm": "erythrocyte_sedimentation_rate",
       "displayName": "ESR (erythrocyte sedimentation rate)",
-      "synonyms": ["esr", "erythrocyte sedimentation rate", "sed rate", "sedimentation rate", "esr westergren"],
+      "synonyms": [
+        "esr",
+        "erythrocyte sedimentation rate",
+        "sed rate",
+        "sedimentation rate",
+        "esr westergren",
+        "sed rate esr",
+        "westergren esr",
+        "esr rate"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1152,10 +2258,21 @@
     {
       "normalizedTerm": "c_reactive_protein",
       "displayName": "CRP (C-reactive protein)",
-      "synonyms": ["crp", "c reactive protein", "serum crp", "crp quantitative", "c reactive protein crp"],
+      "synonyms": [
+        "crp",
+        "c reactive protein",
+        "serum crp",
+        "crp quantitative",
+        "c reactive protein crp",
+        "c reactive protein quantitative",
+        "serum c reactive protein"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1163,10 +2280,22 @@
     {
       "normalizedTerm": "hs_c_reactive_protein",
       "displayName": "hs-CRP (high-sensitivity CRP)",
-      "synonyms": ["hs crp", "high sensitivity crp", "high sensitivity c reactive protein", "hs c reactive protein", "crp high sensitivity"],
+      "synonyms": [
+        "hs crp",
+        "high sensitivity crp",
+        "high sensitivity c reactive protein",
+        "hs c reactive protein",
+        "crp high sensitivity",
+        "hs crp quantitative",
+        "ultra sensitive crp",
+        "us crp"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1174,10 +2303,21 @@
     {
       "normalizedTerm": "rheumatoid_factor",
       "displayName": "Rheumatoid factor (RF)",
-      "synonyms": ["rheumatoid factor", "rf", "ra factor", "rf quantitative", "rheumatoid factor rf"],
+      "synonyms": [
+        "rheumatoid factor",
+        "rf",
+        "ra factor",
+        "rf quantitative",
+        "rheumatoid factor rf",
+        "ra factor quantitative",
+        "rf factor"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1185,10 +2325,20 @@
     {
       "normalizedTerm": "immunoglobulin_g",
       "displayName": "IgG (immunoglobulin G)",
-      "synonyms": ["igg", "immunoglobulin g", "serum igg", "total igg"],
+      "synonyms": [
+        "igg",
+        "immunoglobulin g",
+        "serum igg",
+        "total igg",
+        "gamma globulin",
+        "igg level"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1196,10 +2346,19 @@
     {
       "normalizedTerm": "immunoglobulin_a",
       "displayName": "IgA (immunoglobulin A)",
-      "synonyms": ["iga", "immunoglobulin a", "serum iga", "total iga"],
+      "synonyms": [
+        "iga",
+        "immunoglobulin a",
+        "serum iga",
+        "total iga",
+        "iga level"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1207,10 +2366,19 @@
     {
       "normalizedTerm": "immunoglobulin_m",
       "displayName": "IgM (immunoglobulin M)",
-      "synonyms": ["igm", "immunoglobulin m", "serum igm", "total igm"],
+      "synonyms": [
+        "igm",
+        "immunoglobulin m",
+        "serum igm",
+        "total igm",
+        "igm level"
+      ],
       "category": "laboratory_marker",
       "group": "inflammation_immunity",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1218,10 +2386,19 @@
     {
       "normalizedTerm": "ferritin",
       "displayName": "Ferritin",
-      "synonyms": ["ferritin", "serum ferritin", "s. ferritin"],
+      "synonyms": [
+        "ferritin",
+        "serum ferritin",
+        "s. ferritin",
+        "ferritin level",
+        "sr ferritin"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1229,10 +2406,22 @@
     {
       "normalizedTerm": "serum_iron",
       "displayName": "Iron",
-      "synonyms": ["iron", "serum iron", "iron serum", "s. iron", "total iron"],
+      "synonyms": [
+        "iron",
+        "serum iron",
+        "iron serum",
+        "s. iron",
+        "total iron",
+        "fe",
+        "iron level",
+        "sr iron"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1240,10 +2429,19 @@
     {
       "normalizedTerm": "total_iron_binding_capacity",
       "displayName": "TIBC (total iron-binding capacity)",
-      "synonyms": ["tibc", "total iron binding capacity"],
+      "synonyms": [
+        "tibc",
+        "total iron binding capacity",
+        "tibc serum",
+        "iron binding capacity",
+        "uibc"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1251,10 +2449,20 @@
     {
       "normalizedTerm": "transferrin_saturation",
       "displayName": "Transferrin saturation",
-      "synonyms": ["transferrin saturation", "tsat", "iron saturation", "transferrin saturation percent"],
+      "synonyms": [
+        "transferrin saturation",
+        "tsat",
+        "iron saturation",
+        "transferrin saturation percent",
+        "tsat percent",
+        "iron sat"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1262,10 +2470,21 @@
     {
       "normalizedTerm": "vitamin_b12",
       "displayName": "Vitamin B12",
-      "synonyms": ["vitamin b12", "b12", "vit b12", "serum b12", "serum vitamin b12", "cobalamin"],
+      "synonyms": [
+        "vitamin b12",
+        "b12",
+        "vit b12",
+        "serum b12",
+        "serum vitamin b12",
+        "cobalamin",
+        "cyanocobalamin"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1273,10 +2492,22 @@
     {
       "normalizedTerm": "folate",
       "displayName": "Folate (vitamin B9)",
-      "synonyms": ["folate", "folic acid", "serum folate", "vitamin b9", "folate serum"],
+      "synonyms": [
+        "folate",
+        "folic acid",
+        "serum folate",
+        "vitamin b9",
+        "folate serum",
+        "vit b9",
+        "serum folic acid",
+        "fol"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1284,10 +2515,29 @@
     {
       "normalizedTerm": "vitamin_d_25_hydroxy",
       "displayName": "Vitamin D (25-OH)",
-      "synonyms": ["25 oh vitamin d", "25 hydroxy vitamin d", "25 oh vit d", "25ohd", "vitamin d", "vit d", "vitamin d total", "vitamin d 25 oh"],
+      "synonyms": [
+        "25 oh vitamin d",
+        "25 hydroxy vitamin d",
+        "25 oh vit d",
+        "25ohd",
+        "vitamin d",
+        "vit d",
+        "vitamin d total",
+        "vitamin d 25 oh",
+        "cholecalciferol",
+        "calcidiol",
+        "vitamin d3",
+        "vit d3",
+        "25 hydroxy cholecalciferol",
+        "serum vitamin d",
+        "serum vit d"
+      ],
       "category": "laboratory_marker",
       "group": "iron_vitamins",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1295,10 +2545,21 @@
     {
       "normalizedTerm": "prothrombin_time",
       "displayName": "PT (prothrombin time)",
-      "synonyms": ["pt", "prothrombin time", "pt patient", "prothrombin time pt"],
+      "synonyms": [
+        "pt",
+        "prothrombin time",
+        "pt patient",
+        "prothrombin time pt",
+        "pt seconds",
+        "protime",
+        "pt sec"
+      ],
       "category": "laboratory_marker",
       "group": "clotting",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1306,10 +2567,21 @@
     {
       "normalizedTerm": "international_normalized_ratio",
       "displayName": "INR",
-      "synonyms": ["inr", "international normalized ratio", "international normalised ratio", "pt inr"],
+      "synonyms": [
+        "inr",
+        "international normalized ratio",
+        "international normalised ratio",
+        "pt inr",
+        "inr ratio",
+        "inr value",
+        "prothrombin time inr"
+      ],
       "category": "laboratory_marker",
       "group": "clotting",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1317,10 +2589,21 @@
     {
       "normalizedTerm": "activated_partial_thromboplastin_time",
       "displayName": "aPTT (partial thromboplastin time)",
-      "synonyms": ["aptt", "ptt", "activated partial thromboplastin time", "partial thromboplastin time", "aptt patient"],
+      "synonyms": [
+        "aptt",
+        "ptt",
+        "activated partial thromboplastin time",
+        "partial thromboplastin time",
+        "aptt patient",
+        "aptt seconds",
+        "partial thromboplastin time activated"
+      ],
       "category": "laboratory_marker",
       "group": "clotting",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1328,10 +2611,19 @@
     {
       "normalizedTerm": "fibrinogen",
       "displayName": "Fibrinogen",
-      "synonyms": ["fibrinogen", "plasma fibrinogen", "fibrinogen plasma"],
+      "synonyms": [
+        "fibrinogen",
+        "plasma fibrinogen",
+        "fibrinogen plasma",
+        "serum fibrinogen",
+        "fibrinogen level"
+      ],
       "category": "laboratory_marker",
       "group": "clotting",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1339,10 +2631,20 @@
     {
       "normalizedTerm": "d_dimer",
       "displayName": "D-dimer",
-      "synonyms": ["d dimer", "d dimer quantitative", "plasma d dimer"],
+      "synonyms": [
+        "d dimer",
+        "d dimer quantitative",
+        "plasma d dimer",
+        "d dimer plasma",
+        "fdp",
+        "fibrin degradation products"
+      ],
       "category": "laboratory_marker",
       "group": "clotting",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1350,10 +2652,20 @@
     {
       "normalizedTerm": "zinc",
       "displayName": "Zinc",
-      "synonyms": ["zinc", "serum zinc", "zinc serum"],
+      "synonyms": [
+        "zinc",
+        "serum zinc",
+        "zinc serum",
+        "serum zn",
+        "zn",
+        "zinc level"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1361,10 +2673,20 @@
     {
       "normalizedTerm": "copper",
       "displayName": "Copper",
-      "synonyms": ["copper", "serum copper", "copper serum"],
+      "synonyms": [
+        "copper",
+        "serum copper",
+        "copper serum",
+        "serum cu",
+        "cu",
+        "copper level"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1372,10 +2694,20 @@
     {
       "normalizedTerm": "selenium",
       "displayName": "Selenium",
-      "synonyms": ["selenium", "serum selenium", "selenium serum"],
+      "synonyms": [
+        "selenium",
+        "serum selenium",
+        "selenium serum",
+        "serum se",
+        "se",
+        "selenium level"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "cardiovascular",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1383,10 +2715,20 @@
     {
       "normalizedTerm": "osmolality_serum",
       "displayName": "Osmolality, blood",
-      "synonyms": ["serum osmolality", "plasma osmolality", "osmolality serum", "osmolality plasma"],
+      "synonyms": [
+        "serum osmolality",
+        "plasma osmolality",
+        "osmolality serum",
+        "osmolality plasma",
+        "blood osmolality",
+        "osmolality blood"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
-      "associatedStructures": ["layer:arteries", "layer:veins"],
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem."
@@ -1394,13 +2736,2305 @@
     {
       "normalizedTerm": "osmolality_unspecified",
       "displayName": "Osmolality (sample not stated)",
-      "synonyms": ["osmolality"],
+      "synonyms": [
+        "osmolality"
+      ],
       "category": "laboratory_marker",
       "group": "electrolytes",
       "associatedStructures": [],
       "system": "urinary",
       "visualizationType": "association",
       "mappingReason": "Osmolality can be measured in blood or urine, and this line does not say which, so nothing is highlighted."
+    },
+    {
+      "normalizedTerm": "hbsag",
+      "displayName": "HBsAg (hepatitis B surface antigen)",
+      "synonyms": [
+        "hbsag",
+        "hepatitis b surface antigen",
+        "hbs antigen",
+        "hepatitis b antigen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Hepatitis B is a virus that targets the liver, so the liver is shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hbsab",
+      "displayName": "HBsAb (hepatitis B surface antibody)",
+      "synonyms": [
+        "hbsab",
+        "hepatitis b surface antibody",
+        "anti hbs",
+        "hbs antibody",
+        "anti hbs antibody"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "This antibody is produced in response to hepatitis B, a virus that targets the liver.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hbeag",
+      "displayName": "HBeAg (hepatitis B e antigen)",
+      "synonyms": [
+        "hbeag",
+        "hepatitis b e antigen",
+        "hbe antigen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Hepatitis B e antigen is a marker of the hepatitis B virus, which targets the liver.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hbeab",
+      "displayName": "HBeAb (hepatitis B e antibody)",
+      "synonyms": [
+        "hbeab",
+        "hepatitis b e antibody",
+        "anti hbe",
+        "hbe antibody",
+        "anti hbe antibody"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "This antibody is produced in response to hepatitis B, a virus that targets the liver.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hbcab_igm",
+      "displayName": "HBcAb IgM (hepatitis B core antibody IgM)",
+      "synonyms": [
+        "hbcab igm",
+        "anti hbc igm",
+        "hepatitis b core antibody igm",
+        "hbc igm",
+        "igm anti hbc"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "This antibody is produced in response to hepatitis B, a virus that targets the liver.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hbcab_igg",
+      "displayName": "HBcAb IgG (hepatitis B core antibody IgG)",
+      "synonyms": [
+        "hbcab igg",
+        "anti hbc igg",
+        "hepatitis b core antibody igg",
+        "hbc igg",
+        "igg anti hbc",
+        "anti hbc total",
+        "hbcab total"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "This antibody is produced in response to hepatitis B, a virus that targets the liver.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "anti_hcv",
+      "displayName": "Anti-HCV (hepatitis C antibody)",
+      "synonyms": [
+        "anti hcv",
+        "hepatitis c antibody",
+        "hcv antibody",
+        "hcv ab",
+        "anti hcv antibody",
+        "hepatitis c virus antibody"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Hepatitis C is a virus that targets the liver, so the liver is shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hiv_antibody",
+      "displayName": "HIV 1 & 2 antibody",
+      "synonyms": [
+        "hiv antibody",
+        "hiv 1 2 antibody",
+        "hiv 1 2 ab",
+        "hiv screening",
+        "hiv test",
+        "hiv 1 2",
+        "anti hiv",
+        "hiv ab"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "HIV is detected in the blood. The blood vessels are shown because this is a blood-based test, not because of a vessel problem.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hiv_combo",
+      "displayName": "HIV combo (p24 Ag + Ab)",
+      "synonyms": [
+        "hiv combo",
+        "hiv p24 antigen",
+        "hiv p24 ag",
+        "hiv combo test",
+        "hiv ag ab combo",
+        "hiv 4th generation",
+        "hiv fourth generation",
+        "hiv p24"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "HIV is detected in the blood. The blood vessels are shown because this is a blood-based test, not because of a vessel problem.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "dengue_ns1",
+      "displayName": "Dengue NS1 antigen",
+      "synonyms": [
+        "dengue ns1",
+        "dengue ns1 antigen",
+        "ns1 antigen",
+        "ns1 ag",
+        "dengue antigen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Dengue virus is detected in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "dengue_igm",
+      "displayName": "Dengue IgM antibody",
+      "synonyms": [
+        "dengue igm",
+        "dengue igm antibody",
+        "anti dengue igm",
+        "dengue fever igm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Dengue antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "dengue_igg",
+      "displayName": "Dengue IgG antibody",
+      "synonyms": [
+        "dengue igg",
+        "dengue igg antibody",
+        "anti dengue igg",
+        "dengue fever igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Dengue antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "malaria_antigen",
+      "displayName": "Malaria antigen (rapid test)",
+      "synonyms": [
+        "malaria antigen",
+        "malaria rapid test",
+        "malaria rdt",
+        "malaria card test",
+        "mp antigen",
+        "plasmodium antigen",
+        "malaria parasite antigen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins",
+        "spleen"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Malaria parasites infect red blood cells and cause enlargement of the spleen, so the blood vessels and spleen are shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "widal_typhi_o",
+      "displayName": "Widal test — Typhi O",
+      "synonyms": [
+        "widal typhi o",
+        "typhi o",
+        "widal test typhi o",
+        "salmonella typhi o",
+        "widal o"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "small_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "The Widal test detects antibodies against Salmonella Typhi, which causes typhoid fever in the intestine.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "widal_typhi_h",
+      "displayName": "Widal test — Typhi H",
+      "synonyms": [
+        "widal typhi h",
+        "typhi h",
+        "widal test typhi h",
+        "salmonella typhi h",
+        "widal h"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "small_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "The Widal test detects antibodies against Salmonella Typhi, which causes typhoid fever in the intestine.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "vdrl",
+      "displayName": "VDRL (syphilis screening)",
+      "synonyms": [
+        "vdrl",
+        "vdrl test",
+        "vdrl quantitative",
+        "vdrl qualitative",
+        "venereal disease research laboratory"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "VDRL is a blood test for syphilis. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "rpr",
+      "displayName": "RPR (rapid plasma reagin)",
+      "synonyms": [
+        "rpr",
+        "rapid plasma reagin",
+        "rpr test",
+        "rpr quantitative",
+        "rpr qualitative"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "RPR is a blood test for syphilis. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "h_pylori_igg",
+      "displayName": "H. pylori IgG antibody",
+      "synonyms": [
+        "h pylori igg",
+        "helicobacter pylori igg",
+        "h pylori antibody",
+        "anti h pylori igg",
+        "hp igg",
+        "helicobacter pylori antibody"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "stomach"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Helicobacter pylori is a bacterium associated with the stomach, so the stomach is shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "covid_19_antigen",
+      "displayName": "COVID-19 antigen (rapid test)",
+      "synonyms": [
+        "covid 19 antigen",
+        "covid antigen",
+        "sars cov 2 antigen",
+        "covid rapid test",
+        "covid 19 rapid",
+        "covid ag",
+        "rat covid"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "SARS-CoV-2 primarily affects the respiratory system, so the lungs are shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "sars_cov_2_antibody",
+      "displayName": "SARS-CoV-2 antibody",
+      "synonyms": [
+        "sars cov 2 antibody",
+        "covid 19 antibody",
+        "covid antibody",
+        "anti sars cov 2",
+        "covid igg",
+        "sars cov 2 igg",
+        "covid 19 igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "SARS-CoV-2 primarily affects the respiratory system, so the lungs are shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "chikungunya_igm",
+      "displayName": "Chikungunya IgM antibody",
+      "synonyms": [
+        "chikungunya igm",
+        "chikungunya igm antibody",
+        "anti chikungunya igm",
+        "chik igm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Chikungunya antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "leptospira_igm",
+      "displayName": "Leptospira IgM antibody",
+      "synonyms": [
+        "leptospira igm",
+        "leptospira igm antibody",
+        "anti leptospira igm",
+        "leptospirosis igm",
+        "lepto igm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney",
+        "liver"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Leptospirosis commonly affects the kidneys and liver, so both are shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "toxoplasma_igg",
+      "displayName": "Toxoplasma IgG antibody",
+      "synonyms": [
+        "toxoplasma igg",
+        "toxoplasma igg antibody",
+        "anti toxoplasma igg",
+        "toxo igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Toxoplasma antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "toxoplasma_igm",
+      "displayName": "Toxoplasma IgM antibody",
+      "synonyms": [
+        "toxoplasma igm",
+        "toxoplasma igm antibody",
+        "anti toxoplasma igm",
+        "toxo igm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Toxoplasma antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "cmv_igg",
+      "displayName": "CMV IgG antibody",
+      "synonyms": [
+        "cmv igg",
+        "cytomegalovirus igg",
+        "anti cmv igg",
+        "cmv igg antibody",
+        "cytomegalovirus igg antibody"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "CMV antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "cmv_igm",
+      "displayName": "CMV IgM antibody",
+      "synonyms": [
+        "cmv igm",
+        "cytomegalovirus igm",
+        "anti cmv igm",
+        "cmv igm antibody",
+        "cytomegalovirus igm antibody"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "CMV antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "ebv_vca_igm",
+      "displayName": "EBV VCA IgM antibody",
+      "synonyms": [
+        "ebv vca igm",
+        "epstein barr vca igm",
+        "ebv igm",
+        "epstein barr virus igm",
+        "vca igm",
+        "ebv viral capsid antigen igm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "EBV antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "prostate_specific_antigen_total",
+      "displayName": "PSA, total (prostate-specific antigen)",
+      "synonyms": [
+        "psa total",
+        "psa",
+        "prostate specific antigen",
+        "total psa",
+        "prostate specific antigen total",
+        "psa serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "prostate"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "PSA is a protein made almost entirely by the prostate gland, so the prostate is shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "prostate_specific_antigen_free",
+      "displayName": "PSA, free",
+      "synonyms": [
+        "free psa",
+        "psa free",
+        "prostate specific antigen free",
+        "fpsa",
+        "free prostate specific antigen"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "prostate"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Free PSA is the unbound fraction of PSA, a protein made by the prostate gland.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "carcinoembryonic_antigen",
+      "displayName": "CEA (carcinoembryonic antigen)",
+      "synonyms": [
+        "cea",
+        "carcinoembryonic antigen",
+        "cea serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "large_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "CEA is a protein most commonly associated with the colon and rectum, so the large intestine is shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "alpha_fetoprotein",
+      "displayName": "AFP (alpha-fetoprotein)",
+      "synonyms": [
+        "afp",
+        "alpha fetoprotein",
+        "alfa fetoprotein",
+        "afp serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "AFP is a protein associated mainly with the liver, so the liver is shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "ca_19_9",
+      "displayName": "CA 19-9",
+      "synonyms": [
+        "ca 19 9",
+        "cancer antigen 19 9",
+        "carbohydrate antigen 19 9"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "pancreas"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "CA 19-9 is a protein most commonly associated with the pancreas, so the pancreas is shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "ca_15_3",
+      "displayName": "CA 15-3",
+      "synonyms": [
+        "ca 15 3",
+        "cancer antigen 15 3",
+        "carbohydrate antigen 15 3"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "CA 15-3 is measured in blood and is most commonly associated with breast tissue, which is not part of this model. The blood vessels are shown because this is a blood-based test.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "lactate_dehydrogenase",
+      "displayName": "LDH (lactate dehydrogenase)",
+      "synonyms": [
+        "ldh",
+        "lactate dehydrogenase",
+        "lactic dehydrogenase",
+        "serum ldh",
+        "ldh serum",
+        "ldh total"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "LDH is an enzyme found in many tissues throughout the body. It is measured in blood, so the blood vessels are shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "haptoglobin",
+      "displayName": "Haptoglobin",
+      "synonyms": [
+        "haptoglobin",
+        "serum haptoglobin",
+        "haptoglobin serum",
+        "hp"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Haptoglobin is a protein in the blood that binds free hemoglobin. The blood vessels are shown because this is a blood-based test.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "urine_protein",
+      "displayName": "Urine protein (dipstick)",
+      "synonyms": [
+        "urine protein",
+        "protein in urine",
+        "proteinuria",
+        "urine protein trace",
+        "protein urine"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Protein in urine is associated with the kidneys' filtering function, so the kidneys are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_glucose",
+      "displayName": "Urine glucose (dipstick)",
+      "synonyms": [
+        "urine glucose",
+        "glucose in urine",
+        "urine sugar",
+        "glycosuria",
+        "sugar urine"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Glucose in urine reflects the kidneys' ability to reabsorb glucose from filtered blood, so the kidneys are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_ketones",
+      "displayName": "Urine ketones (dipstick)",
+      "synonyms": [
+        "urine ketones",
+        "ketones in urine",
+        "ketonuria",
+        "urine ketone bodies",
+        "ketone bodies urine"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Ketones in urine are filtered by the kidneys, so the kidneys are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_blood",
+      "displayName": "Urine blood / hemoglobin (dipstick)",
+      "synonyms": [
+        "urine blood",
+        "blood in urine",
+        "urine hemoglobin",
+        "urine haemoglobin",
+        "hematuria",
+        "haematuria",
+        "urine occult blood"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney",
+        "urinary_bladder"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Blood in urine can come from the kidneys or the urinary bladder, so both are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_bilirubin",
+      "displayName": "Urine bilirubin (dipstick)",
+      "synonyms": [
+        "urine bilirubin",
+        "bilirubin in urine",
+        "bilirubinuria",
+        "bilirubin urine"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Bilirubin in urine is associated with the liver's processing of bilirubin, so the liver is shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_urobilinogen",
+      "displayName": "Urine urobilinogen (dipstick)",
+      "synonyms": [
+        "urine urobilinogen",
+        "urobilinogen in urine",
+        "urobilinogen urine"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Urobilinogen in urine is associated with the liver's metabolism of bilirubin, so the liver is shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_nitrite",
+      "displayName": "Urine nitrite (dipstick)",
+      "synonyms": [
+        "urine nitrite",
+        "nitrite in urine",
+        "nitrite urine",
+        "urine nitrites"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "urinary_bladder"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Nitrite in urine is associated with bacteria in the urinary tract, most commonly the bladder, so the urinary bladder is shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_leukocyte_esterase",
+      "displayName": "Urine leukocyte esterase (dipstick)",
+      "synonyms": [
+        "urine leukocyte esterase",
+        "leukocyte esterase",
+        "urine le",
+        "leukocyte esterase urine",
+        "urine leucocyte esterase"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "urinary_bladder",
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Leukocyte esterase in urine indicates white blood cells, associated with the urinary tract (bladder and kidneys).",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_wbc",
+      "displayName": "Urine WBC / pus cells",
+      "synonyms": [
+        "urine wbc",
+        "urine pus cells",
+        "pus cells urine",
+        "urine white blood cells",
+        "wbc urine",
+        "urine leucocytes",
+        "urine leukocytes"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "urinary_bladder",
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "White blood cells in urine are associated with the urinary tract (bladder and kidneys).",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_rbc",
+      "displayName": "Urine RBC (microscopy)",
+      "synonyms": [
+        "urine rbc",
+        "urine red blood cells",
+        "rbc urine",
+        "urine erythrocytes",
+        "red blood cells urine"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney",
+        "urinary_bladder"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Red blood cells in urine can come from the kidneys or the urinary bladder, so both are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "acth",
+      "displayName": "ACTH (adrenocorticotropic hormone)",
+      "synonyms": [
+        "acth",
+        "adrenocorticotropic hormone",
+        "adrenocorticotropin",
+        "corticotropin",
+        "serum acth"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "pituitary_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "ACTH is a hormone made by the pituitary gland that stimulates the adrenal glands.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "growth_hormone",
+      "displayName": "Growth hormone (GH)",
+      "synonyms": [
+        "growth hormone",
+        "gh",
+        "hgh",
+        "human growth hormone",
+        "somatotropin",
+        "serum growth hormone"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "pituitary_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Growth hormone is made by the pituitary gland at the base of the brain.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "aldosterone",
+      "displayName": "Aldosterone",
+      "synonyms": [
+        "aldosterone",
+        "serum aldosterone",
+        "plasma aldosterone",
+        "aldosterone serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_adrenal_gland",
+        "right_adrenal_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Aldosterone is a hormone made by the adrenal glands, which sit above the kidneys.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "renin",
+      "displayName": "Renin (plasma renin activity)",
+      "synonyms": [
+        "renin",
+        "plasma renin",
+        "plasma renin activity",
+        "pra",
+        "renin activity",
+        "direct renin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Renin is an enzyme made by the kidneys that helps control blood pressure.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "calcitonin",
+      "displayName": "Calcitonin",
+      "synonyms": [
+        "calcitonin",
+        "serum calcitonin",
+        "thyrocalcitonin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Calcitonin is a hormone made by the thyroid gland. The thyroid gland is not part of the current 3D model, so nothing is highlighted.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "homocysteine",
+      "displayName": "Homocysteine",
+      "synonyms": [
+        "homocysteine",
+        "serum homocysteine",
+        "plasma homocysteine",
+        "homocysteine serum",
+        "total homocysteine"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Homocysteine is an amino acid measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "iron_vitamins"
+    },
+    {
+      "normalizedTerm": "vitamin_b1",
+      "displayName": "Vitamin B1 (thiamine)",
+      "synonyms": [
+        "vitamin b1",
+        "thiamine",
+        "thiamin",
+        "vit b1",
+        "serum thiamine",
+        "b1"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "iron_vitamins"
+    },
+    {
+      "normalizedTerm": "vitamin_b6",
+      "displayName": "Vitamin B6 (pyridoxine)",
+      "synonyms": [
+        "vitamin b6",
+        "pyridoxine",
+        "pyridoxal phosphate",
+        "vit b6",
+        "serum b6",
+        "b6"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "iron_vitamins"
+    },
+    {
+      "normalizedTerm": "vitamin_a",
+      "displayName": "Vitamin A (retinol)",
+      "synonyms": [
+        "vitamin a",
+        "retinol",
+        "serum retinol",
+        "vit a",
+        "serum vitamin a"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "iron_vitamins"
+    },
+    {
+      "normalizedTerm": "vitamin_e",
+      "displayName": "Vitamin E (alpha-tocopherol)",
+      "synonyms": [
+        "vitamin e",
+        "alpha tocopherol",
+        "serum vitamin e",
+        "vit e",
+        "tocopherol"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "iron_vitamins"
+    },
+    {
+      "normalizedTerm": "vitamin_k",
+      "displayName": "Vitamin K",
+      "synonyms": [
+        "vitamin k",
+        "vit k",
+        "serum vitamin k",
+        "phylloquinone"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "iron_vitamins"
+    },
+    {
+      "normalizedTerm": "procalcitonin",
+      "displayName": "Procalcitonin (PCT)",
+      "synonyms": [
+        "procalcitonin",
+        "pct",
+        "serum procalcitonin",
+        "procalcitonin pct"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Procalcitonin is an inflammation marker measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "ammonia",
+      "displayName": "Ammonia (blood)",
+      "synonyms": [
+        "ammonia",
+        "blood ammonia",
+        "serum ammonia",
+        "plasma ammonia",
+        "ammonia level",
+        "nh3"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "The liver converts ammonia to urea. Ammonia in blood is associated with liver function, so the liver is shown.",
+      "group": "liver"
+    },
+    {
+      "normalizedTerm": "lactate",
+      "displayName": "Lactate / lactic acid",
+      "synonyms": [
+        "lactate",
+        "lactic acid",
+        "blood lactate",
+        "serum lactate",
+        "plasma lactate",
+        "lactate serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Lactate is a product of metabolism measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "blood_sugar"
+    },
+    {
+      "normalizedTerm": "urine_microalbumin",
+      "displayName": "Urine microalbumin",
+      "synonyms": [
+        "urine microalbumin",
+        "microalbuminuria",
+        "microalbumin urine",
+        "urinary microalbumin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Microalbumin in urine reflects the kidneys' filtering function, so the kidneys are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "urine_creatinine",
+      "displayName": "Urine creatinine",
+      "synonyms": [
+        "urine creatinine",
+        "creatinine urine",
+        "urinary creatinine",
+        "urine creat"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Creatinine in urine reflects the kidneys' filtering function, so the kidneys are shown.",
+      "group": "urine"
+    },
+    {
+      "normalizedTerm": "anti_nuclear_antibody",
+      "displayName": "ANA (anti-nuclear antibody)",
+      "synonyms": [
+        "ana",
+        "anti nuclear antibody",
+        "ana test",
+        "ana screening",
+        "ana by ifa"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "ANA is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "anti_ccp",
+      "displayName": "Anti-CCP (anti-cyclic citrullinated peptide)",
+      "synonyms": [
+        "anti ccp",
+        "anti cyclic citrullinated peptide",
+        "acpa",
+        "ccp antibody",
+        "anti ccp antibody"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anti-CCP is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "complement_c3",
+      "displayName": "Complement C3",
+      "synonyms": [
+        "complement c3",
+        "c3",
+        "serum c3",
+        "c3 complement"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Complement C3 is an immune protein measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "complement_c4",
+      "displayName": "Complement C4",
+      "synonyms": [
+        "complement c4",
+        "c4",
+        "serum c4",
+        "c4 complement"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Complement C4 is an immune protein measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "immunoglobulin_e",
+      "displayName": "IgE (immunoglobulin E)",
+      "synonyms": [
+        "ige",
+        "immunoglobulin e",
+        "serum ige",
+        "total ige",
+        "ige total"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "IgE is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "anti_dsdna_antibody",
+      "displayName": "Anti-dsDNA antibody",
+      "synonyms": [
+        "anti dsdna",
+        "anti dsdna antibody",
+        "anti double stranded dna",
+        "double stranded dna antibody",
+        "dsdna antibody",
+        "ds dna ab"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anti-dsDNA is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anti_smith_antibody",
+      "displayName": "Anti-Smith (anti-Sm) antibody",
+      "synonyms": [
+        "anti smith",
+        "anti smith antibody",
+        "anti sm",
+        "anti sm antibody",
+        "smith antibody",
+        "sm antibody",
+        "anti smith sm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anti-Smith is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anca_antibody",
+      "displayName": "ANCA (anti-neutrophil cytoplasmic antibody)",
+      "synonyms": [
+        "anca",
+        "anti neutrophil cytoplasmic antibody",
+        "p anca",
+        "c anca",
+        "anca antibody",
+        "anca titre"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "ANCA is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anti_ssa_ro_antibody",
+      "displayName": "Anti-SSA (Ro) antibody",
+      "synonyms": [
+        "anti ssa",
+        "anti ssa antibody",
+        "anti ro",
+        "anti ro antibody",
+        "ssa ro antibody",
+        "ssa antibody",
+        "ro antibody",
+        "anti ssa ro"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anti-SSA (Ro) is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anti_ssb_la_antibody",
+      "displayName": "Anti-SSB (La) antibody",
+      "synonyms": [
+        "anti ssb",
+        "anti ssb antibody",
+        "anti la",
+        "anti la antibody",
+        "ssb la antibody",
+        "ssb antibody",
+        "la antibody",
+        "anti ssb la"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anti-SSB (La) is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "hla_b27",
+      "displayName": "HLA-B27",
+      "synonyms": [
+        "hla b27",
+        "human leukocyte antigen b27",
+        "hla b27 antigen",
+        "b27 antigen",
+        "hla b27 typing"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "HLA-B27 is a genetic marker detected in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "antistreptolysin_o",
+      "displayName": "ASO (antistreptolysin O)",
+      "synonyms": [
+        "aso",
+        "antistreptolysin o",
+        "aslo",
+        "aso titre",
+        "aso titer",
+        "antistreptolysin o titre",
+        "streptolysin o antibody"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "ASO is an antibody against a streptococcal product, measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anticardiolipin_igg",
+      "displayName": "Anticardiolipin antibody IgG (aCL IgG)",
+      "synonyms": [
+        "anticardiolipin igg",
+        "acl igg",
+        "cardiolipin antibody igg",
+        "anticardiolipin antibody igg",
+        "acl igg antibody"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anticardiolipin IgG is an antiphospholipid antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anticardiolipin_igm",
+      "displayName": "Anticardiolipin antibody IgM (aCL IgM)",
+      "synonyms": [
+        "anticardiolipin igm",
+        "acl igm",
+        "cardiolipin antibody igm",
+        "anticardiolipin antibody igm",
+        "acl igm antibody"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Anticardiolipin IgM is an antiphospholipid antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "lupus_anticoagulant",
+      "displayName": "Lupus anticoagulant",
+      "synonyms": [
+        "lupus anticoagulant",
+        "la antiphospholipid",
+        "lupus anticoagulant screen",
+        "lac",
+        "lupus anticoagulant assay",
+        "lupus inhibitor"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Lupus anticoagulant is an antiphospholipid antibody detected by a blood clotting test. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "complement_ch50",
+      "displayName": "Complement CH50 (total hemolytic complement)",
+      "synonyms": [
+        "ch50",
+        "complement ch50",
+        "total hemolytic complement",
+        "total haemolytic complement",
+        "ch50 complement",
+        "total complement activity"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "CH50 measures total complement activity in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "autoimmune"
+    },
+    {
+      "normalizedTerm": "anti_tpo_antibody",
+      "displayName": "Anti-TPO antibody (thyroid peroxidase antibody)",
+      "synonyms": [
+        "anti tpo",
+        "anti tpo antibody",
+        "thyroid peroxidase antibody",
+        "tpo antibody",
+        "anti thyroid peroxidase",
+        "antithyroid peroxidase antibody",
+        "tpo ab"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Anti-TPO is a thyroid-related antibody. The thyroid gland is not part of the current 3D model, so nothing is highlighted.",
+      "group": "thyroid"
+    },
+    {
+      "normalizedTerm": "anti_thyroglobulin_antibody",
+      "displayName": "Anti-thyroglobulin antibody",
+      "synonyms": [
+        "anti thyroglobulin",
+        "anti thyroglobulin antibody",
+        "thyroglobulin antibody",
+        "tg antibody",
+        "anti tg",
+        "tgab",
+        "anti tg ab"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Anti-thyroglobulin is a thyroid-related antibody. The thyroid gland is not part of the current 3D model, so nothing is highlighted.",
+      "group": "thyroid"
+    },
+    {
+      "normalizedTerm": "thyroglobulin",
+      "displayName": "Thyroglobulin",
+      "synonyms": [
+        "thyroglobulin",
+        "serum thyroglobulin",
+        "tg thyroglobulin",
+        "thyroglobulin level",
+        "s. thyroglobulin",
+        "thyroglobulin serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Thyroglobulin is a protein made by the thyroid gland. The thyroid gland is not part of the current 3D model, so nothing is highlighted.",
+      "group": "thyroid"
+    },
+    {
+      "normalizedTerm": "reverse_t3",
+      "displayName": "Reverse T3 (rT3)",
+      "synonyms": [
+        "reverse t3",
+        "rt3",
+        "reverse triiodothyronine",
+        "serum reverse t3",
+        "reverse t3 level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Reverse T3 is a thyroid-related hormone test. The thyroid gland is not part of the current 3D model, so nothing is highlighted.",
+      "group": "thyroid"
+    },
+    {
+      "normalizedTerm": "rubella_igg",
+      "displayName": "Rubella IgG antibody",
+      "synonyms": [
+        "rubella igg",
+        "rubella igg antibody",
+        "anti rubella igg",
+        "german measles igg",
+        "rubella virus igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Rubella antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "rubella_igm",
+      "displayName": "Rubella IgM antibody",
+      "synonyms": [
+        "rubella igm",
+        "rubella igm antibody",
+        "anti rubella igm",
+        "german measles igm",
+        "rubella virus igm"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Rubella antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hsv_1_igg",
+      "displayName": "HSV-1 IgG antibody",
+      "synonyms": [
+        "hsv 1 igg",
+        "herpes simplex 1 igg",
+        "anti hsv 1 igg",
+        "herpes simplex virus 1 igg",
+        "hsv type 1 igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "HSV-1 antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "hsv_2_igg",
+      "displayName": "HSV-2 IgG antibody",
+      "synonyms": [
+        "hsv 2 igg",
+        "herpes simplex 2 igg",
+        "anti hsv 2 igg",
+        "herpes simplex virus 2 igg",
+        "hsv type 2 igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "HSV-2 antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "measles_igg",
+      "displayName": "Measles IgG antibody",
+      "synonyms": [
+        "measles igg",
+        "measles igg antibody",
+        "anti measles igg",
+        "rubeola igg",
+        "measles virus igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Measles antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "varicella_igg",
+      "displayName": "Varicella (VZV) IgG antibody",
+      "synonyms": [
+        "varicella igg",
+        "varicella zoster igg",
+        "vzv igg",
+        "anti varicella igg",
+        "chickenpox igg",
+        "varicella zoster virus igg"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Varicella antibodies are measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "mantoux_tuberculin",
+      "displayName": "Mantoux / tuberculin skin test",
+      "synonyms": [
+        "mantoux",
+        "mantoux test",
+        "tuberculin",
+        "tuberculin skin test",
+        "tst",
+        "ppd test",
+        "purified protein derivative",
+        "mantoux tuberculin"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "The tuberculin skin test checks for an immune response to tuberculosis, which most commonly affects the lungs, so the lungs are shown.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "widal_paratyphi_o",
+      "displayName": "Widal test — Paratyphi O",
+      "synonyms": [
+        "widal paratyphi o",
+        "paratyphi o",
+        "widal test paratyphi o",
+        "salmonella paratyphi o",
+        "widal ah",
+        "paratyphi ao"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "small_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "The Widal test detects antibodies against Salmonella Paratyphi, which causes enteric fever in the intestine.",
+      "group": "serology"
+    },
+    {
+      "normalizedTerm": "fecal_occult_blood",
+      "displayName": "Fecal occult blood (FOBT)",
+      "synonyms": [
+        "fecal occult blood",
+        "faecal occult blood",
+        "fob",
+        "fobt",
+        "occult blood stool",
+        "stool occult blood",
+        "guaiac stool test",
+        "fit test",
+        "fecal immunochemical test"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "large_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Occult blood in stool is commonly associated with the lower digestive tract, so the large intestine is shown.",
+      "group": "stool"
+    },
+    {
+      "normalizedTerm": "fecal_calprotectin",
+      "displayName": "Fecal calprotectin",
+      "synonyms": [
+        "fecal calprotectin",
+        "faecal calprotectin",
+        "calprotectin stool",
+        "stool calprotectin",
+        "calprotectin",
+        "fcp"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "large_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Calprotectin in stool is a marker of inflammation in the intestine, so the large intestine is shown.",
+      "group": "stool"
+    },
+    {
+      "normalizedTerm": "h_pylori_stool_antigen",
+      "displayName": "H. pylori stool antigen",
+      "synonyms": [
+        "h pylori stool antigen",
+        "helicobacter pylori stool antigen",
+        "hpsa",
+        "h pylori antigen stool",
+        "stool h pylori antigen",
+        "helicobacter stool antigen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "stomach"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Helicobacter pylori is a bacterium associated with the stomach, so the stomach is shown.",
+      "group": "stool"
+    },
+    {
+      "normalizedTerm": "stool_ova_and_parasites",
+      "displayName": "Stool ova and parasites (O&P)",
+      "synonyms": [
+        "stool ova and parasites",
+        "ova and parasites",
+        "o and p",
+        "stool o p",
+        "stool parasites",
+        "stool ova",
+        "stool for ova and cyst"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "large_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Ova and parasites in stool are associated with the intestine, so the large intestine is shown.",
+      "group": "stool"
+    },
+    {
+      "normalizedTerm": "stool_reducing_substances",
+      "displayName": "Stool reducing substances",
+      "synonyms": [
+        "stool reducing substances",
+        "reducing substances stool",
+        "stool reducing sugars",
+        "fecal reducing substances",
+        "clinitest stool",
+        "reducing substances"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "small_intestine"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Reducing substances in stool reflect how the small intestine absorbs sugars, so the small intestine is shown.",
+      "group": "stool"
+    },
+    {
+      "normalizedTerm": "glucose_6_phosphate_dehydrogenase",
+      "displayName": "G6PD (glucose-6-phosphate dehydrogenase)",
+      "synonyms": [
+        "g6pd",
+        "glucose 6 phosphate dehydrogenase",
+        "g6pd enzyme",
+        "g6pd level",
+        "g6pd assay",
+        "g6pd screening"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "spleen",
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "G6PD is an enzyme in red blood cells; low activity can lead to breakdown of red cells, which the spleen removes, so the spleen and blood vessels are shown.",
+      "group": "enzymes"
+    },
+    {
+      "normalizedTerm": "angiotensin_converting_enzyme",
+      "displayName": "ACE (angiotensin-converting enzyme)",
+      "synonyms": [
+        "ace",
+        "angiotensin converting enzyme",
+        "serum ace",
+        "ace level",
+        "angiotensin converting enzyme ace",
+        "s. ace",
+        "ace serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_lung",
+        "right_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "Most ACE in the blood is produced by the lining of blood vessels in the lungs, so the lungs are shown.",
+      "group": "enzymes"
+    },
+    {
+      "normalizedTerm": "aldolase",
+      "displayName": "Aldolase",
+      "synonyms": [
+        "aldolase",
+        "serum aldolase",
+        "aldolase level",
+        "s. aldolase",
+        "aldolase enzyme",
+        "aldolase serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:muscles"
+      ],
+      "system": "muscular",
+      "visualizationType": "association",
+      "mappingReason": "Aldolase is an enzyme found mostly in skeletal muscle, so the muscles are shown. This does not point to any one muscle.",
+      "group": "enzymes"
+    },
+    {
+      "normalizedTerm": "cholinesterase",
+      "displayName": "Cholinesterase (pseudocholinesterase)",
+      "synonyms": [
+        "cholinesterase",
+        "pseudocholinesterase",
+        "butyrylcholinesterase",
+        "serum cholinesterase",
+        "plasma cholinesterase",
+        "pche",
+        "bche",
+        "cholinesterase serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Pseudocholinesterase is an enzyme made by the liver, so the liver is shown.",
+      "group": "enzymes"
+    },
+    {
+      "normalizedTerm": "five_prime_nucleotidase",
+      "displayName": "5' nucleotidase",
+      "synonyms": [
+        "5 nucleotidase",
+        "5 prime nucleotidase",
+        "five prime nucleotidase",
+        "nucleotidase",
+        "serum 5 nucleotidase"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "5' nucleotidase is an enzyme associated mainly with the liver and bile ducts, so the liver is shown.",
+      "group": "enzymes"
+    },
+    {
+      "normalizedTerm": "ceruloplasmin",
+      "displayName": "Ceruloplasmin",
+      "synonyms": [
+        "ceruloplasmin",
+        "caeruloplasmin",
+        "serum ceruloplasmin",
+        "ceruloplasmin level",
+        "s. ceruloplasmin",
+        "ceruloplasmin serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Ceruloplasmin is a copper-carrying protein made by the liver, so the liver is shown.",
+      "group": "enzymes"
+    },
+    {
+      "normalizedTerm": "galectin_3",
+      "displayName": "Galectin-3",
+      "synonyms": [
+        "galectin 3",
+        "serum galectin 3",
+        "gal 3",
+        "galectin 3 level",
+        "galectin three"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "heart"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Galectin-3 is used as a heart-associated marker, so the heart is shown.",
+      "group": "heart"
+    },
+    {
+      "normalizedTerm": "myeloperoxidase",
+      "displayName": "Myeloperoxidase (MPO)",
+      "synonyms": [
+        "myeloperoxidase",
+        "mpo",
+        "serum myeloperoxidase",
+        "mpo level",
+        "myeloperoxidase mpo",
+        "mpo mass"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Myeloperoxidase is an enzyme from white blood cells measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "heart"
+    },
+    {
+      "normalizedTerm": "lp_pla2",
+      "displayName": "Lp-PLA2 (lipoprotein-associated phospholipase A2)",
+      "synonyms": [
+        "lp pla2",
+        "lipoprotein associated phospholipase a2",
+        "pla2",
+        "plac test",
+        "lipoprotein phospholipase a2"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Lp-PLA2 is an enzyme measured in the blood as a vascular marker. The blood vessels are shown because this is a blood-based test.",
+      "group": "heart"
+    },
+    {
+      "normalizedTerm": "glycated_albumin",
+      "displayName": "Glycated albumin",
+      "synonyms": [
+        "glycated albumin",
+        "glycosylated albumin",
+        "ga glycated albumin",
+        "serum glycated albumin",
+        "glycated albumin percent",
+        "glyc albumin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Glycated albumin reflects blood sugar over recent weeks and is measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "blood_sugar"
+    },
+    {
+      "normalizedTerm": "fructosamine",
+      "displayName": "Fructosamine",
+      "synonyms": [
+        "fructosamine",
+        "serum fructosamine",
+        "fructosamine level",
+        "s. fructosamine",
+        "fructosamine assay",
+        "fructosamine serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Fructosamine reflects blood sugar over recent weeks and is measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "blood_sugar"
+    },
+    {
+      "normalizedTerm": "anti_gad65",
+      "displayName": "GAD antibodies (anti-GAD65)",
+      "synonyms": [
+        "gad antibodies",
+        "anti gad",
+        "anti gad65",
+        "gad65 antibody",
+        "glutamic acid decarboxylase antibody",
+        "gad antibody"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "pancreas"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "GAD antibodies target cells in the pancreas that make insulin, so the pancreas is shown.",
+      "group": "pancreas"
+    },
+    {
+      "normalizedTerm": "ia2_antibody",
+      "displayName": "IA-2 antibody (islet antigen 2)",
+      "synonyms": [
+        "ia 2 antibody",
+        "islet antigen 2 antibody",
+        "anti ia2",
+        "ia 2 autoantibody",
+        "islet cell antibody ia2"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "pancreas"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "IA-2 antibodies target cells in the pancreas that make insulin, so the pancreas is shown.",
+      "group": "pancreas"
+    },
+    {
+      "normalizedTerm": "trypsinogen",
+      "displayName": "Trypsinogen / trypsin",
+      "synonyms": [
+        "trypsinogen",
+        "trypsin",
+        "serum trypsinogen",
+        "immunoreactive trypsinogen",
+        "irt",
+        "serum trypsin",
+        "trypsinogen level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "pancreas"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "Trypsinogen is a digestive enzyme precursor made by the pancreas, so the pancreas is shown.",
+      "group": "pancreas"
+    },
+    {
+      "normalizedTerm": "sperm_count",
+      "displayName": "Sperm count",
+      "synonyms": [
+        "sperm count",
+        "sperm concentration",
+        "total sperm count",
+        "sperm number",
+        "sperm density",
+        "spermatozoa count"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_testis",
+        "right_testis"
+      ],
+      "system": "reproductive",
+      "visualizationType": "association",
+      "mappingReason": "Sperm are made in the testes, so the testes are shown.",
+      "group": "semen"
+    },
+    {
+      "normalizedTerm": "sperm_motility",
+      "displayName": "Sperm motility",
+      "synonyms": [
+        "sperm motility",
+        "motility sperm",
+        "progressive motility",
+        "sperm progressive motility",
+        "motile sperm percent",
+        "spermatozoa motility"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_testis",
+        "right_testis"
+      ],
+      "system": "reproductive",
+      "visualizationType": "association",
+      "mappingReason": "Sperm are made in the testes, so the testes are shown.",
+      "group": "semen"
+    },
+    {
+      "normalizedTerm": "sperm_morphology",
+      "displayName": "Sperm morphology",
+      "synonyms": [
+        "sperm morphology",
+        "morphology sperm",
+        "normal morphology sperm",
+        "sperm normal forms",
+        "spermatozoa morphology",
+        "kruger morphology"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_testis",
+        "right_testis"
+      ],
+      "system": "reproductive",
+      "visualizationType": "association",
+      "mappingReason": "Sperm are made in the testes, so the testes are shown.",
+      "group": "semen"
+    },
+    {
+      "normalizedTerm": "specific_ige",
+      "displayName": "Specific IgE (allergen-specific)",
+      "synonyms": [
+        "specific ige",
+        "allergen specific ige",
+        "specific ige antibody",
+        "rast test",
+        "allergen ige",
+        "ige specific",
+        "specific immunoglobulin e"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Allergen-specific IgE is an antibody measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "tryptase",
+      "displayName": "Tryptase",
+      "synonyms": [
+        "tryptase",
+        "serum tryptase",
+        "mast cell tryptase",
+        "tryptase level",
+        "s. tryptase",
+        "beta tryptase"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Tryptase is an enzyme from mast cells measured in the blood. The blood vessels are shown because this is a blood-based test.",
+      "group": "inflammation_immunity"
+    },
+    {
+      "normalizedTerm": "beta_2_microglobulin",
+      "displayName": "Beta-2 microglobulin",
+      "synonyms": [
+        "beta 2 microglobulin",
+        "b2 microglobulin",
+        "b2m",
+        "serum beta 2 microglobulin",
+        "beta two microglobulin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Beta-2 microglobulin is filtered and handled by the kidneys, so the kidneys are shown.",
+      "group": "kidneys"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "lp_pla2",
+  "title": "Lp-PLA2 (Lipoprotein-Associated Phospholipase A2)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-lp-pla2",
+      "title": "MedlinePlus: Cardiac Risk Assessment",
+      "url": "https://medlineplus.gov/lab-tests/cardiac-risk-assessment/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures Lp-PLA2, an enzyme carried on cholesterol particles. It is used as a marker linked with the health of blood-vessel walls.",
+  "context": "It is read with cholesterol tests and overall cardiovascular risk, not on its own.",
+  "aboveRange": [
+    "A marker that may add to an overall cardiovascular risk picture",
+    "A result read together with cholesterol and other risk factors"
+  ],
+  "belowRange": [
+    "A lower Lp-PLA2 level",
+    "A result interpreted with the rest of the risk picture"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "trypsinogen",
+  "title": "Trypsinogen / Trypsin",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-trypsinogen",
+      "title": "MedlinePlus: Trypsinogen / Immunoreactive Trypsin",
+      "url": "https://medlineplus.gov/ency/article/003560.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures trypsinogen, an enzyme made by the pancreas that helps digest protein. In newborns it is used as part of cystic fibrosis screening.",
+  "context": "The result is read with symptoms and other pancreas tests, or with follow-up testing in newborn screening.",
+  "aboveRange": [
+    "An association with the pancreas, read together with symptoms",
+    "In newborn screening, a result that leads to confirmatory testing"
+  ],
+  "belowRange": [
+    "A lower trypsinogen level",
+    "In long-standing pancreas conditions the level can fall over time"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

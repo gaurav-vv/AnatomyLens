@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "neutrophil_lymphocyte_ratio",
+  "title": "Neutrophil-to-Lymphocyte Ratio (NLR)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cbc", "title": "MedlinePlus: Complete Blood Count (CBC)", "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This ratio divides the neutrophil count by the lymphocyte count from a complete blood count. It is used as a simple marker of the balance between the two main white blood cell types and can reflect the body's inflammatory or immune state.",
+  "context": "NLR is not a standard standalone test but is calculated from the CBC. It has been studied as a marker of inflammation and stress. Normal values vary by laboratory and clinical context.",
+  "aboveRange": [
+    "Inflammation, infection, or physiological stress",
+    "Intense exercise or physical stress",
+    "Certain medicines such as corticosteroids",
+    "Smoking"
+  ],
+  "belowRange": [
+    "Conditions that raise lymphocyte counts or lower neutrophil counts",
+    "Some viral infections",
+    "Certain autoimmune conditions"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

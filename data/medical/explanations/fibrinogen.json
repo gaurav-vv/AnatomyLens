@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "fibrinogen",
+  "title": "Fibrinogen",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-fibrinogen", "title": "MedlinePlus: Fibrinogen Test", "url": "https://medlineplus.gov/lab-tests/fibrinogen-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures fibrinogen, a protein made by the liver that helps blood clot. During clotting, fibrinogen is converted into fibrin, which forms the mesh of a blood clot.",
+  "context": "Fibrinogen is read together with other clotting tests. It can rise as part of the body's response to inflammation and can fall when it is being used up quickly or when the liver makes less of it.",
+  "aboveRange": [
+    "Inflammation or infection (fibrinogen is an acute-phase protein)",
+    "Pregnancy",
+    "Smoking",
+    "A higher statistical association with heart and blood vessel conditions"
+  ],
+  "belowRange": [
+    "A liver condition that reduces fibrinogen production",
+    "Rapid use of clotting factors (such as in disseminated intravascular coagulation)",
+    "An inherited fibrinogen deficiency",
+    "Poor nutrition"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

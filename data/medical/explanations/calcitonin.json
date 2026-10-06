@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "calcitonin",
+  "title": "Calcitonin",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-calcitonin", "title": "MedlinePlus: Calcitonin Test", "url": "https://medlineplus.gov/lab-tests/calcitonin-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures calcitonin, a hormone made by C-cells in the thyroid gland. Calcitonin helps regulate calcium levels in the blood and bone metabolism.",
+  "context": "Calcitonin is normally present in very small amounts. It is most commonly used as a marker for medullary thyroid conditions and to monitor treatment. Results are read alongside calcium and other thyroid tests.",
+  "aboveRange": [
+    "Medullary thyroid carcinoma or C-cell changes in the thyroid",
+    "Elevated blood calcium from other causes",
+    "Kidney conditions that affect calcium handling",
+    "Certain other conditions that can increase C-cell activity"
+  ],
+  "belowRange": [
+    "Low levels are generally normal and usually not a cause for concern"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "alpha_fetoprotein",
+  "title": "AFP (Alpha-Fetoprotein)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-afp", "title": "MedlinePlus: AFP Tumor Marker Test", "url": "https://medlineplus.gov/lab-tests/afp-tumor-marker-test/", "accessed": "2026-10-06" },
+    { "id": "nci-tumor-markers", "title": "NCI: Tumor Markers", "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "AFP (alpha-fetoprotein) is a protein normally produced during fetal development. After birth, levels are usually very low. This test measures AFP in the blood and is used to monitor certain liver and germ-cell conditions.",
+  "context": "AFP is not specific to any single condition. In adults, a raised level can have many causes, and this test is most often used for monitoring rather than screening. In pregnancy, AFP is measured for a different purpose (prenatal screening).",
+  "aboveRange": [
+    "Chronic liver conditions such as hepatitis or cirrhosis",
+    "Liver regeneration after injury",
+    "Certain liver cancers (hepatocellular carcinoma)",
+    "Certain germ-cell tumors",
+    "Pregnancy (measured separately for prenatal screening)"
+  ],
+  "belowRange": [
+    "A low level in a non-pregnant adult is generally expected"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -33,7 +33,7 @@ describe("terminology (Section 15)", () => {
     expect(findTerm("EGFR")?.normalizedTerm).toBe("estimated_glomerular_filtration_rate");
   });
   it("does not guess unknown terms (Section 90)", () => {
-    expect(findTerm("Vitamin B6")).toBeNull();
+    expect(findTerm("Imaginary Test XYZ123")).toBeNull();
     expect(findTerm("Anti-TPO antibodies")).toBeNull();
     expect(findTerm("pH")).toBeNull(); // urine or blood: ambiguous
   });

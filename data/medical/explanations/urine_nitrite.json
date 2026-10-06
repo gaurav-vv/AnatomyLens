@@ -1,0 +1,15 @@
+{
+  "normalizedTerm": "urine_nitrite",
+  "title": "Urine Nitrite",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-urinalysis", "title": "MedlinePlus: Urinalysis", "url": "https://medlineplus.gov/lab-tests/urinalysis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for nitrites in the urine. Some bacteria change nitrates (normally present in urine) into nitrites, so a positive result can suggest the presence of such bacteria.",
+  "context": "Nitrites are not normally found in urine. A positive result is often read together with leukocyte esterase and a urine culture, because not all bacteria produce nitrites and timing of the sample affects the result.",
+  "aboveRange": [
+    "A urinary tract infection caused by nitrite-producing bacteria"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "anticardiolipin_igm",
+  "title": "Anticardiolipin Antibody IgM (aCL IgM)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-acl-igm",
+      "title": "MedlinePlus: Antiphospholipid Antibodies",
+      "url": "https://medlineplus.gov/lab-tests/antiphospholipid-antibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures IgM antibodies against cardiolipin, part of the antiphospholipid antibody group.",
+  "context": "The result is interpreted with symptoms and other tests, and is usually repeated after about 12 weeks.",
+  "aboveRange": [
+    "An association with antiphospholipid syndrome, which can affect blood clotting",
+    "A temporary rise that can follow some infections",
+    "A result usually confirmed on a repeat test"
+  ],
+  "belowRange": [
+    "No raised anticardiolipin IgM detected",
+    "A single negative result may be repeated if suspicion is high"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

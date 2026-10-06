@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "vitamin_e",
+  "title": "Vitamin E (Tocopherol)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-vitamin-e", "title": "MedlinePlus: Vitamin E", "url": "https://medlineplus.gov/ency/article/003571.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures vitamin E (tocopherol) in the blood. Vitamin E is an antioxidant that helps protect cells from oxidative changes and supports immune function.",
+  "context": "Vitamin E is found in vegetable oils, nuts, seeds, and green vegetables. Deficiency is uncommon but can occur in conditions that impair fat absorption. Very high supplementation may increase the risk of bleeding.",
+  "aboveRange": [
+    "Excessive supplementation",
+    "An increased risk of bleeding, especially if taking blood-thinning medicines"
+  ],
+  "belowRange": [
+    "Conditions that impair fat absorption (such as celiac or Crohn's conditions, cystic fibrosis)",
+    "Very low-fat diets",
+    "Premature birth (newborns may have lower stores)",
+    "Rare genetic conditions affecting vitamin E transport"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

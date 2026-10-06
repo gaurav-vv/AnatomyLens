@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "leptospira_igm",
+  "title": "Leptospira IgM Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-lepto", "title": "CDC: Leptospirosis", "url": "https://www.cdc.gov/leptospirosis/", "accessed": "2026-10-06" },
+    { "id": "who-lepto", "title": "WHO: Leptospirosis", "url": "https://www.who.int/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgM-class antibodies against Leptospira bacteria, which can be spread through water or soil contaminated by animal urine. IgM antibodies suggest a recent exposure.",
+  "context": "Leptospira IgM typically appears within the first week or two after symptoms begin. Timing of the test affects interpretation, and confirmatory testing may be used. A negative early result may need repeating.",
+  "aboveRange": [
+    "A recent exposure to Leptospira bacteria"
+  ],
+  "belowRange": [
+    "No current evidence of recent Leptospira IgM antibodies",
+    "Testing too early in the course may give a result before antibodies develop"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

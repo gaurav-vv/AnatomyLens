@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "aldosterone",
+  "title": "Aldosterone",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-aldosterone", "title": "MedlinePlus: Aldosterone Test", "url": "https://medlineplus.gov/lab-tests/aldosterone-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures aldosterone, a hormone made by the adrenal glands. Aldosterone helps control blood pressure by managing the balance of sodium and potassium and the amount of fluid in the body.",
+  "context": "Aldosterone changes with body position, salt intake, and some medicines, so sample conditions matter. It is often measured together with renin to understand blood pressure and salt balance.",
+  "aboveRange": [
+    "An adrenal gland making extra aldosterone (hyperaldosteronism)",
+    "Low sodium or high potassium in the diet",
+    "Dehydration or fluid loss",
+    "Standing for a long time before the test",
+    "Pregnancy"
+  ],
+  "belowRange": [
+    "Reduced adrenal gland activity",
+    "A very high salt intake",
+    "Certain medicines"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

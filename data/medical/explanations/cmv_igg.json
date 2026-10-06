@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "cmv_igg",
+  "title": "Cytomegalovirus (CMV) IgG Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cmv", "title": "MedlinePlus: CMV Tests", "url": "https://medlineplus.gov/lab-tests/cytomegalovirus-cmv-tests/", "accessed": "2026-10-06" },
+    { "id": "cdc-cmv", "title": "CDC: Cytomegalovirus (CMV)", "url": "https://www.cdc.gov/cytomegalovirus/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgG-class antibodies against cytomegalovirus (CMV), a common virus. IgG antibodies usually appear after the early phase and persist for life, reflecting a past exposure.",
+  "context": "CMV IgG indicates a past exposure. CMV is very common and often causes no symptoms in healthy people. The test is often used with IgM to help judge the timing of an exposure, which matters more during pregnancy or with a weakened immune system.",
+  "aboveRange": [
+    "Past exposure to cytomegalovirus, reflecting long-standing immunity"
+  ],
+  "belowRange": [
+    "No current evidence of CMV IgG antibodies",
+    "No prior exposure to CMV"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

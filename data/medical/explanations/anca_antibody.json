@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anca_antibody",
+  "title": "ANCA (Anti-Neutrophil Cytoplasmic Antibody)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-anca",
+      "title": "MedlinePlus: ANCA / Vasculitis Autoantibodies",
+      "url": "https://medlineplus.gov/lab-tests/anca-vasculitis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test looks for antibodies that target proteins inside a type of white blood cell called a neutrophil. The two main patterns are reported as c-ANCA and p-ANCA.",
+  "context": "The result is used with symptoms and other tests to help evaluate certain types of blood-vessel inflammation (vasculitis).",
+  "aboveRange": [
+    "An association with some forms of vasculitis (blood-vessel inflammation)",
+    "A pattern (c-ANCA or p-ANCA) that helps guide further testing"
+  ],
+  "belowRange": [
+    "No ANCA detected",
+    "A negative result makes ANCA-associated vasculitis less likely but does not fully rule it out"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anti_tpo_antibody",
+  "title": "Anti-TPO Antibody (Thyroid Peroxidase Antibody)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-tpo",
+      "title": "MedlinePlus: Thyroid Antibodies",
+      "url": "https://medlineplus.gov/lab-tests/thyroid-antibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures antibodies against thyroid peroxidase, an enzyme the thyroid gland uses to make thyroid hormone.",
+  "context": "The result is read with thyroid hormone tests and symptoms. Some healthy people have a low level of these antibodies.",
+  "aboveRange": [
+    "An association with autoimmune thyroid conditions such as Hashimoto or Graves",
+    "A low level that can also be found in some healthy people"
+  ],
+  "belowRange": [
+    "No raised anti-TPO antibody detected",
+    "A negative result makes an autoimmune thyroid cause less likely"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

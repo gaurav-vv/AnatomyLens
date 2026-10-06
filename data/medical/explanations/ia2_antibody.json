@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "ia2_antibody",
+  "title": "IA-2 Antibody (Islet Antigen 2)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-ia2",
+      "title": "MedlinePlus: Diabetes Autoantibodies",
+      "url": "https://medlineplus.gov/lab-tests/diabetes-related-autoantibodies/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for antibodies against IA-2, a protein in the insulin-making cells of the pancreas.",
+  "context": "It is one of several diabetes-related antibodies, usually tested as a group. The result is read with blood-sugar tests.",
+  "aboveRange": [
+    "An association with autoimmune (type 1) diabetes",
+    "A result read together with other diabetes antibodies"
+  ],
+  "belowRange": [
+    "No IA-2 antibody detected",
+    "A negative result does not rule out autoimmune diabetes on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

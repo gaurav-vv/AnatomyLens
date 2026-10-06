@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "rubella_igm",
+  "title": "Rubella IgM Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-rubella-igm",
+      "title": "MedlinePlus: Rubella Test",
+      "url": "https://medlineplus.gov/lab-tests/rubella-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for IgM antibodies to the rubella virus. IgM usually points to a more recent exposure.",
+  "context": "The result is read with IgG and the clinical picture. IgM tests can sometimes give a false positive.",
+  "aboveRange": [
+    "A possible recent rubella exposure",
+    "A result that may need confirmation because IgM can sometimes be falsely positive"
+  ],
+  "belowRange": [
+    "No recent-exposure rubella antibody detected",
+    "Testing very early may give a low result before antibodies rise"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

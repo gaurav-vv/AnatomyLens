@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "sars_cov_2_antibody",
+  "title": "SARS-CoV-2 Antibody Test",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-covid-ab", "title": "CDC: COVID-19 Antibody (Serology) Testing", "url": "https://www.cdc.gov/covid/testing/", "accessed": "2026-10-06" },
+    { "id": "who-covid", "title": "WHO: Coronavirus disease (COVID-19)", "url": "https://www.who.int/health-topics/coronavirus", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects antibodies the immune system produces in response to the SARS-CoV-2 virus. These antibodies can come from a past exposure or from vaccination.",
+  "context": "Antibody tests indicate a past immune response, not a current viral presence. They are not used to diagnose a current exposure. Timing matters, as antibodies take time to develop and may decline over months.",
+  "aboveRange": [
+    "Past exposure to SARS-CoV-2",
+    "An immune response from COVID-19 vaccination (depending on the antibody type measured)"
+  ],
+  "belowRange": [
+    "No current evidence of SARS-CoV-2 antibodies",
+    "Antibodies may not yet have developed, or may have declined over time"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

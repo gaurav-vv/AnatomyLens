@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "reverse_t3",
+  "title": "Reverse T3 (rT3)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-reverse-t3",
+      "title": "MedlinePlus: T3 Test",
+      "url": "https://medlineplus.gov/lab-tests/t3-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures reverse T3, an inactive form of thyroid hormone the body makes from T4.",
+  "context": "It is a specialized test with limited use in routine care. The result is read with standard thyroid tests and the overall clinical picture.",
+  "aboveRange": [
+    "Shifts in how the body converts thyroid hormone, which can happen during other illness or stress",
+    "A result that is interpreted only alongside standard thyroid tests"
+  ],
+  "belowRange": [
+    "A lower reverse T3 level",
+    "A result that on its own has limited meaning without standard thyroid tests"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

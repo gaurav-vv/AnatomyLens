@@ -1,0 +1,24 @@
+{
+  "normalizedTerm": "lactate_dehydrogenase",
+  "title": "LDH (Lactate Dehydrogenase)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-ldh", "title": "MedlinePlus: Lactate Dehydrogenase (LDH) Test", "url": "https://medlineplus.gov/lab-tests/lactate-dehydrogenase-ldh-test/", "accessed": "2026-10-06" },
+    { "id": "nci-tumor-markers", "title": "NCI: Tumor Markers", "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "LDH (lactate dehydrogenase) is an enzyme found in nearly all body tissues. When cells are stressed or break down, LDH is released into the blood, so a raised level indicates tissue turnover somewhere in the body.",
+  "context": "LDH is a non-specific marker. A raised level does not point to a single organ or condition. It is used as a general indicator and is interpreted alongside other tests and clinical information.",
+  "aboveRange": [
+    "Hemolysis (red blood cell breakdown, including from a difficult blood draw)",
+    "Intense physical exercise or muscle injury",
+    "Liver conditions",
+    "Heart conditions or tissue stress",
+    "Certain cancers and blood disorders (such as lymphoma)",
+    "Lung conditions or pulmonary embolism",
+    "Some medications"
+  ],
+  "belowRange": [
+    "A low level is generally considered unremarkable"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anti_ssb_la_antibody",
+  "title": "Anti-SSB (La) Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-anti-ssb",
+      "title": "MedlinePlus: Antinuclear Antibody (ANA) Test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for anti-SSB (La) antibodies, part of a group of antibodies the immune system can make against the body's own cells.",
+  "context": "The result is interpreted with other antibody tests and symptoms. It is often checked alongside anti-SSA (Ro).",
+  "aboveRange": [
+    "An association with Sjögren syndrome or lupus",
+    "A result usually considered together with anti-SSA (Ro)"
+  ],
+  "belowRange": [
+    "No anti-SSB (La) antibody detected",
+    "A negative result does not rule out an autoimmune condition on its own"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

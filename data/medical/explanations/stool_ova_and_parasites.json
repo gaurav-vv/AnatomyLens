@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "stool_ova_and_parasites",
+  "title": "Stool Ova and Parasites (O&P)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-stool-op",
+      "title": "MedlinePlus: Stool Ova and Parasites Test",
+      "url": "https://medlineplus.gov/lab-tests/stool-ova-and-parasites-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This stool test uses a microscope to look for parasites and their eggs (ova) in a stool sample.",
+  "context": "Because parasites are shed on and off, more than one sample on different days may be needed. The result is read with symptoms and travel history.",
+  "aboveRange": [
+    "A parasite in the digestive tract",
+    "A result read together with symptoms and recent travel"
+  ],
+  "belowRange": [
+    "No parasites or eggs seen in this sample",
+    "A negative single sample does not fully rule out a parasite, so repeat samples may be collected"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

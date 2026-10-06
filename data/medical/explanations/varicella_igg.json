@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "varicella_igg",
+  "title": "Varicella (VZV) IgG Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-varicella-igg",
+      "title": "MedlinePlus: Varicella (Chickenpox) Tests",
+      "url": "https://medlineplus.gov/lab-tests/varicella-chickenpox-tests/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for IgG antibodies to the varicella-zoster virus, which causes chickenpox. IgG usually reflects past vaccination or exposure.",
+  "context": "It is used to check whether a person is likely protected against chickenpox.",
+  "aboveRange": [
+    "Likely immunity from past chickenpox or vaccination",
+    "A result that generally suggests protection"
+  ],
+  "belowRange": [
+    "Little or no varicella immunity detected",
+    "A result that may lead to a discussion about vaccination when appropriate"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

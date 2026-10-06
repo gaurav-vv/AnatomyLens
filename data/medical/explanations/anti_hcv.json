@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "anti_hcv",
+  "title": "Hepatitis C Antibody (Anti-HCV)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hepc", "title": "MedlinePlus: Hepatitis C Test", "url": "https://medlineplus.gov/lab-tests/hepatitis-c-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hepc", "title": "CDC: Hepatitis C", "url": "https://www.cdc.gov/hepatitis/hcv/", "accessed": "2026-10-06" }
+  ],
+  "measures": "Anti-HCV detects antibodies produced by the immune system in response to the hepatitis C virus. A positive result means the body has encountered hepatitis C at some point.",
+  "context": "This is a screening test. A positive result does not distinguish between an active and a resolved past exposure, so a confirmatory test (such as HCV RNA) is needed. It is recommended for adults at least once in their lifetime.",
+  "aboveRange": [
+    "Current or past exposure to the hepatitis C virus",
+    "An active hepatitis C presence (requires confirmatory RNA testing)",
+    "A resolved past hepatitis C exposure where the virus was cleared"
+  ],
+  "belowRange": [
+    "No evidence of exposure to hepatitis C",
+    "Very early exposure before antibodies have developed (window period)"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

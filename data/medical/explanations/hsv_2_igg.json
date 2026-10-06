@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "hsv_2_igg",
+  "title": "HSV-2 IgG Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-hsv-2-igg",
+      "title": "MedlinePlus: Herpes (HSV) Test",
+      "url": "https://medlineplus.gov/lab-tests/herpes-hsv-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for IgG antibodies to herpes simplex virus type 2. IgG usually reflects a past exposure.",
+  "context": "The result is interpreted with the clinical picture, and low positive results are sometimes confirmed with a second method.",
+  "aboveRange": [
+    "A past exposure to HSV-2",
+    "A low positive that may be confirmed with a second test method"
+  ],
+  "belowRange": [
+    "No HSV-2 IgG antibody detected",
+    "Testing very early after exposure may give a negative result before antibodies rise"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "hbcab_igm",
+  "title": "Hepatitis B Core Antibody IgM (Anti-HBc IgM)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hepb", "title": "MedlinePlus: Hepatitis B Test", "url": "https://medlineplus.gov/lab-tests/hepatitis-b-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hepb", "title": "CDC: Hepatitis B", "url": "https://www.cdc.gov/hepatitis/hbv/", "accessed": "2026-10-06" }
+  ],
+  "measures": "Anti-HBc IgM detects IgM-class antibodies directed against the hepatitis B core antigen. IgM antibodies are typically the first type produced during a new immune response.",
+  "context": "This test helps distinguish a recent (acute) hepatitis B exposure from a long-standing (chronic) one. It is usually ordered as part of a hepatitis B panel when acute hepatitis B is suspected.",
+  "aboveRange": [
+    "Recent (acute) hepatitis B exposure",
+    "A flare or reactivation of a chronic hepatitis B presence"
+  ],
+  "belowRange": [
+    "No evidence of a recent hepatitis B exposure"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

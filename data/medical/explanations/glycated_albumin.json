@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "glycated_albumin",
+  "title": "Glycated Albumin",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-glycated-albumin",
+      "title": "MedlinePlus: A1C Test",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures the share of albumin, a blood protein, that has sugar attached. It reflects average blood sugar over the past 2 to 3 weeks.",
+  "context": "It is sometimes used when the common A1C test is less reliable. It is read with other blood-sugar tests.",
+  "aboveRange": [
+    "Higher average blood sugar over recent weeks",
+    "A result read with other blood-sugar tests",
+    "Conditions affecting albumin can change the reading"
+  ],
+  "belowRange": [
+    "Lower average blood sugar over recent weeks",
+    "Conditions that lower blood albumin can also lower the reading"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

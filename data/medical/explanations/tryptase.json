@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "tryptase",
+  "title": "Tryptase",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-tryptase",
+      "title": "MedlinePlus: Tryptase Test",
+      "url": "https://medlineplus.gov/ency/article/007274.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures tryptase, an enzyme released by mast cells, a type of immune cell. Levels can rise during a strong allergic reaction.",
+  "context": "A temporary rise is read against a person's baseline, often with a sample taken soon after a reaction and another later.",
+  "aboveRange": [
+    "A temporary rise that can follow a strong allergic reaction (anaphylaxis)",
+    "A persistently higher baseline that can be associated with mast cell conditions",
+    "A result read against the person's own baseline"
+  ],
+  "belowRange": [
+    "A tryptase level within the usual range",
+    "A single normal value does not rule out an allergic reaction, especially if timing was off"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

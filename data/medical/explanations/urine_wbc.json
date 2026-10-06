@@ -1,0 +1,18 @@
+{
+  "normalizedTerm": "urine_wbc",
+  "title": "Urine White Blood Cells",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-urinalysis", "title": "MedlinePlus: Urinalysis", "url": "https://medlineplus.gov/lab-tests/urinalysis/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test counts white blood cells seen under the microscope in a urine sample. White blood cells are part of the immune system, and finding many of them in urine can suggest inflammation in the urinary tract.",
+  "context": "A few white blood cells in urine can be normal. A higher count is read together with other urine tests and symptoms. Sample contamination can also raise the count.",
+  "aboveRange": [
+    "A urinary tract infection",
+    "Inflammation in the kidneys or bladder",
+    "A kidney stone",
+    "Contamination of the sample, for example from the genital area"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

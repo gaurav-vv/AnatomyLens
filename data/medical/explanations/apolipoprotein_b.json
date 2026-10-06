@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "apolipoprotein_b",
+  "title": "Apolipoprotein B (ApoB)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-apob", "title": "MedlinePlus: Apolipoprotein B100", "url": "https://medlineplus.gov/lab-tests/apolipoprotein-b100-apob/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures apolipoprotein B (ApoB), a protein found on LDL and other cholesterol-carrying particles. Because there is one ApoB molecule per particle, it reflects the number of potentially harmful cholesterol particles in the blood.",
+  "context": "ApoB is read together with LDL, total cholesterol, and other lipid markers. Some guidelines use it as an additional measure of cardiovascular risk beyond standard LDL cholesterol.",
+  "aboveRange": [
+    "A higher number of LDL and other atherogenic particles",
+    "A higher statistical association with heart and blood vessel conditions",
+    "Familial hypercholesterolemia or other genetic lipid conditions",
+    "A diet high in saturated or trans fats",
+    "Metabolic syndrome or insulin resistance"
+  ],
+  "belowRange": [
+    "A lower level is generally considered favorable",
+    "Certain conditions that affect lipoprotein production, such as liver conditions"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

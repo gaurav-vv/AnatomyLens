@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "angiotensin_converting_enzyme",
+  "title": "ACE (Angiotensin-Converting Enzyme)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-ace",
+      "title": "MedlinePlus: ACE (Angiotensin-Converting Enzyme) Test",
+      "url": "https://medlineplus.gov/lab-tests/ace-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures angiotensin-converting enzyme. Much of it comes from the lining of small blood vessels in the lungs.",
+  "context": "It is used mainly to help follow sarcoidosis over time. Levels vary between people, so it is read with the clinical picture.",
+  "aboveRange": [
+    "An association with sarcoidosis and some other conditions",
+    "A result most useful when tracked over time",
+    "Certain blood-pressure medicines can lower it and affect interpretation"
+  ],
+  "belowRange": [
+    "A lower ACE level",
+    "Some blood-pressure medicines (ACE inhibitors) lower the level"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "atherogenic_index_of_plasma",
+  "title": "Atherogenic Index of Plasma (AIP)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cholesterol", "title": "MedlinePlus: Cholesterol Levels", "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/", "accessed": "2026-10-06" }
+  ],
+  "measures": "The atherogenic index of plasma is calculated from the log of the ratio of triglycerides to HDL cholesterol. It is used as a marker that reflects the balance between triglycerides and HDL cholesterol.",
+  "context": "AIP has been studied as a predictor of cardiovascular risk. It is not a standard standalone test in most laboratories but is calculated from a lipid panel. It is read together with total cholesterol, LDL, HDL, and triglyceride values.",
+  "aboveRange": [
+    "A less favorable balance of triglycerides relative to HDL cholesterol",
+    "A higher statistical association with heart and blood vessel conditions",
+    "A diet high in refined carbohydrates, sugar, or saturated fats",
+    "A sedentary lifestyle",
+    "Metabolic syndrome or insulin resistance"
+  ],
+  "belowRange": [
+    "A lower AIP is generally considered favorable"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

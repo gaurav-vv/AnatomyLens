@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "dengue_igm",
+  "title": "Dengue IgM Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-dengue", "title": "CDC: Dengue Testing", "url": "https://www.cdc.gov/dengue/testing/", "accessed": "2026-10-06" },
+    { "id": "who-dengue", "title": "WHO: Dengue (fact sheet)", "url": "https://www.who.int/health-topics/dengue-and-dengue-haemorrhagic-fever", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgM-class antibodies against the dengue virus. IgM antibodies are usually the first to appear and suggest a recent exposure.",
+  "context": "Dengue IgM typically becomes detectable several days after symptoms begin and can remain for weeks. It is often tested together with NS1 antigen and IgG for a fuller picture of the timing of exposure.",
+  "aboveRange": [
+    "A recent exposure to the dengue virus"
+  ],
+  "belowRange": [
+    "No current evidence of recent dengue IgM antibodies",
+    "Testing too early in the course may give a result before antibodies develop"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

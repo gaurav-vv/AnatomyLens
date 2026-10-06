@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "renin",
+  "title": "Renin",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-renin", "title": "MedlinePlus: Renin Test", "url": "https://medlineplus.gov/lab-tests/renin-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures renin, an enzyme made by the kidneys. Renin starts a process that helps control blood pressure and the balance of sodium and fluid in the body.",
+  "context": "Renin changes with body position, salt intake, hydration, and some medicines, so sample conditions matter. It is usually measured together with aldosterone to help understand blood pressure and salt balance.",
+  "aboveRange": [
+    "Reduced blood flow to the kidneys",
+    "Low sodium intake or fluid loss (such as dehydration)",
+    "Standing for a long time before the test",
+    "Certain medicines, including some blood pressure medicines"
+  ],
+  "belowRange": [
+    "An adrenal gland making extra aldosterone, which lowers renin",
+    "A high salt intake",
+    "Certain medicines"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

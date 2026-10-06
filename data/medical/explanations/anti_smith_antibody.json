@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anti_smith_antibody",
+  "title": "Anti-Smith (Anti-Sm) Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-anti-sm",
+      "title": "MedlinePlus: Antinuclear Antibody (ANA) Test",
+      "url": "https://medlineplus.gov/lab-tests/ana-antinuclear-antibody-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for anti-Smith antibodies, which target proteins inside the cell nucleus. They are one of several antibodies the immune system can make against the body's own cells.",
+  "context": "The result is interpreted with other tests and symptoms. Anti-Sm is fairly specific to lupus but is present in only some people with the condition.",
+  "aboveRange": [
+    "An association with systemic lupus erythematosus (lupus)",
+    "A positive result supports an autoimmune evaluation already underway"
+  ],
+  "belowRange": [
+    "No anti-Smith antibody detected",
+    "A negative result does not rule out lupus, because many people with lupus do not have this antibody"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

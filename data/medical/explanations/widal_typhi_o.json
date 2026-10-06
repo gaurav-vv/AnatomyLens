@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "widal_typhi_o",
+  "title": "Widal Test — Salmonella Typhi O Antigen",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-typhoid", "title": "CDC: Typhoid Fever", "url": "https://www.cdc.gov/typhoid-fever/", "accessed": "2026-10-06" },
+    { "id": "who-typhoid", "title": "WHO: Typhoid", "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid", "accessed": "2026-10-06" }
+  ],
+  "measures": "The Widal test measures antibodies against the O (somatic) antigen of Salmonella Typhi, the bacterium associated with typhoid fever. The O titre tends to reflect a more recent response.",
+  "context": "The Widal test reports antibody titres (such as 1:80, 1:160). Interpretation depends on local background levels, timing, and prior exposure, so a single titre has limited reliability. A rising titre between two samples is more meaningful.",
+  "aboveRange": [
+    "A possible recent exposure to Salmonella Typhi",
+    "Cross-reaction from a past exposure, prior vaccination, or other infections may raise the titre"
+  ],
+  "belowRange": [
+    "No raised Salmonella Typhi O antibody titre detected",
+    "Testing too early in the course may give a low titre before antibodies rise"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

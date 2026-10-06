@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "stool_reducing_substances",
+  "title": "Stool Reducing Substances",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-reducing-substances",
+      "title": "MedlinePlus: Carbohydrates in Stool",
+      "url": "https://medlineplus.gov/lab-tests/stool-ph-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This stool test checks for sugars that have not been fully absorbed in the intestine. It is used mainly in infants and young children.",
+  "context": "The result is read with symptoms such as loose stools, and with how a child is feeding and growing.",
+  "aboveRange": [
+    "Sugars not fully absorbed in the small intestine, which can be seen with some digestion difficulties such as lactose intolerance",
+    "A result read together with feeding and symptoms"
+  ],
+  "belowRange": [
+    "No excess unabsorbed sugar detected in the stool",
+    "A low result suggests sugars are being absorbed as expected"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

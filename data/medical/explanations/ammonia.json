@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "ammonia",
+  "title": "Ammonia",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-ammonia", "title": "MedlinePlus: Ammonia Levels", "url": "https://medlineplus.gov/lab-tests/ammonia-levels/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures ammonia in the blood. Ammonia is a waste product made when the body breaks down protein. The liver normally converts it into urea, which the kidneys remove in urine.",
+  "context": "High ammonia can occur when the liver cannot process it well or when the kidneys cannot remove urea. Sample handling strongly affects the result. Levels are read together with liver and kidney tests and symptoms.",
+  "aboveRange": [
+    "A liver condition such as cirrhosis or hepatitis",
+    "Reduced kidney function",
+    "Gastrointestinal bleeding",
+    "Certain inherited conditions affecting how the body handles ammonia (urea cycle conditions)",
+    "Certain medicines"
+  ],
+  "belowRange": [
+    "Low levels are generally not a cause for concern",
+    "Certain medicines, such as some antibiotics"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

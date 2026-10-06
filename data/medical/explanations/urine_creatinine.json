@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "urine_creatinine",
+  "title": "Urine Creatinine",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-creatinine", "title": "MedlinePlus: Creatinine Test", "url": "https://medlineplus.gov/lab-tests/creatinine-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures creatinine in a urine sample. Creatinine is a waste product of normal muscle activity, and the kidneys filter it into urine at a fairly steady rate. The test is often used to check kidney function and to help interpret other urine tests.",
+  "context": "Urine creatinine levels depend on muscle mass, diet, and hydration. The test is used alongside blood creatinine, eGFR, and urine albumin to give a clearer picture of how well the kidneys are filtering.",
+  "aboveRange": [
+    "High muscle mass or high meat intake",
+    "Intense exercise",
+    "Concentrated urine from dehydration"
+  ],
+  "belowRange": [
+    "Low muscle mass, for example from ageing or a long illness",
+    "A kidney condition that reduces the kidneys' ability to excrete creatinine",
+    "Very dilute urine from high fluid intake"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

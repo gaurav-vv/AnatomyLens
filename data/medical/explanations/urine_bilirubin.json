@@ -1,0 +1,17 @@
+{
+  "normalizedTerm": "urine_bilirubin",
+  "title": "Urine Bilirubin",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-bilirubin-urine", "title": "MedlinePlus: Bilirubin in Urine", "url": "https://medlineplus.gov/lab-tests/bilirubin-in-urine/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for bilirubin in the urine. Bilirubin is a yellow substance produced when the body breaks down old red blood cells. The liver normally processes it, and it is removed through stool, not urine.",
+  "context": "Bilirubin is not normally found in urine. When it appears, it usually means conjugated (direct) bilirubin in the blood is elevated, which can point to a liver or bile-duct issue.",
+  "aboveRange": [
+    "A liver condition such as hepatitis or cirrhosis",
+    "A blockage in the bile ducts (for example from gallstones)",
+    "Certain medicines that affect the liver"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

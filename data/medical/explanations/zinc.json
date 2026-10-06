@@ -1,0 +1,23 @@
+{
+  "normalizedTerm": "zinc",
+  "title": "Zinc",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-zinc", "title": "MedlinePlus: Zinc in Diet", "url": "https://medlineplus.gov/ency/article/002416.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures zinc in the blood. Zinc is an essential trace element needed for immune function, wound healing, cell growth, protein and DNA synthesis, and the senses of taste and smell.",
+  "context": "Zinc comes from foods such as meat, shellfish, legumes, and nuts. Blood zinc levels can fluctuate with time of day, meals, and inflammation, so a single result is interpreted with caution alongside other markers.",
+  "aboveRange": [
+    "Excessive zinc supplementation",
+    "Zinc toxicity from dietary or environmental exposure (can be associated with nausea, vomiting, and reduced copper absorption)"
+  ],
+  "belowRange": [
+    "Poor nutrition or an unbalanced diet",
+    "Conditions that impair nutrient absorption (such as Crohn's or celiac conditions)",
+    "Heavy alcohol use",
+    "Certain kidney conditions",
+    "Pregnancy (zinc needs increase)",
+    "Acute inflammation (zinc can temporarily redistribute into tissues)"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

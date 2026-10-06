@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "vitamin_k",
+  "title": "Vitamin K",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-vitamin-k", "title": "MedlinePlus: Vitamin K", "url": "https://medlineplus.gov/ency/article/003574.htm", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures vitamin K in the blood. Vitamin K is essential for blood clotting and plays a role in bone health.",
+  "context": "Vitamin K comes from green leafy vegetables and is also produced by gut bacteria. Deficiency can lead to increased bleeding risk. Newborns are routinely given vitamin K at birth because their stores are low.",
+  "aboveRange": [
+    "Excessive supplementation",
+    "A very high intake of green leafy vegetables (rarely a concern)"
+  ],
+  "belowRange": [
+    "Conditions that impair fat absorption (such as celiac or Crohn's conditions, liver or gallbladder conditions)",
+    "Extended antibiotic use (which may reduce vitamin K production by gut bacteria)",
+    "Poor nutrition",
+    "Certain medicines, including some blood thinners that work by affecting vitamin K"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

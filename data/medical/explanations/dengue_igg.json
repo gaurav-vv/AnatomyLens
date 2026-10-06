@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "dengue_igg",
+  "title": "Dengue IgG Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "cdc-dengue", "title": "CDC: Dengue Testing", "url": "https://www.cdc.gov/dengue/testing/", "accessed": "2026-10-06" },
+    { "id": "who-dengue", "title": "WHO: Dengue (fact sheet)", "url": "https://www.who.int/health-topics/dengue-and-dengue-haemorrhagic-fever", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgG-class antibodies against the dengue virus. IgG antibodies usually appear later than IgM and can persist for a long time after an exposure.",
+  "context": "Dengue IgG can indicate a past exposure. A rising IgG level between two samples, or IgG together with IgM, may suggest a more recent or repeat exposure. It is interpreted alongside clinical timing and other tests.",
+  "aboveRange": [
+    "Past exposure to the dengue virus",
+    "A possible secondary (repeat) exposure when combined with other results"
+  ],
+  "belowRange": [
+    "No current evidence of dengue IgG antibodies"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

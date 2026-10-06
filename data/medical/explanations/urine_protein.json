@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "urine_protein",
+  "title": "Urine Protein",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-urine-protein", "title": "MedlinePlus: Protein in Urine", "url": "https://medlineplus.gov/lab-tests/protein-in-urine/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks for protein in the urine. Healthy kidneys usually keep most protein in the blood, so finding protein in urine may indicate a change in how well the kidneys filter.",
+  "context": "A small amount of protein in urine can be normal. Temporary increases can occur after intense exercise, fever, dehydration, or stress. A positive or elevated result is usually confirmed with a repeat test.",
+  "aboveRange": [
+    "A kidney condition or change in kidney filtering",
+    "Diabetes-related kidney changes",
+    "High blood pressure",
+    "Urinary tract infection",
+    "Temporary rise from intense exercise, fever, dehydration, or emotional stress",
+    "Heart-related conditions",
+    "Certain medicines"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

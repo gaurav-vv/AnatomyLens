@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "antistreptolysin_o",
+  "title": "ASO (Antistreptolysin O)",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-aso",
+      "title": "MedlinePlus: ASO (Antistreptolysin O) Test",
+      "url": "https://medlineplus.gov/lab-tests/aso-antistreptolysin-o-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures antibodies to a product made by group A Streptococcus bacteria. A raised level suggests a recent exposure to these bacteria.",
+  "context": "Levels rise a few weeks after exposure and then fall. A single value is read together with symptoms; two samples over time can be more informative.",
+  "aboveRange": [
+    "A possible recent exposure to group A Streptococcus bacteria",
+    "Follow-up of conditions that can follow a strep throat, such as rheumatic fever",
+    "A value that may stay raised for a while after a past exposure"
+  ],
+  "belowRange": [
+    "No raised antistreptolysin O level detected",
+    "A low level may be seen very early after exposure, before antibodies rise"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "ceruloplasmin",
+  "title": "Ceruloplasmin",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-ceruloplasmin",
+      "title": "MedlinePlus: Ceruloplasmin Test",
+      "url": "https://medlineplus.gov/lab-tests/ceruloplasmin/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test measures ceruloplasmin, a protein made by the liver that carries copper in the blood.",
+  "context": "It is used mainly to help evaluate how the body handles copper, often alongside copper tests.",
+  "aboveRange": [
+    "Higher levels that can occur with inflammation, pregnancy, or estrogen use",
+    "A result read together with copper tests"
+  ],
+  "belowRange": [
+    "Lower levels that can be associated with Wilson disease, a condition of copper handling",
+    "Low protein production or poor nutrition in some situations",
+    "A rare inherited low ceruloplasmin"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

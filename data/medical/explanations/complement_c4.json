@@ -1,0 +1,22 @@
+{
+  "normalizedTerm": "complement_c4",
+  "title": "Complement C4",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-complement", "title": "MedlinePlus: Complement Tests", "url": "https://medlineplus.gov/lab-tests/complement-test/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test measures complement component C4 in the blood. C4 is a protein in the complement system, which helps the immune system fight infections and clear worn-out cells.",
+  "context": "C4 is usually measured together with C3 and sometimes a total complement (CH50). Changes in complement levels can indicate immune system activation and are read alongside other markers and clinical context.",
+  "aboveRange": [
+    "Acute inflammation or infection (complement proteins can rise as part of the body's response)",
+    "Certain other conditions associated with inflammation"
+  ],
+  "belowRange": [
+    "Autoimmune conditions, especially lupus, in which complement is used up faster",
+    "Certain kidney conditions",
+    "Liver conditions (the liver makes most complement proteins)",
+    "Inherited C4 deficiency",
+    "Hereditary angioedema"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

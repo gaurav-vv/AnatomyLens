@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "prostate_specific_antigen_free",
+  "title": "Free PSA (Free Prostate-Specific Antigen)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-psa", "title": "MedlinePlus: PSA Test", "url": "https://medlineplus.gov/lab-tests/prostate-specific-antigen-psa-test/", "accessed": "2026-10-06" },
+    { "id": "nci-psa", "title": "NCI: PSA Testing", "url": "https://www.cancer.gov/types/prostate/psa-fact-sheet", "accessed": "2026-10-06" }
+  ],
+  "measures": "Free PSA measures the portion of prostate-specific antigen that circulates unbound (free) in the blood. It is typically used alongside total PSA to help evaluate prostate conditions.",
+  "context": "The percentage of free PSA relative to total PSA can provide additional information when total PSA is in an intermediate range. A higher free-to-total ratio is more commonly associated with benign conditions.",
+  "aboveRange": [
+    "A higher percentage of free PSA is more commonly associated with benign prostatic enlargement (BPH)"
+  ],
+  "belowRange": [
+    "A lower percentage of free PSA (relative to total PSA) may be associated with a higher likelihood of prostate cancer, but does not confirm it",
+    "Further evaluation such as imaging or biopsy may be considered"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

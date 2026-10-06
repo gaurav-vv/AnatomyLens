@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "hbcab_igg",
+  "title": "Hepatitis B Core Antibody IgG (Anti-HBc IgG)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hepb", "title": "MedlinePlus: Hepatitis B Test", "url": "https://medlineplus.gov/lab-tests/hepatitis-b-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hepb", "title": "CDC: Hepatitis B", "url": "https://www.cdc.gov/hepatitis/hbv/", "accessed": "2026-10-06" }
+  ],
+  "measures": "Anti-HBc IgG detects IgG-class antibodies directed against the hepatitis B core antigen. IgG antibodies usually persist for life after exposure to hepatitis B.",
+  "context": "This test indicates that a person has been exposed to hepatitis B at some point. It does not distinguish between a resolved past exposure and a chronic presence, so it is interpreted alongside other hepatitis B markers.",
+  "aboveRange": [
+    "Past exposure to hepatitis B (resolved or ongoing, depending on other markers)",
+    "Chronic hepatitis B presence (if HBsAg is also positive)"
+  ],
+  "belowRange": [
+    "No evidence of prior hepatitis B exposure",
+    "Immunity from vaccination alone (vaccine produces anti-HBs but not anti-HBc)"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

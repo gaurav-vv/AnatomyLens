@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "hbsab",
+  "title": "Hepatitis B Surface Antibody (HBsAb / Anti-HBs)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hepb", "title": "MedlinePlus: Hepatitis B Test", "url": "https://medlineplus.gov/lab-tests/hepatitis-b-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hepb", "title": "CDC: Hepatitis B", "url": "https://www.cdc.gov/hepatitis/hbv/", "accessed": "2026-10-06" }
+  ],
+  "measures": "HBsAb (anti-HBs) detects antibodies produced by the immune system in response to the hepatitis B surface antigen. These antibodies can result from vaccination or from past exposure to the virus.",
+  "context": "This test is part of a hepatitis B panel and is used to check whether a person has immunity to hepatitis B, either from vaccination or from a resolved past exposure. It is often ordered alongside HBsAg.",
+  "aboveRange": [
+    "Immunity to hepatitis B, most commonly from vaccination",
+    "Recovery from a past hepatitis B exposure with development of protective antibodies"
+  ],
+  "belowRange": [
+    "No detectable immunity to hepatitis B",
+    "Vaccination may not have produced a sufficient antibody response",
+    "No prior exposure to hepatitis B"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

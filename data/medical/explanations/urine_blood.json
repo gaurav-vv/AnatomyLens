@@ -1,0 +1,21 @@
+{
+  "normalizedTerm": "urine_blood",
+  "title": "Urine Blood (Occult Blood)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-blood-urine", "title": "MedlinePlus: Blood in Urine", "url": "https://medlineplus.gov/lab-tests/blood-in-urine/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test checks whether blood or hemoglobin is present in the urine. Blood in urine is called hematuria.",
+  "context": "A positive dipstick result is usually followed by a microscopic exam to confirm. Small amounts of blood can occasionally come from vigorous exercise, menstruation, or minor contamination, and are not always a sign of a medical condition.",
+  "aboveRange": [
+    "A urinary tract infection",
+    "Kidney stones",
+    "A kidney condition or inflammation",
+    "A bladder or prostate condition",
+    "Vigorous exercise",
+    "Menstrual contamination",
+    "Certain medicines (such as blood thinners)"
+  ],
+  "belowRange": [],
+  "nextStep": "Discuss this result with your doctor."
+}

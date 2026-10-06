@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "measles_igg",
+  "title": "Measles (Rubeola) IgG Antibody",
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "sources": [
+    {
+      "id": "medlineplus-measles-igg",
+      "title": "MedlinePlus: Measles (Rubeola) Antibody Test",
+      "url": "https://medlineplus.gov/lab-tests/measles-and-mumps-tests/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "This blood test checks for IgG antibodies to the measles virus. IgG usually reflects past vaccination or exposure and long-term protection.",
+  "context": "It is used to check whether a person is likely protected against measles.",
+  "aboveRange": [
+    "Likely immunity from past measles vaccination or earlier exposure",
+    "A result that generally suggests protection"
+  ],
+  "belowRange": [
+    "Little or no measles immunity detected",
+    "A result that may lead to a discussion about vaccination when appropriate"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "hiv_combo",
+  "title": "HIV Antigen/Antibody Combination Test",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hiv", "title": "MedlinePlus: HIV Screening Test", "url": "https://medlineplus.gov/lab-tests/hiv-screening-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hiv", "title": "CDC: HIV Testing", "url": "https://www.cdc.gov/hiv/testing/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This combination test detects both HIV antibodies and the HIV p24 antigen (a viral protein). Because it detects the antigen, it can identify an exposure earlier than antibody-only tests.",
+  "context": "This is a widely used fourth-generation screening test. It can detect HIV sooner after exposure than antibody-only tests, though a very recent exposure may still be missed. A reactive result requires confirmatory testing.",
+  "aboveRange": [
+    "Exposure to HIV, detected through antibody and/or p24 antigen (requires confirmatory testing)",
+    "Possible early (acute) exposure detected by the antigen component"
+  ],
+  "belowRange": [
+    "No current evidence of HIV antigen or antibodies",
+    "A very recent exposure may not yet be detectable (window period)"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

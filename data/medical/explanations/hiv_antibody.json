@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "hiv_antibody",
+  "title": "HIV Antibody Test",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hiv", "title": "MedlinePlus: HIV Screening Test", "url": "https://medlineplus.gov/lab-tests/hiv-screening-test/", "accessed": "2026-10-06" },
+    { "id": "cdc-hiv", "title": "CDC: HIV Testing", "url": "https://www.cdc.gov/hiv/testing/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects antibodies the immune system produces in response to the human immunodeficiency virus (HIV). It indicates whether the body has mounted an immune response to HIV.",
+  "context": "Antibody tests are used to screen for HIV. Because antibodies can take weeks to develop, a very recent exposure may not be detected (the window period). Any reactive screening result requires confirmatory testing.",
+  "aboveRange": [
+    "Exposure to HIV with development of antibodies (requires confirmatory testing)"
+  ],
+  "belowRange": [
+    "No current evidence of HIV antibodies",
+    "A very recent exposure may not yet be detectable (window period)"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

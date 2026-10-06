@@ -1,0 +1,19 @@
+{
+  "normalizedTerm": "h_pylori_igg",
+  "title": "Helicobacter pylori IgG Antibody",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-hpylori", "title": "MedlinePlus: H. pylori Tests", "url": "https://medlineplus.gov/lab-tests/h-pylori-tests/", "accessed": "2026-10-06" },
+    { "id": "cdc-hpylori", "title": "CDC: Helicobacter pylori", "url": "https://www.cdc.gov/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This test detects IgG-class antibodies against Helicobacter pylori, a bacterium associated with the stomach lining. It indicates whether the body has mounted an immune response to this bacterium.",
+  "context": "IgG antibodies can persist for a long time, so this test does not reliably distinguish a current presence from a past exposure. Other tests (such as stool antigen or breath tests) are often used to confirm a current presence.",
+  "aboveRange": [
+    "Current or past exposure to Helicobacter pylori",
+    "Antibodies may persist after a past exposure even once the bacterium is gone"
+  ],
+  "belowRange": [
+    "No current evidence of H. pylori IgG antibodies"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}

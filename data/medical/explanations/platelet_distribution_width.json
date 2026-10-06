@@ -1,0 +1,20 @@
+{
+  "normalizedTerm": "platelet_distribution_width",
+  "title": "Platelet Distribution Width (PDW)",
+  "review": { "status": "pending", "note": "Drafted from the source below; not yet reviewed by a medical professional." },
+  "sources": [
+    { "id": "medlineplus-cbc", "title": "MedlinePlus: Complete Blood Count (CBC)", "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/", "accessed": "2026-10-06" }
+  ],
+  "measures": "This index describes how much platelet size varies in a blood sample. A wider distribution means the platelets are more variable in size.",
+  "context": "PDW is reported as part of the complete blood count and is read together with the platelet count and mean platelet volume. It helps assess platelet production and can provide clues about bone marrow activity.",
+  "aboveRange": [
+    "Active platelet production by the bone marrow (for example after blood loss or immune-related platelet destruction)",
+    "A bone marrow condition",
+    "Inflammation"
+  ],
+  "belowRange": [
+    "Uniform platelet size, which is generally normal",
+    "Certain bone marrow conditions that produce uniformly small platelets"
+  ],
+  "nextStep": "Discuss this result with your doctor."
+}
