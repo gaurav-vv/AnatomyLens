@@ -1,0 +1,29 @@
+{
+  "normalizedTerm": "free_testosterone",
+  "title": "Testosterone, free",
+  "sources": [
+    {
+      "id": "medlineplus-testosterone",
+      "title": "MedlinePlus: Testosterone Levels Test",
+      "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Free testosterone is the small fraction of testosterone in the blood that is not bound to proteins. It is considered the active form.",
+  "context": "Free testosterone is often measured when total testosterone is borderline or when the carrier protein SHBG may be altered, such as with obesity, liver conditions or aging.",
+  "aboveRange": [
+    "Conditions that increase androgen production",
+    "Certain adrenal or gonadal conditions",
+    "Testosterone taken as a medicine"
+  ],
+  "belowRange": [
+    "Age-related decline",
+    "Conditions affecting the testes, pituitary or hypothalamus",
+    "Chronic illness or certain medicines"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "methotrexate",
+  "title": "Methotrexate level",
+  "sources": [
+    {
+      "id": "medlineplus-methotrexate",
+      "title": "MedlinePlus: Methotrexate Level",
+      "url": "https://medlineplus.gov/lab-tests/methotrexate-level/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Methotrexate is a medicine used for autoimmune conditions and certain cancers. A methotrexate level test measures the amount in the blood, often to make sure it is clearing properly after a high dose.",
+  "context": "Methotrexate is processed by the liver and removed by the kidneys. Delayed clearance raises the chance of side effects.",
+  "aboveRange": [
+    "Delayed clearance, which can affect the mouth, liver, kidneys or bone marrow",
+    "Reduced kidney function",
+    "Dehydration or acidic urine"
+  ],
+  "belowRange": [
+    "Not usually monitored for a low level in the same way; a low level often means the drug has cleared as expected"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

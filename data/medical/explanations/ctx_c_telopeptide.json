@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "ctx_c_telopeptide",
+  "title": "CTX (C-telopeptide)",
+  "sources": [
+    {
+      "id": "medlineplus-boneturnover",
+      "title": "MedlinePlus: Bone Mineral Density and bone health tests",
+      "url": "https://medlineplus.gov/lab-tests/bone-mineral-density-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "CTX, the C-telopeptide, is a fragment of type I collagen released into the blood when bone is broken down. It is used as a marker of bone resorption.",
+  "context": "The sample should be drawn fasting in the morning for the most consistent result. Values vary with age, sex and menopause status.",
+  "aboveRange": [
+    "Increased bone breakdown, which can happen with osteoporosis, certain hormone changes, bone metastases or an overactive thyroid"
+  ],
+  "belowRange": [
+    "Reduced bone breakdown, which can reflect effective treatment with bone-protective medicines"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

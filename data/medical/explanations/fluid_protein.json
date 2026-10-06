@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "fluid_protein",
+  "title": "Fluid protein",
+  "sources": [
+    {
+      "id": "medlineplus-pleural",
+      "title": "MedlinePlus: Pleural Fluid Analysis",
+      "url": "https://medlineplus.gov/lab-tests/pleural-fluid-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Fluid protein is the protein level measured in body fluid collected from spaces around the lungs, abdomen or heart. It helps classify the fluid as exudative or transudative.",
+  "context": "The result is compared with the blood protein level to tell whether the fluid is from increased pressure or from inflammation.",
+  "aboveRange": [
+    "Exudative fluid, which can be associated with infection, inflammation or cancer in the space where the fluid was found"
+  ],
+  "belowRange": [
+    "Transudative fluid, which is often associated with heart, liver or kidney conditions"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

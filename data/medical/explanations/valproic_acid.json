@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "valproic_acid",
+  "title": "Valproic acid level",
+  "sources": [
+    {
+      "id": "medlineplus-valproic",
+      "title": "MedlinePlus: Valproic Acid Level Test",
+      "url": "https://medlineplus.gov/lab-tests/valproic-acid-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Valproic acid is a medicine used to help prevent seizures and stabilize mood. A valproic acid level test measures the amount in the blood to ensure it is in the target range.",
+  "context": "Valproic acid levels depend on dose, liver function and other medicines. The test is usually a trough level.",
+  "aboveRange": [
+    "Too much valproic acid, which can cause drowsiness, tremor, nausea or liver effects",
+    "Reduced liver function",
+    "Interactions with other medicines"
+  ],
+  "belowRange": [
+    "The dose may be too low for the intended effect",
+    "Changes in metabolism or absorption"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

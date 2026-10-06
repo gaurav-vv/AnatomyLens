@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "a_a_gradient",
+  "title": "A-a gradient (alveolar-arterial)",
+  "sources": [
+    {
+      "id": "medlineplus-abg",
+      "title": "MedlinePlus: Blood Gases Test",
+      "url": "https://medlineplus.gov/lab-tests/blood-gases/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "The A-a gradient compares the oxygen level in the lung's air sacs with the oxygen level in arterial blood. A widened gradient suggests a problem with oxygen transfer in the lungs.",
+  "context": "The normal A-a gradient increases with age. It is calculated from the arterial blood gas and the amount of oxygen being breathed in.",
+  "aboveRange": [
+    "A problem with oxygen transfer across the lungs, such as mismatch between airflow and blood flow, a shunt or impaired diffusion",
+    "Conditions such as pulmonary embolism, pneumonia or interstitial lung conditions"
+  ],
+  "belowRange": [
+    "A normal, narrow gradient together with low oxygen suggests reduced breathing effort with otherwise healthy lungs"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "lithium",
+  "title": "Lithium level",
+  "sources": [
+    {
+      "id": "medlineplus-lithium",
+      "title": "MedlinePlus: Lithium Blood Test",
+      "url": "https://medlineplus.gov/lab-tests/lithium-blood-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Lithium is a medicine used to help stabilize mood. A lithium blood test measures the amount in the blood to ensure the dose is in the target range.",
+  "context": "Lithium levels depend on dose, kidney function and hydration. Levels are usually drawn as a trough, about 12 hours after the last dose.",
+  "aboveRange": [
+    "Too much lithium in the blood, which can cause tremor, nausea, confusion or kidney effects",
+    "Dehydration",
+    "Reduced kidney function"
+  ],
+  "belowRange": [
+    "The dose may be too low to help stabilize mood",
+    "Erratic adherence to the medicine"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "protein_c",
+  "title": "Protein C",
+  "sources": [
+    {
+      "id": "medlineplus-proteinc",
+      "title": "MedlinePlus: Protein C and Protein S Tests",
+      "url": "https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Protein C is a natural anticoagulant protein made by the liver. It helps regulate clotting by inactivating certain clotting factors.",
+  "context": "Protein C levels are affected by liver function, vitamin K, warfarin therapy and certain conditions. Testing is usually done when the patient is not on anticoagulants.",
+  "aboveRange": [
+    "A high level is uncommon and usually not important"
+  ],
+  "belowRange": [
+    "A hereditary deficiency that increases the chance of abnormal blood clots",
+    "Liver conditions, vitamin K deficiency or warfarin therapy",
+    "Being used up during an active clotting event"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "serum_ascites_albumin_gradient",
+  "title": "SAAG (serum-ascites albumin gradient)",
+  "sources": [
+    {
+      "id": "medlineplus-ascites",
+      "title": "MedlinePlus: Peritoneal Fluid Analysis",
+      "url": "https://medlineplus.gov/lab-tests/peritoneal-fluid-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "SAAG is the difference between the albumin level in the blood and the albumin level in ascitic fluid. A SAAG of 1.1 g/dL or higher is associated with portal hypertension.",
+  "context": "SAAG is used to help determine why fluid has built up in the abdomen. It does not identify a specific condition by itself.",
+  "aboveRange": [
+    "Portal hypertension, which can be associated with chronic liver conditions, heart conditions or blood vessel conditions"
+  ],
+  "belowRange": [
+    "Causes not related to portal hypertension, such as infection, cancer or inflammation of the peritoneum"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "theophylline",
+  "title": "Theophylline level",
+  "sources": [
+    {
+      "id": "medlineplus-theophylline",
+      "title": "MedlinePlus: Theophylline Test",
+      "url": "https://medlineplus.gov/lab-tests/theophylline-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Theophylline is a medicine used to open the airways in the lungs. A theophylline level test measures the amount in the blood to help guide dosing.",
+  "context": "Theophylline levels depend on dose, liver function, heart function, age and other medicines. The gap between effective and harmful levels is narrow.",
+  "aboveRange": [
+    "Too much theophylline, which can cause nausea, headache, fast heart rate or seizures",
+    "Reduced liver function",
+    "Interactions with certain medicines or foods"
+  ],
+  "belowRange": [
+    "The dose may be too low to open the airways effectively",
+    "Increased metabolism from smoking or certain medicines"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "csf_oligoclonal_bands",
+  "title": "CSF oligoclonal bands",
+  "sources": [
+    {
+      "id": "medlineplus-csf",
+      "title": "MedlinePlus: Cerebrospinal Fluid (CSF) Analysis",
+      "url": "https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Oligoclonal bands are distinct protein bands seen when CSF is tested by electrophoresis. Their presence shows that the immune system is making antibodies inside the central nervous system.",
+  "context": "A paired blood sample is tested at the same time. Bands found only in the CSF, not in the blood, are considered CSF-specific.",
+  "aboveRange": [
+    "Immune activity inside the central nervous system, which can be associated with multiple sclerosis and other inflammatory or infectious conditions"
+  ],
+  "belowRange": [
+    "Absence of bands is the normal finding"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

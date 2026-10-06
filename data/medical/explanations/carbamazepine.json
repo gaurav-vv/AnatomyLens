@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "carbamazepine",
+  "title": "Carbamazepine level",
+  "sources": [
+    {
+      "id": "medlineplus-carbamazepine",
+      "title": "MedlinePlus: Carbamazepine (Tegretol) Level Test",
+      "url": "https://medlineplus.gov/lab-tests/carbamazepine-tegretol-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Carbamazepine is an anti-seizure medicine. A carbamazepine level test measures the amount in the blood to help guide dosing.",
+  "context": "Carbamazepine levels depend on dose, liver function and other medicines. The medicine can speed up its own metabolism over time.",
+  "aboveRange": [
+    "Too much carbamazepine, which can cause dizziness, drowsiness, double vision or unsteadiness",
+    "Reduced liver function",
+    "Interactions with other medicines"
+  ],
+  "belowRange": [
+    "The dose may be too low to prevent seizures",
+    "Increased metabolism (auto-induction)"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

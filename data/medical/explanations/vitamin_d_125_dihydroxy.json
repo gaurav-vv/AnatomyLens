@@ -1,0 +1,29 @@
+{
+  "normalizedTerm": "vitamin_d_125_dihydroxy",
+  "title": "Vitamin D, 1,25-dihydroxy (calcitriol)",
+  "sources": [
+    {
+      "id": "medlineplus-vitd",
+      "title": "MedlinePlus: Vitamin D Test",
+      "url": "https://medlineplus.gov/lab-tests/vitamin-d-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "1,25-dihydroxy vitamin D, also called calcitriol, is the active form of vitamin D, made mainly in the kidneys. It helps the body absorb calcium from food.",
+  "context": "This is different from the 25-OH vitamin D test, which measures the storage form. The 1,25 form is ordered in specific situations, such as kidney conditions or unusual calcium levels.",
+  "aboveRange": [
+    "Certain granulomatous conditions",
+    "Some lymphomas",
+    "Excess parathyroid hormone stimulation"
+  ],
+  "belowRange": [
+    "Kidney conditions that reduce the kidney's ability to make the active form",
+    "Low parathyroid hormone",
+    "Very low magnesium or phosphorus"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

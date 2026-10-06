@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "tacrolimus",
+  "title": "Tacrolimus level",
+  "sources": [
+    {
+      "id": "medlineplus-tacrolimus",
+      "title": "MedlinePlus: Tacrolimus Level Test",
+      "url": "https://medlineplus.gov/lab-tests/tacrolimus-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Tacrolimus is an immunosuppressant medicine often used after an organ transplant. A tacrolimus level test measures the amount in the blood to keep it in the target range.",
+  "context": "Tacrolimus levels depend on dose, liver function, diet and other medicines. The target range varies by type of transplant and time since surgery.",
+  "aboveRange": [
+    "Too much tacrolimus, which can affect the kidneys, blood sugar or nervous system",
+    "Reduced liver function",
+    "Interactions with other medicines or grapefruit"
+  ],
+  "belowRange": [
+    "The dose may be too low to prevent organ rejection",
+    "Increased metabolism or absorption changes"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

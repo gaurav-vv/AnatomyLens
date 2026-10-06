@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "band_neutrophils",
+  "title": "Band neutrophils (bands)",
+  "sources": [
+    {
+      "id": "medlineplus-cbc",
+      "title": "MedlinePlus: Complete Blood Count (CBC)",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Band neutrophils (bands) are young neutrophils that have not yet developed a fully segmented nucleus. A high count, sometimes called a left shift, suggests the bone marrow is releasing them early.",
+  "context": "Bands are reported as part of the manual white blood cell differential. A small percentage is normal.",
+  "aboveRange": [
+    "Infection, inflammation or other conditions that stimulate the bone marrow to release neutrophils early"
+  ],
+  "belowRange": [
+    "Not usually reported as low; a near-absence can be normal"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

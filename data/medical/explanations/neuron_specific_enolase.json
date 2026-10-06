@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "neuron_specific_enolase",
+  "title": "NSE (neuron-specific enolase)",
+  "sources": [
+    {
+      "id": "nci-tumor-markers",
+      "title": "NCI: Tumor Markers Fact Sheet",
+      "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "NSE is an enzyme found mainly in neurons and neuroendocrine cells. A blood test for NSE is used to help evaluate and monitor certain cancers and some brain conditions.",
+  "context": "Breakdown of red cells in the sample (hemolysis) can falsely raise NSE, so the sample must be handled carefully.",
+  "aboveRange": [
+    "Neuroendocrine tumors, such as small cell lung cancer and neuroblastoma",
+    "Brain injury or stroke",
+    "Hemolysis in the sample, which raises the value falsely"
+  ],
+  "belowRange": [
+    "Not usually important"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

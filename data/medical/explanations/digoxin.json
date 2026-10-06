@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "digoxin",
+  "title": "Digoxin level",
+  "sources": [
+    {
+      "id": "medlineplus-digoxin",
+      "title": "MedlinePlus: Digoxin Level Test",
+      "url": "https://medlineplus.gov/lab-tests/digoxin-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Digoxin is a medicine used to help the heart beat more strongly and with a regular rhythm. A digoxin level test measures the amount of digoxin in the blood to make sure the dose is in a range that helps without causing harm.",
+  "context": "Digoxin levels depend on dose, kidney function and other medicines. Levels are usually checked as a trough, just before the next dose.",
+  "aboveRange": [
+    "Too much digoxin in the blood, which can cause nausea, vision changes or heart rhythm problems",
+    "Reduced kidney function, which slows how the body removes digoxin",
+    "Interactions with other medicines"
+  ],
+  "belowRange": [
+    "The dose may be too low to be effective",
+    "The medicine may not be absorbed well"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

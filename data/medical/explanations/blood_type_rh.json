@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "blood_type_rh",
+  "title": "Blood type / Rh",
+  "sources": [
+    {
+      "id": "medlineplus-bloodtype",
+      "title": "MedlinePlus: Blood Typing",
+      "url": "https://medlineplus.gov/lab-tests/blood-typing/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Blood typing identifies which ABO group (A, B, AB or O) and Rh factor (positive or negative) a person's red blood cells carry. It is essential before blood transfusions and during pregnancy.",
+  "context": "Blood type is set by inherited markers on red blood cells and does not change over a person's lifetime.",
+  "aboveRange": [
+    "Not a numeric result; the finding is a type (A, B, AB or O) and an Rh status (positive or negative)"
+  ],
+  "belowRange": [
+    "Not a numeric result; the finding is a type (A, B, AB or O) and an Rh status (positive or negative)"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

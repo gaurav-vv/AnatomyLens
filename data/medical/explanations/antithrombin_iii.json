@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "antithrombin_iii",
+  "title": "Antithrombin III",
+  "sources": [
+    {
+      "id": "medlineplus-atiii",
+      "title": "MedlinePlus: Antithrombin Activity and Antigen Tests",
+      "url": "https://medlineplus.gov/lab-tests/antithrombin-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Antithrombin III is a natural protein that blocks several clotting factors, especially thrombin and factor Xa. It is one of the main natural anticoagulants in the blood.",
+  "context": "Antithrombin levels are affected by liver function, heparin therapy and certain conditions. Testing is usually done when the patient is not on heparin.",
+  "aboveRange": [
+    "A high level is uncommon and usually not important"
+  ],
+  "belowRange": [
+    "A hereditary deficiency that increases the chance of abnormal blood clots",
+    "Liver conditions",
+    "Being used up during an active clotting event",
+    "Heparin therapy or loss of protein in the urine"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

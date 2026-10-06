@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "cyclosporine",
+  "title": "Cyclosporine level",
+  "sources": [
+    {
+      "id": "medlineplus-cyclosporine",
+      "title": "MedlinePlus: Cyclosporine Level Test",
+      "url": "https://medlineplus.gov/lab-tests/cyclosporine-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Cyclosporine is an immunosuppressant medicine often used after an organ transplant. A cyclosporine level test measures the amount in the blood to keep it in the target range.",
+  "context": "Cyclosporine levels depend on dose, liver function, diet and other medicines. The target range varies by clinical situation.",
+  "aboveRange": [
+    "Too much cyclosporine, which can affect the kidneys, blood pressure or liver",
+    "Reduced liver function",
+    "Interactions with other medicines or grapefruit"
+  ],
+  "belowRange": [
+    "The dose may be too low to suppress the immune system adequately",
+    "Increased metabolism or reduced absorption"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

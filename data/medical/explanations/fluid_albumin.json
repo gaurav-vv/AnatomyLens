@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "fluid_albumin",
+  "title": "Fluid albumin",
+  "sources": [
+    {
+      "id": "medlineplus-pleural",
+      "title": "MedlinePlus: Pleural Fluid Analysis",
+      "url": "https://medlineplus.gov/lab-tests/pleural-fluid-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Fluid albumin is the albumin level measured in body fluid such as ascitic or pleural fluid. It is often used with blood albumin to calculate the SAAG.",
+  "context": "The relationship between fluid albumin and blood albumin helps determine the likely cause of fluid build-up.",
+  "aboveRange": [
+    "Usually interpreted as part of the SAAG calculation rather than alone"
+  ],
+  "belowRange": [
+    "Usually interpreted as part of the SAAG calculation rather than alone"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

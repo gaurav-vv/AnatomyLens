@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "phenytoin",
+  "title": "Phenytoin level",
+  "sources": [
+    {
+      "id": "medlineplus-phenytoin",
+      "title": "MedlinePlus: Phenytoin (Dilantin) Level Test",
+      "url": "https://medlineplus.gov/lab-tests/phenytoin-dilantin-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Phenytoin is an anti-seizure medicine. A phenytoin level test checks that the amount in the blood is in a range that helps prevent seizures without causing harm.",
+  "context": "Phenytoin levels depend on dose, liver function, albumin level and other medicines. Even small changes in level can have large effects.",
+  "aboveRange": [
+    "Too much phenytoin, which can cause dizziness, double vision, tremor or balance problems",
+    "Liver or kidney changes that slow how the body processes the drug",
+    "Interactions with other medicines"
+  ],
+  "belowRange": [
+    "The dose may be too low to prevent seizures",
+    "Changes in absorption or metabolism"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

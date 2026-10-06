@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "chromogranin_a",
+  "title": "Chromogranin A",
+  "sources": [
+    {
+      "id": "nci-tumor-markers",
+      "title": "NCI: Tumor Markers Fact Sheet",
+      "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Chromogranin A is a protein stored in neuroendocrine cells. A blood test for chromogranin A is used to help evaluate and monitor neuroendocrine tumors.",
+  "context": "Proton-pump inhibitor medicines, used for acid reflux, can raise chromogranin A levels, so the doctor may ask the patient to pause them before testing.",
+  "aboveRange": [
+    "Neuroendocrine tumors, such as carcinoid tumors and pheochromocytoma",
+    "Proton-pump inhibitor use",
+    "Kidney conditions, long-standing atrophic gastritis or heart conditions"
+  ],
+  "belowRange": [
+    "Not usually important"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

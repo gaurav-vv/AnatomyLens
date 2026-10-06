@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "base_excess",
+  "title": "Base excess",
+  "sources": [
+    {
+      "id": "medlineplus-abg",
+      "title": "MedlinePlus: Blood Gases Test",
+      "url": "https://medlineplus.gov/lab-tests/blood-gases/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Base excess is a value calculated from an arterial blood gas that shows how much the blood's buffering capacity differs from normal. It reflects the metabolic, non-breathing part of acid-base balance.",
+  "context": "A positive value means more buffer than expected; a negative value, a base deficit, means less. It is interpreted alongside pH, PaCO2 and bicarbonate.",
+  "aboveRange": [
+    "Metabolic alkalosis (too much base), which can be associated with prolonged vomiting, diuretic use or extra bicarbonate given as treatment"
+  ],
+  "belowRange": [
+    "Metabolic acidosis (a base deficit), which can be associated with a build-up of lactic acid, diabetic ketoacidosis, kidney conditions or diarrhea"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

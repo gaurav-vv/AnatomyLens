@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "csf_protein",
+  "title": "CSF protein",
+  "sources": [
+    {
+      "id": "medlineplus-csf",
+      "title": "MedlinePlus: Cerebrospinal Fluid (CSF) Analysis",
+      "url": "https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "CSF protein is the amount of protein in cerebrospinal fluid, the clear fluid that surrounds the brain and spinal cord. A lumbar puncture (spinal tap) is used to collect the sample.",
+  "context": "Normal CSF protein levels are much lower than blood protein levels. Age, collection site and technique can affect the result.",
+  "aboveRange": [
+    "Inflammation or infection in or around the brain or spinal cord",
+    "A disrupted barrier between the blood and the CSF",
+    "Certain neurological conditions"
+  ],
+  "belowRange": [
+    "Usually not important on its own",
+    "Rapid CSF production in rare situations"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

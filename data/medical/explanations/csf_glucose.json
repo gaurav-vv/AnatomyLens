@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "csf_glucose",
+  "title": "CSF glucose",
+  "sources": [
+    {
+      "id": "medlineplus-csf",
+      "title": "MedlinePlus: Cerebrospinal Fluid (CSF) Analysis",
+      "url": "https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "CSF glucose is the amount of sugar in cerebrospinal fluid. It is usually compared with the blood glucose level drawn at the same time.",
+  "context": "CSF glucose is normally about 60 to 70 percent of the blood glucose level. The ratio matters more than the absolute number.",
+  "aboveRange": [
+    "Usually reflects high blood sugar at the time of the test"
+  ],
+  "belowRange": [
+    "Bacterial or fungal infection in the central nervous system",
+    "Widespread cancer in the meninges",
+    "Inflammatory conditions"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "seventeen_oh_progesterone",
+  "title": "17-OH progesterone",
+  "sources": [
+    {
+      "id": "medlineplus-17ohp",
+      "title": "MedlinePlus: 17-Hydroxyprogesterone (encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/003713.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "17-hydroxyprogesterone (17-OHP) is a hormone made mainly by the adrenal glands as a step in producing cortisol. It is the main screening test for congenital adrenal hyperplasia.",
+  "context": "In newborns, 17-OHP is part of routine screening. In older children and adults it is measured when an adrenal enzyme deficiency is suspected.",
+  "aboveRange": [
+    "Congenital adrenal hyperplasia, especially 21-hydroxylase deficiency",
+    "An adrenal tumor in rare cases",
+    "Mild (non-classic) adrenal enzyme variants"
+  ],
+  "belowRange": [
+    "Not usually important on its own"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

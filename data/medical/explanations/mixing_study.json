@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "mixing_study",
+  "title": "Mixing study",
+  "sources": [
+    {
+      "id": "medlineplus-clotting",
+      "title": "MedlinePlus: Partial Thromboplastin Time (PTT) Test",
+      "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "A mixing study combines the patient's plasma with normal plasma to see if a prolonged clotting time corrects. If it corrects, the patient is likely low in a clotting factor. If it does not, an inhibitor may be present.",
+  "context": "This is an interpretive test, not a single number. Results are reported as corrected or not corrected.",
+  "aboveRange": [
+    "Not a numeric result; the finding is whether the prolonged time corrects or not"
+  ],
+  "belowRange": [
+    "Not a numeric result; the finding is whether the prolonged time corrects or not"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

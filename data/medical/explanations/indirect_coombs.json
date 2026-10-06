@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "indirect_coombs",
+  "title": "Indirect Coombs test (IAT)",
+  "sources": [
+    {
+      "id": "medlineplus-coombs",
+      "title": "MedlinePlus: Coombs Test",
+      "url": "https://medlineplus.gov/lab-tests/coombs-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "The indirect Coombs test, also called the indirect antiglobulin test, checks for free antibodies in the blood that could react with donor red cells. It is used before transfusions and during pregnancy.",
+  "context": "This test is different from the direct Coombs test: the direct test looks at the patient's own red cells, while the indirect test looks at the liquid part of the patient's blood.",
+  "aboveRange": [
+    "Antibodies in the blood that could react with transfused blood",
+    "Rh sensitization during pregnancy",
+    "A previous transfusion or transplant"
+  ],
+  "belowRange": [
+    "A negative result is normal and means no unexpected antibodies were found"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

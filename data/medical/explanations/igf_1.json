@@ -1,0 +1,29 @@
+{
+  "normalizedTerm": "igf_1",
+  "title": "IGF-1 (insulin-like growth factor 1)",
+  "sources": [
+    {
+      "id": "medlineplus-igf1",
+      "title": "MedlinePlus: IGF-1 (Insulin-like Growth Factor 1) Test",
+      "url": "https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "IGF-1 is a hormone made mainly by the liver in response to growth hormone from the pituitary gland. It carries out many of the growth-promoting effects of growth hormone.",
+  "context": "IGF-1 levels vary with age, sex and nutrition. The test is used to help evaluate growth hormone-related conditions.",
+  "aboveRange": [
+    "Excess growth hormone production (acromegaly in adults, gigantism in children)",
+    "Pituitary conditions"
+  ],
+  "belowRange": [
+    "Growth hormone deficiency",
+    "Pituitary conditions",
+    "Poor nutrition or chronic illness",
+    "Liver conditions"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

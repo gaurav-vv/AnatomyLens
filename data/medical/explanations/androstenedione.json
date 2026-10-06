@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "androstenedione",
+  "title": "Androstenedione",
+  "sources": [
+    {
+      "id": "medlineplus-androstenedione",
+      "title": "MedlinePlus: Androstenedione (encyclopedia)",
+      "url": "https://medlineplus.gov/ency/article/003721.htm",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Androstenedione is a hormone made by the adrenal glands and the gonads. It is a building block the body uses to make testosterone and estrogen.",
+  "context": "Androstenedione levels are used to evaluate adrenal and gonadal function, especially when excess androgen is suspected.",
+  "aboveRange": [
+    "Adrenal or gonadal conditions that produce excess androgen",
+    "Congenital adrenal hyperplasia",
+    "Certain tumors"
+  ],
+  "belowRange": [
+    "Adrenal insufficiency",
+    "Conditions affecting gonadal function"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

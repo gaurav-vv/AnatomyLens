@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "thalassemia_screen",
+  "title": "Thalassemia screen",
+  "sources": [
+    {
+      "id": "medlineplus-thalassemia",
+      "title": "MedlinePlus: Thalassemia (overview)",
+      "url": "https://medlineplus.gov/thalassemia.html",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "A thalassemia screen usually uses hemoglobin HPLC or electrophoresis to check the proportions of hemoglobin types. Unusual proportions of HbA2 or HbF can indicate a thalassemia trait or condition.",
+  "context": "The screen is often done alongside a CBC. Small red cells with a normal iron level are a common reason for ordering it.",
+  "aboveRange": [
+    "Raised HbA2 can indicate beta-thalassemia trait",
+    "Raised HbF can indicate certain thalassemia conditions"
+  ],
+  "belowRange": [
+    "Low HbA2 can sometimes indicate alpha-thalassemia or iron deficiency"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

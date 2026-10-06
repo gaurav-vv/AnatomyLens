@@ -400,3 +400,91 @@ The following source URLs are cited in the `sources[]` field of the explanation 
 - https://medlineplus.gov/lab-tests/tuberculosis-screening/  (MedlinePlus: Tuberculosis (TB) Screening)
 - https://medlineplus.gov/lab-tests/varicella-chickenpox-tests/  (MedlinePlus: Varicella (Chickenpox) Tests)
 - https://www.cdc.gov/tb/testing/  (CDC: TB Testing)
+
+
+## Batch 4: drug monitoring, CSF, body fluids, bone markers, endocrine, cancer, hemoglobin studies, ABG, misc (added 2026-10-06)
+
+| normalizedTerm | displayName | group | sources |
+|---|---|---|---|
+| digoxin | Digoxin level | drug_monitoring | MedlinePlus: Digoxin Level Test: https://medlineplus.gov/lab-tests/digoxin-level-test/ |
+| lithium | Lithium level | drug_monitoring | MedlinePlus: Lithium Blood Test: https://medlineplus.gov/lab-tests/lithium-blood-test/ |
+| phenytoin | Phenytoin level | drug_monitoring | MedlinePlus: Phenytoin (Dilantin) Level Test: https://medlineplus.gov/lab-tests/phenytoin-dilantin-level-test/ |
+| valproic_acid | Valproic acid level | drug_monitoring | MedlinePlus: Valproic Acid Level Test: https://medlineplus.gov/lab-tests/valproic-acid-level-test/ |
+| carbamazepine | Carbamazepine level | drug_monitoring | MedlinePlus: Carbamazepine (Tegretol) Level Test: https://medlineplus.gov/lab-tests/carbamazepine-tegretol-level-test/ |
+| methotrexate | Methotrexate level | drug_monitoring | MedlinePlus: Methotrexate Level: https://medlineplus.gov/lab-tests/methotrexate-level/ |
+| vancomycin | Vancomycin level | drug_monitoring | MedlinePlus: Vancomycin Level Test: https://medlineplus.gov/lab-tests/vancomycin-level-test/ |
+| theophylline | Theophylline level | drug_monitoring | MedlinePlus: Theophylline Test: https://medlineplus.gov/lab-tests/theophylline-test/ |
+| tacrolimus | Tacrolimus level | drug_monitoring | MedlinePlus: Tacrolimus Level Test: https://medlineplus.gov/lab-tests/tacrolimus-level-test/ |
+| cyclosporine | Cyclosporine level | drug_monitoring | MedlinePlus: Cyclosporine Level Test: https://medlineplus.gov/lab-tests/cyclosporine-level-test/ |
+| csf_protein | CSF protein | csf | MedlinePlus: Cerebrospinal Fluid (CSF) Analysis: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/ |
+| csf_glucose | CSF glucose | csf | MedlinePlus: Cerebrospinal Fluid (CSF) Analysis: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/ |
+| csf_cell_count | CSF cell count | csf | MedlinePlus: Cerebrospinal Fluid (CSF) Analysis: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/ |
+| csf_oligoclonal_bands | CSF oligoclonal bands | csf | MedlinePlus: Cerebrospinal Fluid (CSF) Analysis: https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/ |
+| fluid_protein | Fluid protein | body_fluid | MedlinePlus: Pleural Fluid Analysis: https://medlineplus.gov/lab-tests/pleural-fluid-analysis/ |
+| fluid_ldh | Fluid LDH | body_fluid | MedlinePlus: Pleural Fluid Analysis: https://medlineplus.gov/lab-tests/pleural-fluid-analysis/ |
+| fluid_albumin | Fluid albumin | body_fluid | MedlinePlus: Pleural Fluid Analysis: https://medlineplus.gov/lab-tests/pleural-fluid-analysis/ |
+| serum_ascites_albumin_gradient | SAAG (serum-ascites albumin gradient) | body_fluid | MedlinePlus: Peritoneal Fluid Analysis: https://medlineplus.gov/lab-tests/peritoneal-fluid-analysis/ |
+| fluid_cell_count | Fluid cell count | body_fluid | MedlinePlus: Pleural Fluid Analysis: https://medlineplus.gov/lab-tests/pleural-fluid-analysis/ |
+| immature_granulocytes | Immature granulocytes | blood_count | MedlinePlus: Complete Blood Count (CBC): https://medlineplus.gov/lab-tests/complete-blood-count-cbc/ |
+| nucleated_rbc | Nucleated RBC (nRBC) | blood_count | MedlinePlus: Complete Blood Count (CBC): https://medlineplus.gov/lab-tests/complete-blood-count-cbc/ |
+| band_neutrophils | Band neutrophils (bands) | blood_count | MedlinePlus: Complete Blood Count (CBC): https://medlineplus.gov/lab-tests/complete-blood-count-cbc/ |
+| atypical_lymphocytes | Atypical lymphocytes | blood_count | MedlinePlus: Complete Blood Count (CBC): https://medlineplus.gov/lab-tests/complete-blood-count-cbc/ |
+| anti_xa | Anti-Xa level | clotting | MedlinePlus: Blood Clotting Tests (PTT and related): https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/ |
+| protein_c | Protein C | clotting | MedlinePlus: Protein C and Protein S Tests: https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/ |
+| protein_s | Protein S | clotting | MedlinePlus: Protein C and Protein S Tests: https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/ |
+| antithrombin_iii | Antithrombin III | clotting | MedlinePlus: Antithrombin Activity and Antigen Tests: https://medlineplus.gov/lab-tests/antithrombin-test/ |
+| mixing_study | Mixing study | clotting | MedlinePlus: Partial Thromboplastin Time (PTT) Test: https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/ |
+| vitamin_d_125_dihydroxy | Vitamin D, 1,25-dihydroxy (calcitriol) | bone_markers | MedlinePlus: Vitamin D Test: https://medlineplus.gov/lab-tests/vitamin-d-test/ |
+| deoxypyridinoline | Deoxypyridinoline (DPD) | bone_markers | MedlinePlus: Bone Mineral Density and bone health tests: https://medlineplus.gov/lab-tests/bone-mineral-density-test/ |
+| osteocalcin | Osteocalcin | bone_markers | MedlinePlus: Bone Mineral Density and bone health tests: https://medlineplus.gov/lab-tests/bone-mineral-density-test/ |
+| ctx_c_telopeptide | CTX (C-telopeptide) | bone_markers | MedlinePlus: Bone Mineral Density and bone health tests: https://medlineplus.gov/lab-tests/bone-mineral-density-test/ |
+| p1np | P1NP (procollagen I N-propeptide) | bone_markers | MedlinePlus: Bone Mineral Density and bone health tests: https://medlineplus.gov/lab-tests/bone-mineral-density-test/ |
+| free_testosterone | Testosterone, free | hormones | MedlinePlus: Testosterone Levels Test: https://medlineplus.gov/lab-tests/testosterone-levels-test/ |
+| dhea_s | DHEA-S (dehydroepiandrosterone sulfate) | hormones | MedlinePlus: DHEA Sulfate Test: https://medlineplus.gov/lab-tests/dhea-sulfate-test/ |
+| androstenedione | Androstenedione | hormones | MedlinePlus: Androstenedione (encyclopedia): https://medlineplus.gov/ency/article/003721.htm |
+| seventeen_oh_progesterone | 17-OH progesterone | hormones | MedlinePlus: 17-Hydroxyprogesterone (encyclopedia): https://medlineplus.gov/ency/article/003713.htm |
+| igf_1 | IGF-1 (insulin-like growth factor 1) | hormones | MedlinePlus: IGF-1 (Insulin-like Growth Factor 1) Test: https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/ |
+| he4 | HE4 (human epididymis protein 4) | tumor_markers | NCI: Tumor Markers Fact Sheet: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| chromogranin_a | Chromogranin A | tumor_markers | NCI: Tumor Markers Fact Sheet: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| neuron_specific_enolase | NSE (neuron-specific enolase) | tumor_markers | NCI: Tumor Markers Fact Sheet: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| s_100_protein | S-100 protein | tumor_markers | NCI: Tumor Markers Fact Sheet: https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet |
+| hemoglobin_electrophoresis | Hemoglobin electrophoresis | genetic_hemoglobin | MedlinePlus: Hemoglobin Electrophoresis: https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/ |
+| hemoglobin_f | Hemoglobin F (fetal hemoglobin) | genetic_hemoglobin | MedlinePlus: Hemoglobin Electrophoresis: https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/ |
+| hemoglobin_s | Hemoglobin S (sickle hemoglobin) | genetic_hemoglobin | MedlinePlus: Sickle Cell Tests: https://medlineplus.gov/lab-tests/sickle-cell-tests/ |
+| thalassemia_screen | Thalassemia screen | genetic_hemoglobin | MedlinePlus: Thalassemia (overview): https://medlineplus.gov/thalassemia.html |
+| base_excess | Base excess | lungs | MedlinePlus: Blood Gases Test: https://medlineplus.gov/lab-tests/blood-gases/ |
+| anion_gap | Anion gap | lungs | MedlinePlus: Electrolyte Panel: https://medlineplus.gov/lab-tests/electrolyte-panel/ |
+| a_a_gradient | A-a gradient (alveolar-arterial) | lungs | MedlinePlus: Blood Gases Test: https://medlineplus.gov/lab-tests/blood-gases/ |
+| blood_type_rh | Blood type / Rh | blood_count | MedlinePlus: Blood Typing: https://medlineplus.gov/lab-tests/blood-typing/ |
+| direct_coombs | Direct Coombs test (DAT) | blood_count | MedlinePlus: Coombs Test: https://medlineplus.gov/lab-tests/coombs-test/ |
+| indirect_coombs | Indirect Coombs test (IAT) | blood_count | MedlinePlus: Coombs Test: https://medlineplus.gov/lab-tests/coombs-test/ |
+| reticulocyte_production_index | Reticulocyte production index (RPI) | blood_count | MedlinePlus: Reticulocyte Count: https://medlineplus.gov/lab-tests/reticulocyte-count/ |
+
+### Source URLs referenced by these explanation files
+
+- https://medlineplus.gov/ency/article/003713.htm  (MedlinePlus: 17-Hydroxyprogesterone (encyclopedia))
+- https://medlineplus.gov/ency/article/003721.htm  (MedlinePlus: Androstenedione (encyclopedia))
+- https://medlineplus.gov/lab-tests/antithrombin-test/  (MedlinePlus: Antithrombin Activity and Antigen Tests)
+- https://medlineplus.gov/lab-tests/blood-gases/  (MedlinePlus: Blood Gases Test)
+- https://medlineplus.gov/lab-tests/blood-typing/  (MedlinePlus: Blood Typing)
+- https://medlineplus.gov/lab-tests/bone-mineral-density-test/  (MedlinePlus: Bone Mineral Density and bone health tests)
+- https://medlineplus.gov/lab-tests/carbamazepine-tegretol-level-test/  (MedlinePlus: Carbamazepine (Tegretol) Level Test)
+- https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/  (MedlinePlus: Cerebrospinal Fluid (CSF) Analysis)
+- https://medlineplus.gov/lab-tests/coombs-test/  (MedlinePlus: Coombs Test)
+- https://medlineplus.gov/lab-tests/cyclosporine-level-test/  (MedlinePlus: Cyclosporine Level Test)
+- https://medlineplus.gov/lab-tests/dhea-sulfate-test/  (MedlinePlus: DHEA Sulfate Test)
+- https://medlineplus.gov/lab-tests/digoxin-level-test/  (MedlinePlus: Digoxin Level Test)
+- https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/  (MedlinePlus: Hemoglobin Electrophoresis)
+- https://medlineplus.gov/lab-tests/igf-1-insulin-like-growth-factor-1-test/  (MedlinePlus: IGF-1 (Insulin-like Growth Factor 1) Test)
+- https://medlineplus.gov/lab-tests/lithium-blood-test/  (MedlinePlus: Lithium Blood Test)
+- https://medlineplus.gov/lab-tests/methotrexate-level/  (MedlinePlus: Methotrexate Level)
+- https://medlineplus.gov/lab-tests/peritoneal-fluid-analysis/  (MedlinePlus: Peritoneal Fluid Analysis)
+- https://medlineplus.gov/lab-tests/phenytoin-dilantin-level-test/  (MedlinePlus: Phenytoin (Dilantin) Level Test)
+- https://medlineplus.gov/lab-tests/pleural-fluid-analysis/  (MedlinePlus: Pleural Fluid Analysis)
+- https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/  (MedlinePlus: Protein C and Protein S Tests)
+- https://medlineplus.gov/lab-tests/sickle-cell-tests/  (MedlinePlus: Sickle Cell Tests)
+- https://medlineplus.gov/lab-tests/tacrolimus-level-test/  (MedlinePlus: Tacrolimus Level Test)
+- https://medlineplus.gov/lab-tests/theophylline-test/  (MedlinePlus: Theophylline Test)
+- https://medlineplus.gov/lab-tests/valproic-acid-level-test/  (MedlinePlus: Valproic Acid Level Test)
+- https://medlineplus.gov/lab-tests/vancomycin-level-test/  (MedlinePlus: Vancomycin Level Test)
+- https://medlineplus.gov/thalassemia.html  (MedlinePlus: Thalassemia (overview))

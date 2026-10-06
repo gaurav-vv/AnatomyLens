@@ -1,0 +1,29 @@
+{
+  "normalizedTerm": "reticulocyte_production_index",
+  "title": "Reticulocyte production index (RPI)",
+  "sources": [
+    {
+      "id": "medlineplus-retic",
+      "title": "MedlinePlus: Reticulocyte Count",
+      "url": "https://medlineplus.gov/lab-tests/reticulocyte-count/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "The reticulocyte production index adjusts the reticulocyte count for the degree of anemia and for the longer time young red cells spend in the blood when the hematocrit is low. An index above 2 suggests the bone marrow is responding appropriately to anemia.",
+  "context": "The index is a calculated value, not a direct measurement. It is most useful during anemia to judge whether the bone marrow response is adequate.",
+  "aboveRange": [
+    "An appropriate bone marrow response to blood loss or red cell breakdown",
+    "Active red blood cell loss or breakdown"
+  ],
+  "belowRange": [
+    "An inadequate bone marrow response to anemia",
+    "Nutritional deficiency of iron, B12 or folate",
+    "Bone marrow conditions",
+    "Chronic illness"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

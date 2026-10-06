@@ -120,6 +120,31 @@
       "id": "enzymes",
       "displayName": "Enzymes and specialized tests",
       "note": "Enzymes and specialized blood tests. The organ most associated with the enzyme is shown, or the blood vessels when it is measured in blood without one organ."
+    },
+    {
+      "id": "drug_monitoring",
+      "displayName": "Therapeutic drug monitoring",
+      "note": "Tests that measure a drug level in the blood to help guide dosing. The organ shown is the one the drug is most associated with."
+    },
+    {
+      "id": "csf",
+      "displayName": "Cerebrospinal fluid",
+      "note": "Tests on cerebrospinal fluid (CSF), which surrounds the brain and spinal cord. The brain is shown."
+    },
+    {
+      "id": "body_fluid",
+      "displayName": "Body fluid analysis",
+      "note": "Tests on body fluids such as pleural, peritoneal or pericardial fluid. These are systemic tests; nothing is highlighted unless the test is specific to an organ."
+    },
+    {
+      "id": "bone_markers",
+      "displayName": "Bone markers",
+      "note": "Tests that reflect how fast bone is being made or broken down. The skeleton is shown."
+    },
+    {
+      "id": "genetic_hemoglobin",
+      "displayName": "Hemoglobin studies",
+      "note": "Tests that look at hemoglobin types in the blood. The blood vessels are shown."
     }
   ],
   "terms": [
@@ -5035,6 +5060,1037 @@
       "visualizationType": "association",
       "mappingReason": "Beta-2 microglobulin is filtered and handled by the kidneys, so the kidneys are shown.",
       "group": "kidneys"
+    },
+    {
+      "normalizedTerm": "digoxin",
+      "displayName": "Digoxin level",
+      "synonyms": [
+        "digoxin",
+        "digoxin level",
+        "serum digoxin",
+        "digoxin serum",
+        "digoxin trough",
+        "digitalis level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "heart"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Digoxin is a drug used for the heart. The heart is shown because this is a heart-associated drug level.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "lithium",
+      "displayName": "Lithium level",
+      "synonyms": [
+        "lithium",
+        "lithium level",
+        "serum lithium",
+        "lithium serum",
+        "lithium trough",
+        "li level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "Lithium is a drug that acts on the brain. The brain is shown because this is a brain-associated drug level.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "phenytoin",
+      "displayName": "Phenytoin level",
+      "synonyms": [
+        "phenytoin",
+        "phenytoin level",
+        "serum phenytoin",
+        "dilantin",
+        "dilantin level",
+        "phenytoin total"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "Phenytoin is an anti-seizure drug that acts on the brain. The brain is shown because this is a brain-associated drug level.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "valproic_acid",
+      "displayName": "Valproic acid level",
+      "synonyms": [
+        "valproic acid",
+        "valproic acid level",
+        "serum valproic acid",
+        "depakene",
+        "valproate",
+        "divalproex level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "Valproic acid is an anti-seizure drug that acts on the brain. The brain is shown because this is a brain-associated drug level.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "carbamazepine",
+      "displayName": "Carbamazepine level",
+      "synonyms": [
+        "carbamazepine",
+        "carbamazepine level",
+        "serum carbamazepine",
+        "tegretol",
+        "tegretol level",
+        "cbz level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "Carbamazepine is an anti-seizure drug that acts on the brain. The brain is shown because this is a brain-associated drug level.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "methotrexate",
+      "displayName": "Methotrexate level",
+      "synonyms": [
+        "methotrexate",
+        "methotrexate level",
+        "serum methotrexate",
+        "mtx level",
+        "methotrexate serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver",
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Methotrexate is processed by the liver and circulates in the blood, so the liver and blood vessels are shown.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "vancomycin",
+      "displayName": "Vancomycin level",
+      "synonyms": [
+        "vancomycin",
+        "vancomycin level",
+        "serum vancomycin",
+        "vancomycin trough",
+        "vanco level",
+        "vancomycin peak"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Vancomycin is removed from the body mainly by the kidneys, so the kidneys are shown.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "theophylline",
+      "displayName": "Theophylline level",
+      "synonyms": [
+        "theophylline",
+        "theophylline level",
+        "serum theophylline",
+        "aminophylline level",
+        "theophylline serum"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "Theophylline is a drug used for the lungs, so the lungs are shown.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "tacrolimus",
+      "displayName": "Tacrolimus level",
+      "synonyms": [
+        "tacrolimus",
+        "tacrolimus level",
+        "tacrolimus trough",
+        "fk506",
+        "fk 506 level",
+        "prograf level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Tacrolimus is an immunosuppressant often used after kidney transplant and is monitored to protect the kidneys, so the kidneys are shown.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "cyclosporine",
+      "displayName": "Cyclosporine level",
+      "synonyms": [
+        "cyclosporine",
+        "cyclosporine level",
+        "cyclosporin",
+        "cyclosporine trough",
+        "csa level",
+        "neoral level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "Cyclosporine is an immunosuppressant often used after kidney transplant and is monitored to protect the kidneys, so the kidneys are shown.",
+      "group": "drug_monitoring"
+    },
+    {
+      "normalizedTerm": "csf_protein",
+      "displayName": "CSF protein",
+      "synonyms": [
+        "csf protein",
+        "cerebrospinal fluid protein",
+        "spinal fluid protein",
+        "csf total protein",
+        "protein csf"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "CSF surrounds the brain and spinal cord. The brain is shown because the test is performed on cerebrospinal fluid.",
+      "group": "csf"
+    },
+    {
+      "normalizedTerm": "csf_glucose",
+      "displayName": "CSF glucose",
+      "synonyms": [
+        "csf glucose",
+        "cerebrospinal fluid glucose",
+        "spinal fluid glucose",
+        "glucose csf",
+        "csf sugar"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "CSF surrounds the brain and spinal cord. The brain is shown because the test is performed on cerebrospinal fluid.",
+      "group": "csf"
+    },
+    {
+      "normalizedTerm": "csf_cell_count",
+      "displayName": "CSF cell count",
+      "synonyms": [
+        "csf cell count",
+        "csf wbc",
+        "cerebrospinal fluid cell count",
+        "spinal fluid cell count",
+        "csf white blood cells"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "CSF surrounds the brain and spinal cord. The brain is shown because the test is performed on cerebrospinal fluid.",
+      "group": "csf"
+    },
+    {
+      "normalizedTerm": "csf_oligoclonal_bands",
+      "displayName": "CSF oligoclonal bands",
+      "synonyms": [
+        "csf oligoclonal bands",
+        "oligoclonal bands",
+        "oligoclonal bands csf",
+        "ocb csf",
+        "csf ocb"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "CSF surrounds the brain and spinal cord. The brain is shown because the test is performed on cerebrospinal fluid.",
+      "group": "csf"
+    },
+    {
+      "normalizedTerm": "fluid_protein",
+      "displayName": "Fluid protein",
+      "synonyms": [
+        "fluid protein",
+        "pleural fluid protein",
+        "peritoneal fluid protein",
+        "ascitic fluid protein",
+        "body fluid protein"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Measured in body fluid (pleural, peritoneal or pericardial). This is a systemic test; nothing is highlighted.",
+      "group": "body_fluid"
+    },
+    {
+      "normalizedTerm": "fluid_ldh",
+      "displayName": "Fluid LDH",
+      "synonyms": [
+        "fluid ldh",
+        "pleural fluid ldh",
+        "peritoneal fluid ldh",
+        "ascitic fluid ldh",
+        "body fluid ldh"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Measured in body fluid (pleural, peritoneal or pericardial). This is a systemic test; nothing is highlighted.",
+      "group": "body_fluid"
+    },
+    {
+      "normalizedTerm": "fluid_albumin",
+      "displayName": "Fluid albumin",
+      "synonyms": [
+        "fluid albumin",
+        "ascitic fluid albumin",
+        "peritoneal fluid albumin",
+        "pleural fluid albumin",
+        "body fluid albumin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Measured in body fluid (pleural, peritoneal or pericardial). This is a systemic test; nothing is highlighted.",
+      "group": "body_fluid"
+    },
+    {
+      "normalizedTerm": "serum_ascites_albumin_gradient",
+      "displayName": "SAAG (serum-ascites albumin gradient)",
+      "synonyms": [
+        "saag",
+        "serum ascites albumin gradient",
+        "serum ascites gradient",
+        "ascites albumin gradient",
+        "saag gradient"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "liver"
+      ],
+      "system": "digestive",
+      "visualizationType": "association",
+      "mappingReason": "SAAG helps distinguish the cause of ascites and is closely associated with liver function, so the liver is shown.",
+      "group": "body_fluid"
+    },
+    {
+      "normalizedTerm": "fluid_cell_count",
+      "displayName": "Fluid cell count",
+      "synonyms": [
+        "fluid cell count",
+        "pleural fluid cell count",
+        "peritoneal fluid cell count",
+        "ascitic fluid cell count",
+        "body fluid wbc"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "Measured in body fluid (pleural, peritoneal or pericardial). This is a systemic test; nothing is highlighted.",
+      "group": "body_fluid"
+    },
+    {
+      "normalizedTerm": "immature_granulocytes",
+      "displayName": "Immature granulocytes",
+      "synonyms": [
+        "immature granulocytes",
+        "ig percent",
+        "immature granulocyte count",
+        "immature grans",
+        "ig count"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "nucleated_rbc",
+      "displayName": "Nucleated RBC (nRBC)",
+      "synonyms": [
+        "nucleated rbc",
+        "nrbc",
+        "nucleated red blood cells",
+        "nucleated red cells",
+        "nrbc count"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "band_neutrophils",
+      "displayName": "Band neutrophils (bands)",
+      "synonyms": [
+        "band neutrophils",
+        "bands",
+        "band forms",
+        "band count",
+        "band cells"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "atypical_lymphocytes",
+      "displayName": "Atypical lymphocytes",
+      "synonyms": [
+        "atypical lymphocytes",
+        "atypical lymphs",
+        "reactive lymphocytes",
+        "atypical lymphocyte count",
+        "atyp lymph"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "anti_xa",
+      "displayName": "Anti-Xa level",
+      "synonyms": [
+        "anti xa",
+        "anti xa level",
+        "anti factor xa",
+        "heparin anti xa",
+        "anti xa assay"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "clotting"
+    },
+    {
+      "normalizedTerm": "protein_c",
+      "displayName": "Protein C",
+      "synonyms": [
+        "protein c",
+        "protein c activity",
+        "protein c level",
+        "serum protein c",
+        "protein c functional"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "clotting"
+    },
+    {
+      "normalizedTerm": "protein_s",
+      "displayName": "Protein S",
+      "synonyms": [
+        "protein s",
+        "protein s activity",
+        "protein s free",
+        "protein s level",
+        "protein s functional"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "clotting"
+    },
+    {
+      "normalizedTerm": "antithrombin_iii",
+      "displayName": "Antithrombin III",
+      "synonyms": [
+        "antithrombin iii",
+        "antithrombin 3",
+        "antithrombin activity",
+        "at iii",
+        "antithrombin level"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "clotting"
+    },
+    {
+      "normalizedTerm": "mixing_study",
+      "displayName": "Mixing study",
+      "synonyms": [
+        "mixing study",
+        "mixing studies",
+        "ptt mixing study",
+        "aptt mixing study",
+        "inhibitor screen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only: this does not point to any vessel or problem.",
+      "group": "clotting"
+    },
+    {
+      "normalizedTerm": "vitamin_d_125_dihydroxy",
+      "displayName": "Vitamin D, 1,25-dihydroxy (calcitriol)",
+      "synonyms": [
+        "1 25 dihydroxy vitamin d",
+        "calcitriol",
+        "1 25 oh2 vitamin d",
+        "active vitamin d",
+        "1 25 dihydroxycholecalciferol"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_kidney",
+        "right_kidney"
+      ],
+      "system": "urinary",
+      "visualizationType": "association",
+      "mappingReason": "The active form of vitamin D (calcitriol) is made mainly by the kidneys, so the kidneys are shown.",
+      "group": "bone_markers"
+    },
+    {
+      "normalizedTerm": "deoxypyridinoline",
+      "displayName": "Deoxypyridinoline (DPD)",
+      "synonyms": [
+        "deoxypyridinoline",
+        "dpd",
+        "urine dpd",
+        "deoxypyridinoline crosslinks",
+        "dpd crosslinks"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:skeleton"
+      ],
+      "system": "musculoskeletal",
+      "visualizationType": "association",
+      "mappingReason": "Deoxypyridinoline is released when bone is broken down, so the skeleton is shown.",
+      "group": "bone_markers"
+    },
+    {
+      "normalizedTerm": "osteocalcin",
+      "displayName": "Osteocalcin",
+      "synonyms": [
+        "osteocalcin",
+        "serum osteocalcin",
+        "bone gla protein",
+        "osteocalcin level",
+        "bgp"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:skeleton"
+      ],
+      "system": "musculoskeletal",
+      "visualizationType": "association",
+      "mappingReason": "Osteocalcin is a protein made by bone-forming cells, so the skeleton is shown.",
+      "group": "bone_markers"
+    },
+    {
+      "normalizedTerm": "ctx_c_telopeptide",
+      "displayName": "CTX (C-telopeptide)",
+      "synonyms": [
+        "ctx",
+        "c telopeptide",
+        "beta crosslaps",
+        "serum ctx",
+        "ctx crosslaps"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:skeleton"
+      ],
+      "system": "musculoskeletal",
+      "visualizationType": "association",
+      "mappingReason": "CTX is a fragment released when bone is broken down, so the skeleton is shown.",
+      "group": "bone_markers"
+    },
+    {
+      "normalizedTerm": "p1np",
+      "displayName": "P1NP (procollagen I N-propeptide)",
+      "synonyms": [
+        "p1np",
+        "procollagen 1 n propeptide",
+        "procollagen type 1",
+        "total p1np",
+        "serum p1np"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:skeleton"
+      ],
+      "system": "musculoskeletal",
+      "visualizationType": "association",
+      "mappingReason": "P1NP is a marker of bone formation, so the skeleton is shown.",
+      "group": "bone_markers"
+    },
+    {
+      "normalizedTerm": "free_testosterone",
+      "displayName": "Testosterone, free",
+      "synonyms": [
+        "free testosterone",
+        "testosterone free",
+        "free testo",
+        "free testosterone level",
+        "ft testosterone"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_testis",
+        "right_testis"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Testosterone is made mainly by the testes (in men), so the testes are shown.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "dhea_s",
+      "displayName": "DHEA-S (dehydroepiandrosterone sulfate)",
+      "synonyms": [
+        "dhea s",
+        "dehydroepiandrosterone sulfate",
+        "dhea sulfate",
+        "serum dheas"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_adrenal_gland",
+        "right_adrenal_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "DHEA-S is a hormone made mainly by the adrenal glands, so the adrenal glands are shown.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "androstenedione",
+      "displayName": "Androstenedione",
+      "synonyms": [
+        "androstenedione",
+        "serum androstenedione",
+        "a4 androstenedione",
+        "androstenedione level",
+        "4 androstenedione"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_adrenal_gland",
+        "right_adrenal_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Androstenedione is made mainly by the adrenal glands and gonads. The adrenal glands are shown.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "seventeen_oh_progesterone",
+      "displayName": "17-OH progesterone",
+      "synonyms": [
+        "17 oh progesterone",
+        "17 hydroxyprogesterone",
+        "17 ohp",
+        "serum 17 oh progesterone"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_adrenal_gland",
+        "right_adrenal_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "17-OH progesterone is made mainly by the adrenal glands. The adrenal glands are shown.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "igf_1",
+      "displayName": "IGF-1 (insulin-like growth factor 1)",
+      "synonyms": [
+        "igf 1",
+        "insulin like growth factor 1",
+        "somatomedin c",
+        "serum igf 1"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "pituitary_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "IGF-1 is produced mainly in response to growth hormone from the pituitary gland, so the pituitary gland is shown.",
+      "group": "hormones"
+    },
+    {
+      "normalizedTerm": "he4",
+      "displayName": "HE4 (human epididymis protein 4)",
+      "synonyms": [
+        "he4",
+        "human epididymis protein 4",
+        "he4 level",
+        "serum he4"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [],
+      "system": "immune",
+      "visualizationType": "association",
+      "mappingReason": "HE4 is a protein most commonly associated with ovarian tissue, which is not part of the current 3D model. Nothing is highlighted.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "chromogranin_a",
+      "displayName": "Chromogranin A",
+      "synonyms": [
+        "chromogranin a",
+        "cga",
+        "serum chromogranin a",
+        "chromogranin a level",
+        "chromogranin"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "left_adrenal_gland",
+        "right_adrenal_gland"
+      ],
+      "system": "endocrine",
+      "visualizationType": "association",
+      "mappingReason": "Chromogranin A is a protein found in neuroendocrine cells. The adrenal glands contain neuroendocrine tissue, so they are shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "neuron_specific_enolase",
+      "displayName": "NSE (neuron-specific enolase)",
+      "synonyms": [
+        "nse",
+        "neuron specific enolase",
+        "serum nse",
+        "nse level",
+        "neuron specific enolase nse"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "NSE is an enzyme found mainly in neurons and neuroendocrine cells. The brain is shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "s_100_protein",
+      "displayName": "S-100 protein",
+      "synonyms": [
+        "s 100",
+        "s 100 protein",
+        "serum s 100"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "brain"
+      ],
+      "system": "nervous",
+      "visualizationType": "association",
+      "mappingReason": "S-100 is a protein found mainly in nerve-support cells in the brain, so the brain is shown.",
+      "group": "tumor_markers"
+    },
+    {
+      "normalizedTerm": "hemoglobin_electrophoresis",
+      "displayName": "Hemoglobin electrophoresis",
+      "synonyms": [
+        "hemoglobin electrophoresis",
+        "haemoglobin electrophoresis",
+        "hb electrophoresis",
+        "hb epg",
+        "hemoglobin fractionation"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "genetic_hemoglobin"
+    },
+    {
+      "normalizedTerm": "hemoglobin_f",
+      "displayName": "Hemoglobin F (fetal hemoglobin)",
+      "synonyms": [
+        "hemoglobin f",
+        "hb f",
+        "fetal hemoglobin",
+        "fetal hb"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "genetic_hemoglobin"
+    },
+    {
+      "normalizedTerm": "hemoglobin_s",
+      "displayName": "Hemoglobin S (sickle hemoglobin)",
+      "synonyms": [
+        "hemoglobin s",
+        "hb s",
+        "sickle hemoglobin",
+        "sickle cell screen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "genetic_hemoglobin"
+    },
+    {
+      "normalizedTerm": "thalassemia_screen",
+      "displayName": "Thalassemia screen",
+      "synonyms": [
+        "thalassemia screen",
+        "thalassemia screening",
+        "thal screen",
+        "hemoglobin hplc",
+        "hb hplc"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "genetic_hemoglobin"
+    },
+    {
+      "normalizedTerm": "base_excess",
+      "displayName": "Base excess",
+      "synonyms": [
+        "base excess",
+        "be",
+        "base excess blood",
+        "abg base excess",
+        "base deficit"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "Base excess is part of the arterial blood gas panel that reflects how the lungs and kidneys balance acid in the blood. The lungs are shown.",
+      "group": "lungs"
+    },
+    {
+      "normalizedTerm": "anion_gap",
+      "displayName": "Anion gap",
+      "synonyms": [
+        "anion gap",
+        "serum anion gap",
+        "ag",
+        "anion gap calculated",
+        "calculated anion gap"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "Anion gap is calculated from blood electrolytes and helps interpret acid-base balance, which the lungs help regulate. The lungs are shown.",
+      "group": "lungs"
+    },
+    {
+      "normalizedTerm": "a_a_gradient",
+      "displayName": "A-a gradient (alveolar-arterial)",
+      "synonyms": [
+        "a a gradient",
+        "alveolar arterial gradient",
+        "a a o2 gradient",
+        "alveolar arterial oxygen gradient"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "right_lung",
+        "left_lung"
+      ],
+      "system": "respiratory",
+      "visualizationType": "association",
+      "mappingReason": "The A-a gradient compares oxygen in the lungs with oxygen in the blood, so the lungs are shown.",
+      "group": "lungs"
+    },
+    {
+      "normalizedTerm": "blood_type_rh",
+      "displayName": "Blood type / Rh",
+      "synonyms": [
+        "blood type",
+        "blood group",
+        "abo rh",
+        "abo blood group",
+        "rh type",
+        "blood group and rh"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Blood type is determined from blood cells. The blood vessels are shown because this is a blood-based test.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "direct_coombs",
+      "displayName": "Direct Coombs test (DAT)",
+      "synonyms": [
+        "direct coombs",
+        "dat",
+        "direct antiglobulin test",
+        "direct coombs test",
+        "dat test"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "spleen",
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "The direct Coombs test detects antibodies on red blood cells. The spleen removes antibody-coated cells, so the spleen and blood vessels are shown.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "indirect_coombs",
+      "displayName": "Indirect Coombs test (IAT)",
+      "synonyms": [
+        "indirect coombs",
+        "iat",
+        "indirect antiglobulin test",
+        "indirect coombs test",
+        "antibody screen"
+      ],
+      "category": "qualitative_marker",
+      "associatedStructures": [
+        "spleen",
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "The indirect Coombs test detects free antibodies in serum that can target red blood cells. The spleen and blood vessels are shown.",
+      "group": "blood_count"
+    },
+    {
+      "normalizedTerm": "reticulocyte_production_index",
+      "displayName": "Reticulocyte production index (RPI)",
+      "synonyms": [
+        "reticulocyte production index",
+        "rpi",
+        "corrected reticulocyte count",
+        "retic production index",
+        "rpi index"
+      ],
+      "category": "laboratory_marker",
+      "associatedStructures": [
+        "layer:arteries",
+        "layer:veins"
+      ],
+      "system": "cardiovascular",
+      "visualizationType": "association",
+      "mappingReason": "Measured in blood, which flows through the arteries and veins of the whole body. The vessels are shown for that reason only.",
+      "group": "blood_count"
     }
   ]
 }

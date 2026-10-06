@@ -1,0 +1,29 @@
+{
+  "normalizedTerm": "dhea_s",
+  "title": "DHEA-S (dehydroepiandrosterone sulfate)",
+  "sources": [
+    {
+      "id": "medlineplus-dheas",
+      "title": "MedlinePlus: DHEA Sulfate Test",
+      "url": "https://medlineplus.gov/lab-tests/dhea-sulfate-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "DHEA-S is a hormone made mainly by the adrenal glands. It is a building block the body uses to make sex hormones.",
+  "context": "DHEA-S levels are highest in early adulthood and decline with age. Levels vary by sex and age.",
+  "aboveRange": [
+    "Adrenal gland conditions that produce excess androgen",
+    "Certain congenital adrenal conditions",
+    "An adrenal tumor in rare cases"
+  ],
+  "belowRange": [
+    "Reduced adrenal function (adrenal insufficiency)",
+    "Age-related decline",
+    "Conditions affecting the pituitary gland"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

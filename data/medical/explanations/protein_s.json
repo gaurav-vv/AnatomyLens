@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "protein_s",
+  "title": "Protein S",
+  "sources": [
+    {
+      "id": "medlineplus-proteins",
+      "title": "MedlinePlus: Protein C and Protein S Tests",
+      "url": "https://medlineplus.gov/lab-tests/protein-c-and-protein-s-tests/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Protein S is a natural anticoagulant protein that works with protein C to help control clotting. It exists in free and bound forms; the free form is the active one.",
+  "context": "Protein S levels are affected by liver function, vitamin K, warfarin, pregnancy and certain conditions. Testing is usually done when the patient is not on anticoagulants.",
+  "aboveRange": [
+    "A high level is uncommon and usually not important"
+  ],
+  "belowRange": [
+    "A hereditary deficiency that increases the chance of abnormal blood clots",
+    "Liver conditions, vitamin K deficiency or warfarin therapy",
+    "Pregnancy or estrogen-containing medicines",
+    "Being used up during an active clotting event"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

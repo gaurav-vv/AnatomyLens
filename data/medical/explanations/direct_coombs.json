@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "direct_coombs",
+  "title": "Direct Coombs test (DAT)",
+  "sources": [
+    {
+      "id": "medlineplus-coombs",
+      "title": "MedlinePlus: Coombs Test",
+      "url": "https://medlineplus.gov/lab-tests/coombs-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "The direct Coombs test, also called the direct antiglobulin test, checks whether antibodies or complement proteins are attached to the surface of red blood cells. A positive result means they are.",
+  "context": "A positive result does not by itself mean the patient has a condition; some medicines and recent transfusions can cause a positive result.",
+  "aboveRange": [
+    "Autoimmune hemolytic anemia, where antibodies attach to red blood cells",
+    "A reaction to a blood transfusion",
+    "Certain medicines that cause antibodies to attach to red cells",
+    "Hemolytic condition of the newborn"
+  ],
+  "belowRange": [
+    "A negative result is normal"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

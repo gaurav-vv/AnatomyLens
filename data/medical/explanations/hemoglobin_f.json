@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "hemoglobin_f",
+  "title": "Hemoglobin F (fetal hemoglobin)",
+  "sources": [
+    {
+      "id": "medlineplus-hbelec",
+      "title": "MedlinePlus: Hemoglobin Electrophoresis",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Hemoglobin F, or fetal hemoglobin, is the main hemoglobin type before birth. After birth it is gradually replaced by hemoglobin A, and only a small amount remains in adults.",
+  "context": "Normal adult HbF is usually below 1 to 2 percent. A higher level can be inherited or associated with certain conditions.",
+  "aboveRange": [
+    "Inherited persistence of fetal hemoglobin",
+    "Beta-thalassemia or sickle cell conditions, where HbF may be naturally higher or raised by treatment",
+    "Certain bone marrow conditions"
+  ],
+  "belowRange": [
+    "A very low or undetectable level is normal in adults"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

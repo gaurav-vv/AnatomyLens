@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "hemoglobin_s",
+  "title": "Hemoglobin S (sickle hemoglobin)",
+  "sources": [
+    {
+      "id": "medlineplus-sickle",
+      "title": "MedlinePlus: Sickle Cell Tests",
+      "url": "https://medlineplus.gov/lab-tests/sickle-cell-tests/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Hemoglobin S is an abnormal hemoglobin that can cause red blood cells to take on a sickle shape when oxygen is low. It is detected by hemoglobin electrophoresis.",
+  "context": "Carrying one copy of the gene (sickle cell trait) is different from carrying two copies (a sickle cell condition). The test shows the percentage of HbS present.",
+  "aboveRange": [
+    "Sickle cell trait, usually about 30 to 40 percent HbS",
+    "A sickle cell condition, usually more than 80 percent HbS"
+  ],
+  "belowRange": [
+    "Absence of HbS is the normal finding"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "anti_xa",
+  "title": "Anti-Xa level",
+  "sources": [
+    {
+      "id": "medlineplus-clotting",
+      "title": "MedlinePlus: Blood Clotting Tests (PTT and related)",
+      "url": "https://medlineplus.gov/lab-tests/partial-thromboplastin-time-ptt-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "The anti-Xa level measures the activity of heparin or low-molecular-weight heparin in the blood. It helps guide dosing of these blood-thinning medicines.",
+  "context": "The target range depends on the specific medicine and the reason it is being used. The sample is usually drawn about 4 hours after a dose of low-molecular-weight heparin.",
+  "aboveRange": [
+    "Too much anticoagulant activity, which increases the chance of bleeding",
+    "Reduced kidney function for heparins removed by the kidneys"
+  ],
+  "belowRange": [
+    "Not enough anticoagulant activity for the intended purpose",
+    "Under-dosing or rapid clearance"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

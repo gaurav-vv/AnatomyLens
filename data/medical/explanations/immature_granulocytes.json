@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "immature_granulocytes",
+  "title": "Immature granulocytes",
+  "sources": [
+    {
+      "id": "medlineplus-cbc",
+      "title": "MedlinePlus: Complete Blood Count (CBC)",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Immature granulocytes are young white blood cells that normally mature in the bone marrow before entering the blood. The count shows how many of these early cells are circulating.",
+  "context": "A small number can be normal. Modern automated counters report this as part of a CBC with differential.",
+  "aboveRange": [
+    "The bone marrow releasing young cells faster than usual, which can happen with infection, inflammation or bone marrow stress",
+    "Recovery after chemotherapy"
+  ],
+  "belowRange": [
+    "Not usually reported as low; their absence is normal"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

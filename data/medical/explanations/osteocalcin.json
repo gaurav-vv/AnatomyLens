@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "osteocalcin",
+  "title": "Osteocalcin",
+  "sources": [
+    {
+      "id": "medlineplus-boneturnover",
+      "title": "MedlinePlus: Bone Mineral Density and bone health tests",
+      "url": "https://medlineplus.gov/lab-tests/bone-mineral-density-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Osteocalcin is a protein made by bone-forming cells (osteoblasts). It is used as a marker of bone formation.",
+  "context": "Osteocalcin levels vary with age, sex and the time of day. It is usually measured alongside other bone markers for a fuller picture.",
+  "aboveRange": [
+    "Increased bone turnover, which can happen with bone-forming osteoporosis treatment, fracture healing, an overactive thyroid or growth spurts in children"
+  ],
+  "belowRange": [
+    "Reduced bone formation",
+    "Certain hormonal conditions"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

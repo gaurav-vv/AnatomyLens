@@ -1,0 +1,28 @@
+{
+  "normalizedTerm": "vancomycin",
+  "title": "Vancomycin level",
+  "sources": [
+    {
+      "id": "medlineplus-vancomycin",
+      "title": "MedlinePlus: Vancomycin Level Test",
+      "url": "https://medlineplus.gov/lab-tests/vancomycin-level-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Vancomycin is an antibiotic removed from the body mainly by the kidneys. A vancomycin level test measures the amount in the blood to guide dosing.",
+  "context": "Vancomycin levels depend on dose, kidney function and body weight. Both trough and area-under-curve dosing are used.",
+  "aboveRange": [
+    "Too much vancomycin, which can affect the kidneys or hearing",
+    "Reduced kidney function",
+    "A higher-than-needed dose for the patient"
+  ],
+  "belowRange": [
+    "The dose may be too low to treat the infection effectively",
+    "Faster-than-expected kidney clearance"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

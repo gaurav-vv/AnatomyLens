@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "s_100_protein",
+  "title": "S-100 protein",
+  "sources": [
+    {
+      "id": "nci-tumor-markers",
+      "title": "NCI: Tumor Markers Fact Sheet",
+      "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "S-100 is a protein found mainly in nerve-support cells and in pigment-making cells. A blood test for S-100 is sometimes used to monitor melanoma.",
+  "context": "S-100 levels can be affected by conditions other than cancer, so the test is used alongside imaging and clinical assessment.",
+  "aboveRange": [
+    "Melanoma, used for monitoring rather than screening",
+    "Brain injury",
+    "Certain other cancers or inflammatory conditions"
+  ],
+  "belowRange": [
+    "Not usually important"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

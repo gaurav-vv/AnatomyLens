@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "deoxypyridinoline",
+  "title": "Deoxypyridinoline (DPD)",
+  "sources": [
+    {
+      "id": "medlineplus-boneturnover",
+      "title": "MedlinePlus: Bone Mineral Density and bone health tests",
+      "url": "https://medlineplus.gov/lab-tests/bone-mineral-density-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Deoxypyridinoline (DPD) is a cross-link molecule released into the urine when bone is broken down. It is used as a marker of how fast bone is being resorbed.",
+  "context": "The test is usually done on a urine sample and reported relative to creatinine. It reflects bone breakdown, not bone formation.",
+  "aboveRange": [
+    "Increased bone breakdown, which can happen with osteoporosis, certain hormone changes, bone metastases or an overactive thyroid",
+    "The post-menopausal state"
+  ],
+  "belowRange": [
+    "Not usually important on its own"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

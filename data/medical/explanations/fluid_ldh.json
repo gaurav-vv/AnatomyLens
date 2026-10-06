@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "fluid_ldh",
+  "title": "Fluid LDH",
+  "sources": [
+    {
+      "id": "medlineplus-pleural",
+      "title": "MedlinePlus: Pleural Fluid Analysis",
+      "url": "https://medlineplus.gov/lab-tests/pleural-fluid-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Fluid LDH is the lactate dehydrogenase level measured in body fluid. Together with fluid protein it helps classify the fluid as exudative or transudative.",
+  "context": "The result is compared with the blood LDH level. A fluid-to-blood ratio above about 0.6 suggests exudative fluid.",
+  "aboveRange": [
+    "Exudative fluid, which can be associated with infection, inflammation or cancer"
+  ],
+  "belowRange": [
+    "Transudative fluid, which is often associated with heart, liver or kidney conditions"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

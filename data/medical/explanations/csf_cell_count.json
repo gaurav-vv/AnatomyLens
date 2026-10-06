@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "csf_cell_count",
+  "title": "CSF cell count",
+  "sources": [
+    {
+      "id": "medlineplus-csf",
+      "title": "MedlinePlus: Cerebrospinal Fluid (CSF) Analysis",
+      "url": "https://medlineplus.gov/lab-tests/cerebrospinal-fluid-csf-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "CSF cell count is the number and type of cells in cerebrospinal fluid. Normal CSF has very few cells.",
+  "context": "A traumatic tap, where blood enters the sample during collection, can raise the cell count in a way that is not meaningful.",
+  "aboveRange": [
+    "Infection (bacterial, viral, fungal or parasitic) in or around the brain or spinal cord",
+    "Inflammatory or autoimmune conditions affecting the central nervous system",
+    "Bleeding into the CSF space"
+  ],
+  "belowRange": [
+    "A low count is normal for CSF"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

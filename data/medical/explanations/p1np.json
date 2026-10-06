@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "p1np",
+  "title": "P1NP (procollagen I N-propeptide)",
+  "sources": [
+    {
+      "id": "medlineplus-boneturnover",
+      "title": "MedlinePlus: Bone Mineral Density and bone health tests",
+      "url": "https://medlineplus.gov/lab-tests/bone-mineral-density-test/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "P1NP is a peptide released as new type I collagen is formed. Type I collagen is the main protein in bone, so P1NP is used as a marker of bone formation.",
+  "context": "P1NP levels vary with age, sex and certain conditions. It is often used to monitor the response to bone-forming treatments.",
+  "aboveRange": [
+    "Increased bone formation, which can happen during fracture healing, growth, treatment with bone-forming agents or conditions with high bone turnover"
+  ],
+  "belowRange": [
+    "Reduced bone formation",
+    "Effective treatment with medicines that reduce bone resorption"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

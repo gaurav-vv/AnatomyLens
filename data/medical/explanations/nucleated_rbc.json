@@ -1,0 +1,26 @@
+{
+  "normalizedTerm": "nucleated_rbc",
+  "title": "Nucleated RBC (nRBC)",
+  "sources": [
+    {
+      "id": "medlineplus-cbc",
+      "title": "MedlinePlus: Complete Blood Count (CBC)",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Nucleated red blood cells are immature red cells that still have a nucleus. They are normally found only in the bone marrow, not in circulating blood.",
+  "context": "Their presence in the blood, outside the newborn period, is always noted because it suggests increased bone marrow activity.",
+  "aboveRange": [
+    "The bone marrow releasing red cells early, which can happen with marked anemia, bone marrow stress or marrow replacement",
+    "Normal in newborns for a short time after birth"
+  ],
+  "belowRange": [
+    "Their absence in the blood is normal for adults"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

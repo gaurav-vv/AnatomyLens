@@ -1,0 +1,27 @@
+{
+  "normalizedTerm": "atypical_lymphocytes",
+  "title": "Atypical lymphocytes",
+  "sources": [
+    {
+      "id": "medlineplus-cbc",
+      "title": "MedlinePlus: Complete Blood Count (CBC)",
+      "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Atypical lymphocytes, also called reactive lymphocytes, are larger-than-normal lymphocytes with an altered appearance seen on a blood smear. They indicate the immune system is actively responding to something.",
+  "context": "Reported as part of the manual white blood cell differential. A small number can be normal.",
+  "aboveRange": [
+    "Viral infections, commonly infectious mononucleosis",
+    "Other infections or immune stimulation",
+    "Certain medicines"
+  ],
+  "belowRange": [
+    "Not usually reported as low; their absence is normal"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

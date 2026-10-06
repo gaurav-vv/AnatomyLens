@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "hemoglobin_electrophoresis",
+  "title": "Hemoglobin electrophoresis",
+  "sources": [
+    {
+      "id": "medlineplus-hbelec",
+      "title": "MedlinePlus: Hemoglobin Electrophoresis",
+      "url": "https://medlineplus.gov/lab-tests/hemoglobin-electrophoresis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Hemoglobin electrophoresis separates the different types of hemoglobin in a blood sample. It is used to find abnormal hemoglobin types or unusual proportions of the normal types.",
+  "context": "The test reports the percentage of each hemoglobin type, such as A, A2, F, S and C. Results are interpreted alongside the CBC and clinical history.",
+  "aboveRange": [
+    "Not a single number; each hemoglobin fraction is interpreted on its own"
+  ],
+  "belowRange": [
+    "Not a single number; each hemoglobin fraction is interpreted on its own"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

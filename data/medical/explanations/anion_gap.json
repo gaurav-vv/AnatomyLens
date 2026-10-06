@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "anion_gap",
+  "title": "Anion gap",
+  "sources": [
+    {
+      "id": "medlineplus-electrolyte",
+      "title": "MedlinePlus: Electrolyte Panel",
+      "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "The anion gap is a value calculated from blood electrolytes: sodium minus the sum of chloride and bicarbonate. It helps classify the cause of metabolic acidosis.",
+  "context": "Normal values vary by laboratory, and a correction for albumin is sometimes needed. The anion gap is always interpreted in context, never alone.",
+  "aboveRange": [
+    "High anion gap acidosis, which can be associated with a build-up of lactic acid, diabetic ketoacidosis, reduced kidney function or certain toxins"
+  ],
+  "belowRange": [
+    "Rarely, low albumin, lithium use or a lab issue"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}

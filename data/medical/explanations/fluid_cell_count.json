@@ -1,0 +1,25 @@
+{
+  "normalizedTerm": "fluid_cell_count",
+  "title": "Fluid cell count",
+  "sources": [
+    {
+      "id": "medlineplus-pleural",
+      "title": "MedlinePlus: Pleural Fluid Analysis",
+      "url": "https://medlineplus.gov/lab-tests/pleural-fluid-analysis/",
+      "accessed": "2026-10-06"
+    }
+  ],
+  "measures": "Fluid cell count is the number and type of cells in body fluid. Normal body cavities contain very few cells.",
+  "context": "The types of cells and their counts help point toward the cause of fluid build-up.",
+  "aboveRange": [
+    "Infection, inflammation or cancer in the body cavity where the fluid was collected"
+  ],
+  "belowRange": [
+    "A very low count can be normal for transudative fluid"
+  ],
+  "review": {
+    "status": "pending",
+    "note": "Drafted from the source below; not yet reviewed by a medical professional."
+  },
+  "nextStep": "Discuss this result with your doctor."
+}
