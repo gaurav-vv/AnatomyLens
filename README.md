@@ -5,7 +5,7 @@
 <p align="center"><b>Upload a medical report and see where in the body its findings belong, on a 3D model.</b></p>
 
 <p align="center">
-  <a href="https://gaurav-vv.github.io/medatomyLens/">Live demo</a>
+  <a href="https://gaurav-vv.github.io/AnatomyLens/">Live demo</a>
   ·
   Runs entirely in your browser
   ·
